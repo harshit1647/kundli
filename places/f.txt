@@ -1,0 +1,1897 @@
+Faridabad	775	28.411	77.313
+Fazilka	3	30.402	74.028
+Firozabad	403	27.151	78.398
+Farrukhabad	689	27.391	79.579
+Fatehpur	729	25.928	80.813
+Fyzabad	630	26.775	82.150
+Firozpur	567	30.926	74.613
+Fatehpur	492	27.995	74.956
+Faridkot	731	30.674	74.756
+Faridpur	342	28.210	79.541
+Fatehabad	443	29.515	75.456
+Fatwa	605	25.510	85.305
+Forbesganj	668	26.303	87.266
+Farrukhnagar	62	17.078	78.203
+Fatehpur	30	27.173	81.211
+Ferokh	262	11.180	75.841
+Fatehpur Sikri	547	27.094	77.660
+Faizpur	78	21.168	75.860
+Falna	273	25.267	73.239
+Firozpur Jhirka	545	27.789	76.945
+Fatehganj West	342	28.466	79.307
+Fatehnagar	22	24.815	74.095
+Fatehabad	547	27.026	78.303
+Farakka	471	24.817	87.900
+French Rocks	94	12.501	76.674
+Falakata	753	26.520	89.204
+Fort Gloster	354	22.504	88.183
+Fatehgarh Churian	487	31.864	74.957
+Fatehgarh	689	27.364	79.631
+Farrukhnagar	631	28.447	76.824
+Fatehpur	605	25.509	85.194
+Freelandgunj	173	22.838	74.236
+Faridnagar	728	28.769	77.629
+Fulkumari	385	23.523	91.505
+Fingeshwar	297	20.969	82.040
+Farakhpur	88	30.133	77.243
+Farah	177	27.321	77.762
+Fateh Pur Beri	779	28.458	77.179
+Fatehabad	260	31.381	75.100
+Fateh Nangal	487	31.945	75.319
+Forest Village Lakhipathar	460	27.453	95.581
+Fatehpur Chaurasi	312	26.789	80.265
+Farward Kahuta	1	33.882	74.107
+Fulchur	171	21.437	80.204
+Fatikrai	783	24.183	92.018
+Fazilpur	485	28.988	77.053
+Faqir Gujri	612	34.195	74.915
+Fertilizer Corporation of India Township	414	20.907	85.172
+Futsora	244	22.142	92.619
+Fachar	22	24.628	73.958
+Fadaipur	597	29.756	78.087
+Fadaipur	693	32.261	75.381
+Fadalpur	336	24.303	77.149
+Fadanpur	26	25.628	83.602
+Fadanpura	492	27.847	75.104
+Fadarpur	590	25.250	85.955
+Fadepur	714	26.358	89.903
+Fadid	590	25.223	85.957
+Fadiman	296	31.418	75.854
+Fadpur	290	26.883	79.157
+Fadulha	32	25.462	82.522
+Fagdalia	592	25.811	86.324
+Fagipur	301	34.299	74.293
+Fagoriawala	121	26.856	75.626
+Fagoriawala ki Dhani	121	26.853	75.627
+Fagunda	669	20.584	81.143
+Fahim Chak	605	25.482	85.152
+Fahimpur Kalan	546	29.387	77.749
+Fahimpur Khurd	546	29.244	77.774
+Fahipur	26	25.500	83.580
+Faijpur	499	25.906	83.183
+Fail	600	18.622	81.843
+Failaguri	714	26.396	89.873
+Faipur	450	22.710	88.689
+Fairbairnpet	10	16.244	80.054
+Faith	193	11.972	76.065
+Faithfulganj	469	26.450	80.333
+Faiyaznagar	483	28.605	78.414
+Faiz Alipur	672	26.224	79.744
+Faiz Chak	26	25.600	83.602
+Faiz ka Purwa	652	25.757	81.284
+Faiz Khan	294	27.549	81.531
+Faiza	642	28.919	79.451
+Faizabad	695	28.121	76.120
+Faizabad	449	30.317	77.593
+Faizabad	672	26.311	79.825
+Faizabad	342	28.780	79.529
+Faizabad Pachgaon	701	28.908	77.538
+Faizabad Rirhawali	638	28.603	77.811
+Faizali Chak	605	25.472	85.277
+Faizganj	117	28.382	78.845
+Faizganj	553	28.877	78.998
+Faizganj	553	28.831	79.257
+Faizgarh	675	30.685	76.132
+Faizgarh	594	30.447	75.858
+Faizgarh	565	30.343	76.020
+Faizgarh Hakimwala	594	30.154	75.832
+Faizipur	652	25.570	81.383
+Faizipur Kasba	576	29.125	78.286
+Faiznagar	553	28.775	79.140
+Faiznagar	553	29.031	79.003
+Faiznagar	342	28.287	79.592
+Faizpur	457	29.559	76.711
+Faizpur	482	27.860	76.813
+Faizpur	326	30.332	77.578
+Faizpur	326	30.320	77.577
+Faizpur	464	27.226	78.828
+Faizpur	368	21.949	79.592
+Faizpur	729	25.962	80.953
+Faizpur	576	29.133	78.449
+Faizpur	647	28.371	78.396
+Faizpur	280	27.489	82.545
+Faizpur	606	25.026	87.033
+Faizpur Khadar	775	28.311	77.460
+Faizpur Ninanah	477	29.026	77.204
+Faizpur Ramanand	576	29.288	78.353
+Faizpura	638	28.298	78.263
+Faizu Purwa	294	27.700	81.586
+Faizudih	648	26.867	83.077
+Faizullah Chak	26	25.608	83.594
+Faizullah Chak	487	31.891	75.318
+Faizullah Chak	658	25.643	86.899
+Faizullahganj	30	26.937	81.206
+Faizullahganj	512	29.213	78.842
+Faizullahnagar	553	28.831	79.074
+Faizullahnagar	553	28.752	79.051
+Faizullahnagar	512	29.162	78.882
+Faizullahnagar	553	28.980	78.989
+Faizullahpur	649	30.634	76.153
+Faizullahpur	477	29.021	77.209
+Faizullahpur	687	27.505	79.958
+Faizullahpur	672	26.156	79.858
+Faizullahpur	499	25.789	82.946
+Faizullahpur	26	25.682	83.800
+Faizullahpur	647	28.508	78.910
+Faizullahpur	652	25.344	81.459
+Faizullahpur	499	25.986	83.007
+Faizullahpur	598	26.162	82.641
+Faizullahpur	587	26.032	83.529
+Faizullahpur	587	26.023	83.525
+Faizullahpur	587	26.016	83.519
+Faizullahpur	608	25.491	81.933
+Faizullahpur	704	26.242	84.828
+Faizullahpur	342	28.519	79.589
+Faizullahpur	691	25.216	85.735
+Faizullahpur	716	26.865	79.433
+Faizullahpur	515	25.377	85.307
+Faizullahpur	515	25.163	85.265
+Faizullahpur Ramun	576	29.541	78.476
+Faizullapur	729	25.879	80.896
+Faizullapur Ajnara	638	28.336	78.041
+Faizupur	775	28.371	77.365
+Faizupur	652	25.428	81.387
+Faizupur Salempur	576	29.204	78.145
+Fajalpur	410	24.416	78.163
+Fajapur	76	34.013	74.539
+Fajapur	76	33.946	74.642
+Fajewal	566	31.482	75.413
+Fajulbegupeta	472	18.302	83.886
+Fajulhi	640	26.136	84.231
+Fajullapur	571	27.137	79.783
+Faka Purwa	687	27.670	80.189
+Fakanpur	576	29.367	78.420
+Fakarganj	470	27.807	80.029
+Fakarpur	689	27.532	79.576
+Fakarpur	571	27.139	79.661
+Fakarsar	616	30.200	74.575
+Fakhanpur	26	25.687	83.191
+Fakhanpur	32	25.861	82.449
+Fakhanpur	32	26.074	82.668
+Fakhanpur	499	26.169	82.891
+Fakhanpura	26	25.596	83.825
+Fakhar Pati	463	25.042	80.333
+Fakharabad	483	29.014	78.306
+Fakharabad	541	25.725	85.169
+Fakharpur	631	28.324	76.888
+Fakharpur	477	28.840	77.299
+Fakharpur	177	27.777	77.322
+Fakharpur	403	27.022	78.784
+Fakharpur	464	26.973	78.945
+Fakharpur	571	26.851	79.903
+Fakharpur	630	26.572	82.240
+Fakharpur	554	26.359	82.729
+Fakharpur	767	25.241	84.705
+Fakharpur Kabatta	701	28.798	77.779
+Fakharpur Khori	545	27.918	76.958
+Fakharpur Shekhpura	477	29.095	77.418
+Fakharuddinka	482	28.134	76.874
+Fakhirvadi	59	15.504	74.348
+Fakhrabad	750	25.098	83.503
+Fakhrabad	750	25.091	83.724
+Fakhrpur	294	27.423	81.523
+Fakhruddinpur	682	26.113	81.009
+Fakhruddinpur	499	25.762	83.047
+Fakhruddinpur	640	26.238	84.478
+Fakhrul Hasan Khera	682	26.194	81.208
+Fakhruwal	369	31.027	75.349
+Fakidih	415	23.320	85.953
+Fakindarawadi	140	18.793	77.217
+Fakir	536	26.337	84.093
+Fakir Ahir	543	26.932	81.785
+Fakir Ahir Purwa	543	27.026	82.423
+Fakir Chak	294	27.584	81.671
+Fakir Dih	280	27.588	82.221
+Fakir Dorax	1	33.760	74.030
+Fakir Khera	715	26.669	81.087
+Fakir Kondapuram	63	18.948	78.633
+Fakir Majra	88	30.338	77.278
+Fakir Majra	88	30.346	77.425
+Fakir Nandihalli	92	14.926	75.296
+Fakir Pasi Purwa	543	27.046	82.448
+Fakir Purwa	571	26.899	79.669
+Fakir Purwa	294	27.627	81.561
+Fakir Purwa	543	27.095	81.935
+Fakir Purwa	294	27.493	81.761
+Fakir Purwa	325	26.361	83.463
+Fakir Tola	325	26.484	83.366
+Fakira Beldaritola	107	24.932	85.516
+Fakira ka Purwa	664	24.919	79.889
+Fakira Pasi Purwa	682	26.313	81.265
+Fakira-ka-Mazra	553	29.021	79.141
+Fakirabad	31	17.747	77.852
+Fakiradih	744	23.861	83.939
+Fakiragram	714	26.362	90.182
+Fakiran	715	26.610	81.047
+Fakiran Dih	280	27.389	82.199
+Fakiran Khera	687	27.156	80.739
+Fakiran Khera	687	27.070	80.607
+Fakiran Pura	543	27.207	81.824
+Fakiran Purwa	543	27.143	81.855
+Fakirana	499	26.079	82.835
+Fakirana	499	26.036	82.861
+Fakirapaharitoli	452	24.211	85.913
+Fakirappanapalya	93	13.558	77.253
+Fakirapur	280	27.281	82.365
+Fakirbaks ka Purwa	608	25.588	81.666
+Fakirbaks Purwa	652	25.575	81.507
+Fakirbanda	400	17.765	78.441
+Fakire Purwa	294	27.745	81.548
+Fakire Purwa	619	27.599	81.706
+Fakirganj	562	25.969	90.061
+Fakirguda	129	17.530	78.816
+Fakirgudem	68	16.495	80.649
+Fakiri Bankat	280	27.283	82.417
+Fakirpada	303	20.411	85.193
+Fakirpalli	162	19.229	79.459
+Fakirpara	291	22.163	82.043
+Fakirpet	580	18.522	79.175
+Fakirpur	386	20.708	84.420
+Fakirpur	293	21.201	86.154
+Fakirpur	414	20.814	84.367
+Fakirpura	512	28.860	78.748
+Fakirpura	642	28.918	79.444
+Fakirpuram	101	16.660	79.044
+Fakirpuram	101	16.809	78.969
+Fakirsahibpeta	472	18.450	83.943
+Fakirsahibur	223	12.317	77.798
+Fakirtaki	4	22.367	88.775
+Fakirtakka	197	12.691	79.296
+Fakirthakka	184	12.550	78.578
+Fakirtola	474	21.172	80.694
+Fakirtoli	321	23.108	84.551
+Fakirwari	108	23.210	69.625
+Fakrana	138	25.730	85.806
+Fakru Raitola	537	25.775	84.569
+Fakruka Tanda	140	18.712	77.282
+Fakuli	541	25.760	84.952
+Fal	188	15.536	74.015
+Falad	278	31.759	76.789
+Falad Putli	278	31.767	76.789
+Falak Shah	567	31.051	74.949
+Falal	497	32.672	75.492
+Falapaju	549	20.390	84.602
+Falatsil	76	33.974	74.709
+Falefarganj	118	24.522	84.781
+Falidpur Hasan Sahrai	684	28.848	79.745
+Falimari	420	26.396	89.822
+Falka	626	25.628	87.278
+Falkawn	19	23.625	92.727
+Falpaju	386	20.402	84.504
+Famalparti	466	17.791	78.694
+Famrot	551	33.236	75.131
+Fanasvadi	213	15.688	74.124
+Fanniot	1	33.586	74.072
+Fanoli	404	20.876	79.744
+Faqir	557	26.087	86.383
+Faqira Chhapra	561	26.979	83.890
+Faqiraba	117	28.156	79.181
+Faqirabad	117	27.989	78.897
+Faqirabad	26	25.675	83.724
+Faqirabad	652	25.375	81.521
+Faqirabad	117	28.157	79.027
+Faqiran Ka Tibba	217	27.343	71.228
+Faqirana	592	25.946	86.259
+Faqirna	426	26.205	87.092
+Faqirnatola	426	26.323	87.004
+Faqirpara	414	20.743	84.574
+Faqirpeta	229	14.826	78.178
+Faqirpur	464	27.265	78.894
+Faqirpur	251	25.387	83.000
+Faqirpur	251	25.398	82.982
+Faqirpur	30	27.151	80.945
+Faqirpur	76	33.997	74.875
+Faqirpur	148	33.777	75.218
+Faqirpur	293	21.862	85.533
+Faqirpur	293	21.795	85.635
+Faqirpura	712	27.394	79.213
+Faqirpura	447	26.631	77.384
+Faqirtoli	614	25.930	87.751
+Faqirudinpalem	269	17.105	82.216
+Faqirwali	0	34.488	74.278
+Faradah	539	25.322	86.429
+Faraddih	669	20.852	81.150
+Faradfor	669	20.929	81.072
+Faradi	108	22.942	69.513
+Faradpura	541	25.890	84.740
+Faragarh	693	32.196	75.454
+Farahabad	467	16.266	78.695
+Farahabad	499	26.058	83.053
+Farahada	541	25.752	85.031
+Farahada	541	25.741	85.034
+Farahadi	517	25.010	81.748
+Farahampur	742	26.023	79.848
+Farahampur Kaleshar Mau	652	25.710	81.362
+Farahda	201	25.070	83.018
+Farakhpur	597	30.014	77.802
+Farakhpur	546	29.666	77.955
+Farakhpur	546	29.667	77.968
+Faram	290	26.845	79.210
+Farandipur	260	31.362	74.725
+Farans ka Bas	300	28.251	75.366
+Faransi	339	29.303	75.601
+Faranswala	639	29.787	76.355
+Fararia	126	22.248	74.050
+Farasat	668	26.163	87.515
+Farash Ka Nagla	177	27.373	77.629
+Farashgund	76	34.066	74.682
+Farashiapur	512	29.096	78.944
+Farashpur	483	28.843	78.493
+Farashpur	515	25.339	85.198
+Faraskot	705	20.206	81.106
+Faraspur	661	22.821	76.023
+Faraspura	623	26.783	78.053
+Farauta	668	26.020	87.446
+Fardahia	541	26.171	84.805
+Fardahitol	557	26.576	86.143
+Fardai	410	24.655	77.606
+Fardaiya	280	27.424	82.463
+Fardapur	508	27.519	81.102
+Fardapur	154	26.806	82.510
+Fardari	545	27.922	77.217
+Fardia	342	28.848	79.671
+Fardia	684	28.720	79.730
+Fardia	684	28.789	79.787
+Fardpur	712	27.436	79.045
+Fardpur	464	27.309	79.108
+Fardpur	712	27.439	79.183
+Faredua	507	25.150	77.011
+Faredunpur	587	26.157	83.661
+Faredupur	499	26.028	82.958
+Faredupur	719	25.730	81.513
+Farehawa	662	25.729	86.459
+Farehda	291	22.073	82.226
+Farehpur	312	26.500	80.414
+Farenu	278	31.361	77.379
+Farfod	349	20.880	82.358
+Fargin March	154	26.880	82.306
+Farhad	474	21.134	81.140
+Farhad	474	21.069	80.996
+Farhada	517	24.561	81.798
+Farhada	377	25.685	84.657
+Farhadpur	638	28.397	77.964
+Farhangpur	377	25.542	84.761
+Farhatabad	71	17.183	76.789
+Fari	135	20.574	80.014
+Fariabad	639	29.603	76.509
+Farid	736	30.946	76.421
+Farid Chak	26	25.634	83.629
+Farid Sarai	566	31.171	75.175
+Farida	433	25.676	79.143
+Farida	592	25.928	86.290
+Farida Bahat	403	27.274	78.571
+Farida Barauli	403	27.183	78.523
+Farida Gokal	403	27.386	78.677
+Farida Pendhat	403	27.346	78.618
+Faridabad	62	17.359	78.298
+Faridabad	342	28.316	79.151
+Faridabad	671	27.701	78.378
+Faridabad	32	25.769	82.301
+Faridabad	32	25.815	82.690
+Faridabad	292	27.050	82.953
+Faridabad	499	26.006	82.993
+Faridabad	719	25.899	81.795
+Faridabad New Town	775	28.374	77.328
+Faridampur	177	27.895	77.559
+Faridampur	411	25.156	87.169
+Faridanagar	693	32.202	75.572
+Faridanpur	26	25.877	83.673
+Faridanpur	652	25.415	81.423
+Faridapur	470	27.787	79.561
+Faridapur	689	27.253	79.571
+Faridapur	470	27.761	79.916
+Faridapur	672	26.429	79.617
+Faridapur	342	28.550	79.352
+Faridapur	342	28.460	79.353
+Faridapur	342	28.260	79.459
+Faridapur	687	27.338	80.112
+Faridapur	687	27.248	80.198
+Faridapur Ganga	342	28.554	79.635
+Faridapur Jagir	342	28.513	79.422
+Faridapur Nawadia	342	28.500	79.628
+Faridewala	567	30.992	74.795
+Faridewala	567	31.061	74.759
+Faridgarh	663	26.512	81.502
+Faridha	26	25.551	83.136
+Faridi Kalan	512	28.736	78.796
+Faridi Khurd	512	28.739	78.802
+Faridipur	598	26.310	82.127
+Faridke	706	29.792	75.445
+Faridkot	564	30.048	74.718
+Faridnagar	617	27.873	78.739
+Faridnagar	576	29.314	78.350
+Faridnagar	512	29.180	78.891
+Faridnagar	117	28.214	78.637
+Faridpet	58	18.289	78.471
+Faridpeta	472	18.306	83.854
+Faridpur	457	29.481	77.048
+Faridpur	298	29.435	76.954
+Faridpur	565	30.547	76.226
+Faridpur	565	30.204	76.578
+Faridpur	117	27.911	79.202
+Faridpur	571	27.215	79.416
+Faridpur	339	29.431	75.837
+Faridpur	88	30.195	77.105
+Faridpur	546	29.308	78.061
+Faridpur	775	28.383	77.378
+Faridpur	638	28.441	77.670
+Faridpur	565	30.409	76.426
+Faridpur	565	30.398	76.631
+Faridpur	638	28.268	77.969
+Faridpur	712	27.742	78.619
+Faridpur	617	27.846	78.815
+Faridpur	544	27.824	78.185
+Faridpur	689	27.666	79.222
+Faridpur	689	27.471	79.350
+Faridpur	470	27.961	79.709
+Faridpur	215	24.292	77.852
+Faridpur	712	27.522	78.282
+Faridpur	617	27.839	78.638
+Faridpur	716	26.499	79.501
+Faridpur	403	27.285	78.709
+Faridpur	251	25.391	83.039
+Faridpur	26	25.667	83.403
+Faridpur	26	25.720	83.434
+Faridpur	591	22.387	77.373
+Faridpur	26	25.447	83.719
+Faridpur	729	25.923	80.627
+Faridpur	464	27.189	79.127
+Faridpur	729	25.843	80.878
+Faridpur	729	25.956	80.943
+Faridpur	689	27.531	79.494
+Faridpur	32	25.947	82.736
+Faridpur	32	25.694	82.707
+Faridpur	652	25.517	81.392
+Faridpur	251	25.273	82.925
+Faridpur	608	25.450	82.132
+Faridpur	631	28.387	76.733
+Faridpur	32	25.582	82.993
+Faridpur	508	27.344	81.200
+Faridpur	715	26.822	81.101
+Faridpur	143	20.644	79.150
+Faridpur	682	26.312	81.135
+Faridpur	483	28.849	78.382
+Faridpur	508	27.136	80.838
+Faridpur	483	28.860	78.506
+Faridpur	647	28.503	78.738
+Faridpur	682	25.914	81.317
+Faridpur	630	26.720	81.673
+Faridpur	554	26.521	82.334
+Faridpur	554	26.400	82.497
+Faridpur	554	26.588	82.571
+Faridpur	554	26.538	82.602
+Faridpur	554	26.476	82.532
+Faridpur	554	26.427	82.580
+Faridpur	554	26.306	82.742
+Faridpur	598	26.235	82.570
+Faridpur	554	26.539	82.844
+Faridpur	554	26.541	82.859
+Faridpur	499	25.844	83.271
+Faridpur	499	26.173	82.830
+Faridpur	554	26.299	83.060
+Faridpur	499	26.094	83.026
+Faridpur	499	26.263	83.251
+Faridpur	652	25.549	81.503
+Faridpur	536	26.376	83.640
+Faridpur	587	26.113	83.511
+Faridpur	561	26.811	83.855
+Faridpur	652	25.441	81.605
+Faridpur	652	25.362	81.604
+Faridpur	487	32.150	75.347
+Faridpur	608	25.552	81.782
+Faridpur	566	31.290	75.153
+Faridpur	508	27.786	80.877
+Faridpur	508	27.686	80.897
+Faridpur	508	27.398	80.957
+Faridpur	508	27.352	80.988
+Faridpur	565	30.544	76.654
+Faridpur	565	30.509	76.569
+Faridpur	449	30.094	77.747
+Faridpur	638	28.297	78.182
+Faridpur	544	28.080	78.087
+Faridpur	544	28.030	78.079
+Faridpur	647	28.249	78.403
+Faridpur	682	26.155	81.252
+Faridpur	642	29.200	79.124
+Faridpur	605	25.549	84.984
+Faridpur	117	28.127	79.142
+Faridpur	342	28.296	79.377
+Faridpur	342	28.410	79.419
+Faridpur	117	28.146	79.300
+Faridpur	541	26.041	84.904
+Faridpur	342	28.740	79.677
+Faridpur	537	25.895	84.072
+Faridpur	605	25.465	84.931
+Faridpur	767	25.117	84.791
+Faridpur	528	25.148	84.865
+Faridpur	528	25.189	84.919
+Faridpur	409	25.091	84.034
+Faridpur	515	25.219	85.834
+Faridpur	691	25.174	85.784
+Faridpur	539	25.302	86.480
+Faridpur	411	25.306	86.879
+Faridpur	411	25.311	86.947
+Faridpur	411	25.137	87.080
+Faridpur	515	25.269	85.226
+Faridpur	528	25.120	85.103
+Faridpur	471	24.608	87.998
+Faridpur	515	25.141	85.249
+Faridpur	361	24.110	87.756
+Faridpur	717	25.719	85.372
+Faridpur	605	25.415	85.334
+Faridpur	323	27.846	80.123
+Faridpur Aima	483	29.023	78.420
+Faridpur Bara	684	28.725	79.770
+Faridpur Bhendi	512	28.999	78.704
+Faridpur Bhogan	576	29.285	78.140
+Faridpur Bhogi	576	29.394	78.169
+Faridpur Chak Tejpur	652	25.521	81.652
+Faridpur Chakolar	117	28.148	79.111
+Faridpur Dalla	576	29.366	78.296
+Faridpur Dulla	576	29.359	78.298
+Faridpur Garhi	483	28.887	78.224
+Faridpur Gosain	757	28.794	77.958
+Faridpur Haji	512	29.065	78.846
+Faridpur Hamir	512	28.783	78.756
+Faridpur Hitaria	554	26.339	83.064
+Faridpur Kalan	776	30.486	75.820
+Faridpur Kasim	512	29.041	78.780
+Faridpur Khurd	776	30.482	75.826
+Faridpur Khushal	647	28.390	78.553
+Faridpur Kondra	554	26.395	82.767
+Faridpur Malhu	576	29.328	78.303
+Faridpur Muttasil Khajuria	342	28.365	79.645
+Faridpur Nitarra	672	26.423	79.717
+Faridpur Nizam	576	29.372	78.279
+Faridpur Parsakhi	652	25.643	81.432
+Faridpur Parwar	663	26.283	81.470
+Faridpur Qazi	576	29.381	78.110
+Faridpur Sadiran	576	29.266	78.264
+Faridpur Saidwara	689	27.500	79.413
+Faridpur Samro	652	25.426	81.457
+Faridpur Sani	117	28.035	79.247
+Faridpur Tappa Haveli	554	26.421	83.053
+Faridpur Usraina	729	25.865	80.949
+Faridpuram	306	15.991	77.720
+Faridsar	374	29.136	73.997
+Faridsar	616	30.108	74.563
+Faridunpur	499	25.991	83.110
+Faring Gora	611	26.109	87.976
+Farioa	638	28.554	78.196
+Farishtipur	30	26.943	81.148
+Farkawn	253	23.079	93.295
+Farman	278	31.298	77.105
+Farmana	485	28.984	76.812
+Farmana Khas	720	29.049	76.349
+Farmanpur	598	26.013	82.355
+Farodabad	576	29.340	78.340
+Faroshapur	26	25.670	83.523
+Faroti	479	31.155	77.051
+Farre	760	25.503	86.621
+Farrukhabad	30	27.025	81.558
+Farrukhnagar	728	28.727	77.375
+Farrukhpur	512	29.122	78.891
+Farrukhpur	342	28.212	79.537
+Farrukhpur Narayanpur	470	27.854	79.783
+Farrukhpur Narayanpur	470	27.844	79.784
+Farrukhpur Nawada	449	30.094	77.682
+Farsadangi	668	26.259	87.637
+Farsadenga	614	25.925	87.740
+Farsaha	684	28.264	79.928
+Farsatar	537	25.809	84.271
+Farsh Majra	639	29.853	76.315
+Farsi	729	25.974	80.930
+Fartaskungar	755	27.990	77.508
+Fartehpur	508	27.549	81.081
+Farukhpur	449	30.239	77.608
+Faruknagar	313	25.951	75.735
+Farzand Ali Jangal	516	27.149	83.507
+Farzand Chaudhri	280	27.118	82.381
+Farzpur	576	29.681	78.261
+Fasiatoli	626	25.518	87.585
+Fasioda	542	20.162	85.232
+Fasipalli	549	20.057	85.055
+Faslaitanr	744	23.922	83.929
+Fasterpur	756	22.107	81.551
+Fata Chak	325	26.714	83.280
+Fataha	107	25.058	85.648
+Fatahabad	554	26.598	82.597
+Fatahela Nagla	671	27.739	78.108
+Fatahia	516	27.072	83.648
+Fataipur	652	25.423	81.391
+Fatakhera	417	25.116	74.437
+Fatanpur	689	27.438	79.338
+Fatanpur	215	24.051	77.963
+Fatanpur	719	25.736	82.125
+Fatanpur	576	29.367	78.276
+Fatanpur	512	29.031	78.811
+Fatanpur	499	26.159	82.787
+Fatanpur	499	26.034	82.907
+Fatanpur	499	26.024	83.032
+Fatanpur	541	25.804	84.825
+Fateatoli	563	23.304	85.245
+Fatebar	678	22.446	87.627
+Fategarh	322	22.427	76.787
+Fateh Ali	515	25.149	85.535
+Fateh Ali Khera	312	26.498	80.779
+Fateh Ali Shah Khangah	566	31.271	75.825
+Fateh Alipur Paha	576	29.431	78.666
+Fateh Barsian	598	26.455	81.887
+Fateh Bigha	515	25.378	85.346
+Fateh Chak	292	27.119	82.575
+Fateh Chak	26	25.676	83.530
+Fateh Chak	260	31.467	74.923
+Fateh Chak	691	25.261	85.724
+Fateh Garhi	403	27.265	78.349
+Fateh Jalal	369	31.398	75.484
+Fateh Jot	280	27.404	82.255
+Fateh ka Dera	301	34.019	73.950
+Fateh ka Pura	484	26.180	77.888
+Fateh Kadal	612	34.089	74.808
+Fateh Khera	715	26.613	81.009
+Fateh Kherwa	508	27.194	80.919
+Fateh Khirk	481	25.071	78.946
+Fateh ki Pol	446	26.012	74.264
+Fateh Nagla	544	27.936	77.848
+Fateh Nagla	117	28.160	78.863
+Fateh Nagla	117	28.221	79.011
+Fateh Purwa	646	25.565	80.188
+Fateh Purwa	463	25.531	80.480
+Fateh Purwa	508	27.403	81.165
+Fateh Purwa	543	27.111	81.972
+Fateh Purwa	715	26.853	81.075
+Fateh Purwa	682	26.271	81.150
+Fateh Purwa	30	27.330	81.287
+Fateh Purwa	508	27.347	81.368
+Fateh Purwa	682	26.226	81.295
+Fateh Raitola	537	25.806	84.542
+Fateh Sarai	682	26.218	80.938
+Fateh Sarai	26	25.807	83.780
+Fateh Sarai	30	26.969	81.245
+Fateh Shahpur	652	25.671	81.362
+Fateh Singhwali	217	27.653	71.608
+Fateh Singhwali	567	30.970	74.708
+Fateh Yar Khera	312	26.448	80.850
+Fateh Zahurpur	554	26.535	82.639
+Fateha	137	24.876	84.435
+Fateha	137	24.848	84.475
+Fateha	531	25.607	85.867
+Fateha	539	25.152	86.603
+Fatehabad	611	26.483	88.300
+Fatehabad	638	28.401	77.933
+Fatehabad	410	24.703	78.115
+Fatehabad	729	26.041	80.996
+Fatehabad	30	26.910	81.200
+Fatehabad	576	29.129	78.416
+Fatehabad	638	28.205	78.234
+Fatehabad	638	28.159	78.051
+Fatehabad	682	26.054	81.372
+Fatehabad	767	25.138	84.541
+Fatehabad	395	26.065	84.972
+Fatehabad	717	25.748	85.264
+Fatehabad Ahir	482	27.932	76.678
+Fatehabad Burhan	717	25.820	85.241
+Fatehabad Chandrawatiganj	661	23.003	75.656
+Fatehabad Nithaura	728	28.767	77.314
+Fatehalanka	68	16.314	80.838
+Fatehali Ka Bas	544	27.692	77.814
+Fatehallahpur	508	27.331	81.380
+Fatehanpur	687	27.265	80.074
+Fatehbada	24	16.718	81.096
+Fatehchand	605	25.397	85.736
+Fatehchandpur	449	29.704	77.330
+Fatehgad	148	33.738	75.185
+Fatehgad	148	33.736	75.175
+Fatehgadh	108	23.701	70.847
+Fatehganj	553	28.906	79.028
+Fatehganj	342	28.307	79.222
+Fatehganj	388	22.220	82.825
+Fatehganj	533	25.019	80.407
+Fatehganj	608	25.543	82.019
+Fatehganj	32	25.738	82.611
+Fatehganj	251	25.308	82.902
+Fatehganj	312	26.479	80.777
+Fatehganj	30	26.777	81.495
+Fatehganj	30	26.661	81.386
+Fatehganj	663	26.437	81.454
+Fatehganj	598	26.330	81.934
+Fatehganj	280	27.214	82.466
+Fatehganj	630	26.777	82.149
+Fatehganj	499	26.004	82.803
+Fatehganj	474	21.087	80.588
+Fatehganj	642	29.082	79.214
+Fatehganj	137	25.054	84.530
+Fatehganj	342	28.427	79.662
+Fatehganj	409	25.334	84.244
+Fatehganj	463	25.091	80.671
+Fatehganj	663	26.438	81.502
+Fatehganj Sharki	342	28.079	79.638
+Fatehgarh	594	30.533	75.717
+Fatehgarh	446	26.132	75.025
+Fatehgarh	336	24.797	76.964
+Fatehgarh	549	20.300	85.328
+Fatehgarh	88	29.996	77.173
+Fatehgarh	502	30.145	76.673
+Fatehgarh	788	30.720	76.766
+Fatehgarh	117	27.815	79.328
+Fatehgarh	710	29.871	75.498
+Fatehgarh	457	29.613	76.695
+Fatehgarh	3	30.499	74.125
+Fatehgarh	88	30.177	77.386
+Fatehgarh	594	30.421	75.684
+Fatehgarh	731	30.414	74.938
+Fatehgarh	296	31.518	75.914
+Fatehgarh	675	30.936	76.303
+Fatehgarh	736	30.826	76.485
+Fatehgarh	736	30.916	76.410
+Fatehgarh	502	30.096	76.476
+Fatehgarh	633	30.829	76.614
+Fatehgarh	692	30.470	76.945
+Fatehgarh	367	29.168	76.452
+Fatehgarh	712	27.571	79.167
+Fatehgarh	215	24.053	77.269
+Fatehgarh	543	27.377	81.999
+Fatehgarh	32	26.016	82.534
+Fatehgarh	608	25.594	81.765
+Fatehgarh	693	32.220	75.598
+Fatehgarh	296	31.869	75.665
+Fatehgarh	566	31.237	75.825
+Fatehgarh	446	26.201	74.371
+Fatehgarh	446	26.144	74.300
+Fatehgarh	446	26.068	74.574
+Fatehgarh	353	25.538	75.361
+Fatehgarh	638	28.245	78.101
+Fatehgarh	222	31.663	74.976
+Fatehgarh	217	26.470	71.180
+Fatehgarh	649	30.671	76.279
+Fatehgarh Bhadsaun	594	30.327	76.033
+Fatehgarh Chatamli	736	30.861	76.576
+Fatehgarh Chhanan	565	30.208	76.081
+Fatehgarh Dih	280	27.383	82.356
+Fatehgarh Gujran	675	30.979	75.808
+Fatehgarh Gujran	675	30.954	76.122
+Fatehgarh Jattan	675	30.953	76.118
+Fatehgarh Jharauli	502	30.168	76.800
+Fatehgarh Korotana	500	30.881	75.211
+Fatehgarh Lakha	369	31.019	75.854
+Fatehgarh Manuan	649	30.710	76.314
+Fatehgarh Niara	296	31.523	75.853
+Fatehgarh Panjtur	500	31.053	75.111
+Fatehgarh Sabhra	567	31.122	74.883
+Fatehgarh Sahnawali	710	29.822	75.330
+Fatehgarh Sibian	675	30.878	75.409
+Fatehgarh Sikri	566	31.615	75.491
+Fatehgarhi	544	27.910	77.775
+Fatehgarhi	638	28.281	77.908
+Fatehgarhi	544	27.940	78.164
+Fatehgarhi	464	27.166	79.245
+Fatehgarhi	173	23.228	74.080
+Fatehgrah	782	28.656	76.227
+Fatehjangpur	464	27.400	78.980
+Fatehjangpur	605	25.555	85.272
+Fatehmalpur	508	27.665	80.864
+Fatehmiyan Purwa	608	25.403	81.871
+Fatehnagar	772	28.632	77.102
+Fatehnagar	617	27.745	78.641
+Fatehnagar	424	17.459	78.452
+Fatehnagar	536	26.457	83.665
+Fatehnagar	687	27.181	80.592
+Fatehnagar	508	27.401	80.684
+Fatehnagar	614	25.769	87.643
+Fatehnagar	626	25.424	87.685
+Fatehnagar Karsuman	729	25.872	80.772
+Fatehpor	148	33.655	75.158
+Fatehpur	38	32.100	75.936
+Fatehpur	784	30.045	77.761
+Fatehpur	639	29.776	76.566
+Fatehpur	492	28.017	74.967
+Fatehpur	544	27.988	77.737
+Fatehpur	118	24.630	85.225
+Fatehpur	522	24.192	79.521
+Fatehpur	361	24.081	87.731
+Fatehpur	591	22.702	78.514
+Fatehpur	4	22.286	88.236
+Fatehpur	78	20.648	75.883
+Fatehpur	529	22.939	88.583
+Fatehpur	1	33.757	74.228
+Fatehpur	505	33.212	74.032
+Fatehpur	675	30.643	76.088
+Fatehpur	485	28.925	76.981
+Fatehpur	448	30.473	77.769
+Fatehpur	448	30.441	77.752
+Fatehpur	449	29.920	77.244
+Fatehpur	449	29.743	77.271
+Fatehpur	449	29.736	77.426
+Fatehpur	613	29.824	78.618
+Fatehpur	565	30.523	76.148
+Fatehpur	732	30.668	76.862
+Fatehpur	633	30.576	76.810
+Fatehpur	633	30.553	76.900
+Fatehpur	352	24.004	78.948
+Fatehpur	117	27.969	79.018
+Fatehpur	464	27.138	79.398
+Fatehpur	464	27.075	79.388
+Fatehpur	687	27.597	79.727
+Fatehpur	470	27.531	79.695
+Fatehpur	571	27.086	79.814
+Fatehpur	571	27.024	79.916
+Fatehpur	571	26.977	79.719
+Fatehpur	571	26.919	79.686
+Fatehpur	571	26.855	79.690
+Fatehpur	716	26.835	79.675
+Fatehpur	716	26.777	79.590
+Fatehpur	545	28.255	76.910
+Fatehpur	710	29.776	75.399
+Fatehpur	505	33.422	74.308
+Fatehpur	692	30.547	77.107
+Fatehpur	88	30.223	77.115
+Fatehpur	88	30.124	77.341
+Fatehpur	535	30.490	77.557
+Fatehpur	449	30.306	77.598
+Fatehpur	482	27.305	76.761
+Fatehpur	482	27.372	76.953
+Fatehpur	576	29.572	78.068
+Fatehpur	338	23.575	78.338
+Fatehpur	447	26.208	76.646
+Fatehpur	447	26.877	76.897
+Fatehpur	328	29.541	77.122
+Fatehpur	328	29.364	77.274
+Fatehpur	449	29.674	77.713
+Fatehpur	133	21.152	78.123
+Fatehpur	133	21.424	78.305
+Fatehpur	67	20.647	78.068
+Fatehpur	701	29.080	77.562
+Fatehpur	573	24.898	73.610
+Fatehpur	335	25.581	76.736
+Fatehpur	500	30.959	75.336
+Fatehpur	500	30.956	75.344
+Fatehpur	597	29.992	77.911
+Fatehpur	675	30.899	75.777
+Fatehpur	728	28.825	77.537
+Fatehpur	589	28.444	77.589
+Fatehpur	296	31.667	75.840
+Fatehpur	296	31.581	75.812
+Fatehpur	309	25.533	75.228
+Fatehpur	16	24.204	76.492
+Fatehpur	336	24.284	76.874
+Fatehpur	757	28.806	77.987
+Fatehpur	638	28.593	77.900
+Fatehpur	510	21.269	81.014
+Fatehpur	334	26.333	78.447
+Fatehpur	334	26.490	78.422
+Fatehpur	484	25.970	78.222
+Fatehpur	565	30.181	76.230
+Fatehpur	736	30.920	76.359
+Fatehpur	649	30.752	76.434
+Fatehpur	565	30.416	76.323
+Fatehpur	565	30.279	76.261
+Fatehpur	544	27.976	77.945
+Fatehpur	736	30.964	76.595
+Fatehpur	633	30.843	76.664
+Fatehpur	633	30.901	76.653
+Fatehpur	638	28.283	77.899
+Fatehpur	75	18.704	77.831
+Fatehpur	31	18.195	77.793
+Fatehpur	71	17.424	77.173
+Fatehpur	71	17.513	77.441
+Fatehpur	403	27.274	78.431
+Fatehpur	143	20.630	78.403
+Fatehpur	111	20.421	78.980
+Fatehpur	544	27.643	77.979
+Fatehpur	712	27.623	78.728
+Fatehpur	522	23.987	79.732
+Fatehpur	617	27.792	78.751
+Fatehpur	617	27.772	78.918
+Fatehpur	177	27.367	77.895
+Fatehpur	617	27.651	78.915
+Fatehpur	290	26.960	78.897
+Fatehpur	712	27.459	79.229
+Fatehpur	62	17.452	78.119
+Fatehpur	368	21.800	79.594
+Fatehpur	470	27.851	79.522
+Fatehpur	687	27.520	79.939
+Fatehpur	114	27.781	77.097
+Fatehpur	687	27.487	79.784
+Fatehpur	436	25.414	77.643
+Fatehpur	712	27.498	78.872
+Fatehpur	410	24.347	77.751
+Fatehpur	215	24.124	77.908
+Fatehpur	617	27.811	78.676
+Fatehpur	716	26.646	79.691
+Fatehpur	672	26.438	79.776
+Fatehpur	403	27.458	78.627
+Fatehpur	712	27.372	78.733
+Fatehpur	672	26.169	79.977
+Fatehpur	433	25.818	79.062
+Fatehpur	664	25.217	80.367
+Fatehpur	615	25.309	79.854
+Fatehpur	209	21.650	76.241
+Fatehpur	29	21.336	76.241
+Fatehpur	209	21.805	76.354
+Fatehpur	209	21.973	76.483
+Fatehpur	26	25.574	83.120
+Fatehpur	725	25.280	83.055
+Fatehpur	201	25.169	83.039
+Fatehpur	725	25.074	83.148
+Fatehpur	436	25.599	78.156
+Fatehpur	26	25.568	83.291
+Fatehpur	436	25.212	78.125
+Fatehpur	725	25.051	83.319
+Fatehpur	504	25.933	78.689
+Fatehpur	26	25.763	83.675
+Fatehpur	26	25.422	83.676
+Fatehpur	537	25.623	83.982
+Fatehpur	409	25.025	83.992
+Fatehpur	133	21.039	77.953
+Fatehpur	646	25.689	80.098
+Fatehpur	433	25.637	78.922
+Fatehpur	664	25.269	80.342
+Fatehpur	215	23.898	78.004
+Fatehpur	317	16.856	78.003
+Fatehpur	763	17.558	79.693
+Fatehpur	16	23.990	76.442
+Fatehpur	464	27.041	79.157
+Fatehpur	689	27.567	79.447
+Fatehpur	719	25.958	82.077
+Fatehpur	719	25.770	82.057
+Fatehpur	719	25.909	82.239
+Fatehpur	251	25.481	82.741
+Fatehpur	251	25.418	82.804
+Fatehpur	251	25.468	82.963
+Fatehpur	201	25.165	82.979
+Fatehpur	682	26.294	80.922
+Fatehpur	251	25.531	82.879
+Fatehpur	610	28.501	76.811
+Fatehpur	576	29.418	78.469
+Fatehpur	576	29.381	78.265
+Fatehpur	576	29.354	78.373
+Fatehpur	323	27.811	81.100
+Fatehpur	323	27.820	81.193
+Fatehpur	508	27.339	81.238
+Fatehpur	294	27.650	81.558
+Fatehpur	294	27.594	81.576
+Fatehpur	537	25.794	83.927
+Fatehpur	543	27.112	81.849
+Fatehpur	715	26.796	81.047
+Fatehpur	715	26.779	81.170
+Fatehpur	30	26.958	81.284
+Fatehpur	30	26.895	81.396
+Fatehpur	30	26.732	81.416
+Fatehpur	576	29.071	78.540
+Fatehpur	576	29.429	78.807
+Fatehpur	512	29.041	78.876
+Fatehpur	663	26.465	81.496
+Fatehpur	508	27.124	80.823
+Fatehpur	508	27.129	80.837
+Fatehpur	715	27.019	80.990
+Fatehpur	469	26.309	80.484
+Fatehpur	294	27.192	81.508
+Fatehpur	543	27.084	81.578
+Fatehpur	483	28.627	78.310
+Fatehpur	483	28.563	78.382
+Fatehpur	543	27.056	81.685
+Fatehpur	638	28.324	78.266
+Fatehpur	483	28.804	78.500
+Fatehpur	483	28.810	78.583
+Fatehpur	512	28.655	78.704
+Fatehpur	663	26.557	81.600
+Fatehpur	598	26.541	81.747
+Fatehpur	647	28.170	78.569
+Fatehpur	647	28.068	78.570
+Fatehpur	719	26.006	81.924
+Fatehpur	619	27.543	82.035
+Fatehpur	117	28.296	78.892
+Fatehpur	280	27.359	82.447
+Fatehpur	280	27.119	82.396
+Fatehpur	543	27.045	82.500
+Fatehpur	292	27.208	82.603
+Fatehpur	292	27.131	82.643
+Fatehpur	292	27.108	82.914
+Fatehpur	630	26.765	82.048
+Fatehpur	543	26.847	82.211
+Fatehpur	630	26.747	82.070
+Fatehpur	630	26.637	82.119
+Fatehpur	630	26.743	82.191
+Fatehpur	598	26.425	82.011
+Fatehpur	598	26.273	82.139
+Fatehpur	598	26.272	82.024
+Fatehpur	598	26.214	82.115
+Fatehpur	154	26.793	82.387
+Fatehpur	554	26.545	82.486
+Fatehpur	554	26.543	82.451
+Fatehpur	499	25.843	83.204
+Fatehpur	154	26.997	82.747
+Fatehpur	554	26.582	82.588
+Fatehpur	554	26.311	82.501
+Fatehpur	554	26.450	82.640
+Fatehpur	554	26.301	82.716
+Fatehpur	554	26.485	82.586
+Fatehpur	648	26.850	82.926
+Fatehpur	587	25.863	83.326
+Fatehpur	587	25.904	83.364
+Fatehpur	587	25.912	83.405
+Fatehpur	554	26.282	82.823
+Fatehpur	554	26.392	82.814
+Fatehpur	554	26.437	82.949
+Fatehpur	499	26.126	82.802
+Fatehpur	499	26.013	82.751
+Fatehpur	499	26.170	82.897
+Fatehpur	292	27.194	83.056
+Fatehpur	292	27.099	83.055
+Fatehpur	648	27.026	83.020
+Fatehpur	325	27.044	83.359
+Fatehpur	325	26.997	83.229
+Fatehpur	499	26.075	83.121
+Fatehpur	325	26.818	83.395
+Fatehpur	325	26.421	83.264
+Fatehpur	499	26.268	83.278
+Fatehpur	325	26.356	83.418
+Fatehpur	608	25.503	81.683
+Fatehpur	608	25.597	81.678
+Fatehpur	536	26.419	83.648
+Fatehpur	587	26.056	83.504
+Fatehpur	537	26.063	83.832
+Fatehpur	26	25.699	83.582
+Fatehpur	693	32.314	75.437
+Fatehpur	608	25.276	81.925
+Fatehpur	296	32.019	75.735
+Fatehpur	53	20.240	75.785
+Fatehpur	144	22.111	80.359
+Fatehpur	468	22.929	80.677
+Fatehpur	487	31.882	75.054
+Fatehpur	260	31.485	75.166
+Fatehpur	171	21.463	80.120
+Fatehpur	566	31.444	75.287
+Fatehpur	369	31.217	75.365
+Fatehpur	566	31.570	75.572
+Fatehpur	296	31.941	75.835
+Fatehpur	296	31.771	75.785
+Fatehpur	687	27.179	80.723
+Fatehpur	687	27.091	80.611
+Fatehpur	687	27.092	80.624
+Fatehpur	687	27.087	80.677
+Fatehpur	687	27.065	80.620
+Fatehpur	323	27.963	80.781
+Fatehpur	323	27.880	80.802
+Fatehpur	508	27.752	80.756
+Fatehpur	508	27.736	80.868
+Fatehpur	508	27.647	80.780
+Fatehpur	508	27.597	80.910
+Fatehpur	508	27.533	80.893
+Fatehpur	508	27.385	80.842
+Fatehpur	508	27.371	80.776
+Fatehpur	369	31.048	75.560
+Fatehpur	362	32.562	76.075
+Fatehpur	38	32.207	76.368
+Fatehpur	446	26.145	74.375
+Fatehpur	327	31.773	76.050
+Fatehpur	588	30.752	76.967
+Fatehpur	533	24.019	79.880
+Fatehpur	449	30.190	77.675
+Fatehpur	322	23.042	76.158
+Fatehpur	448	30.151	78.114
+Fatehpur	448	30.155	78.143
+Fatehpur	613	30.217	78.770
+Fatehpur	365	30.236	78.931
+Fatehpur	613	29.798	78.924
+Fatehpur	483	28.905	78.248
+Fatehpur	638	28.449	78.037
+Fatehpur	294	27.547	81.484
+Fatehpur	30	27.077	81.253
+Fatehpur	663	26.419	81.652
+Fatehpur	640	26.105	84.281
+Fatehpur	640	26.077	84.493
+Fatehpur	137	25.013	84.496
+Fatehpur	642	29.117	79.183
+Fatehpur	377	25.444	84.748
+Fatehpur	348	22.814	74.718
+Fatehpur	552	29.423	79.328
+Fatehpur	552	29.257	79.455
+Fatehpur	377	25.223	84.536
+Fatehpur	541	25.780	84.974
+Fatehpur	537	26.005	84.151
+Fatehpur	476	26.884	84.372
+Fatehpur	476	26.716	84.530
+Fatehpur	117	28.011	79.207
+Fatehpur	642	28.955	79.429
+Fatehpur	117	28.119	79.331
+Fatehpur	342	28.245	79.384
+Fatehpur	704	26.375	84.593
+Fatehpur	704	26.337	84.757
+Fatehpur	541	26.180	84.888
+Fatehpur	342	28.301	79.529
+Fatehpur	470	28.120	79.685
+Fatehpur	605	25.342	84.787
+Fatehpur	605	25.318	84.825
+Fatehpur	605	25.336	84.908
+Fatehpur	605	25.457	84.935
+Fatehpur	605	25.237	84.802
+Fatehpur	528	25.171	84.932
+Fatehpur	528	25.078	84.998
+Fatehpur	528	25.064	85.000
+Fatehpur	621	25.409	84.005
+Fatehpur	377	25.291	84.453
+Fatehpur	137	24.840	84.274
+Fatehpur	137	24.943	84.642
+Fatehpur	118	24.840	84.698
+Fatehpur	118	24.546	84.687
+Fatehpur	118	24.475	84.567
+Fatehpur	118	24.429	84.645
+Fatehpur	691	25.012	85.854
+Fatehpur	92	14.422	75.638
+Fatehpur	515	25.221	85.715
+Fatehpur	515	25.204	85.680
+Fatehpur	138	25.842	85.993
+Fatehpur	531	25.521	85.927
+Fatehpur	107	24.754	85.458
+Fatehpur	107	24.888	85.432
+Fatehpur	107	24.756	85.520
+Fatehpur	557	26.308	86.054
+Fatehpur	592	26.142	86.122
+Fatehpur	138	25.812	86.018
+Fatehpur	531	25.452	86.110
+Fatehpur	590	25.059	86.035
+Fatehpur	590	25.066	86.077
+Fatehpur	531	25.398	86.278
+Fatehpur	662	25.661	86.739
+Fatehpur	411	25.239	86.668
+Fatehpur	658	25.781	86.962
+Fatehpur	525	24.931	86.010
+Fatehpur	525	24.808	86.185
+Fatehpur	508	27.449	80.609
+Fatehpur	508	27.288	80.659
+Fatehpur	687	27.251	80.597
+Fatehpur	222	31.598	74.839
+Fatehpur	290	26.630	79.186
+Fatehpur	118	24.780	84.862
+Fatehpur	118	24.880	84.876
+Fatehpur	118	24.981	84.927
+Fatehpur	118	24.922	84.982
+Fatehpur	118	24.584	84.967
+Fatehpur	668	26.246	87.074
+Fatehpur	668	26.269	87.083
+Fatehpur	668	26.281	87.108
+Fatehpur	511	26.429	87.683
+Fatehpur	411	25.246	87.038
+Fatehpur	751	25.152	87.310
+Fatehpur	614	25.827	87.543
+Fatehpur	541	25.917	85.023
+Fatehpur	717	25.996	85.154
+Fatehpur	605	25.373	85.115
+Fatehpur	515	25.362	85.236
+Fatehpur	626	25.520	87.643
+Fatehpur	461	25.160	87.744
+Fatehpur	626	25.799	87.860
+Fatehpur	611	25.863	87.989
+Fatehpur	626	25.573	87.899
+Fatehpur	626	25.697	87.997
+Fatehpur	412	25.297	87.861
+Fatehpur	659	24.549	87.565
+Fatehpur	118	25.051	85.142
+Fatehpur	118	25.024	85.206
+Fatehpur	659	24.659	87.860
+Fatehpur	361	24.294	87.907
+Fatehpur	361	24.457	87.886
+Fatehpur	395	25.979	85.306
+Fatehpur	717	25.956	85.262
+Fatehpur	717	25.777	85.311
+Fatehpur	717	25.878	85.357
+Fatehpur	515	25.012	85.386
+Fatehpur	515	25.212	85.338
+Fatehpur	515	25.107	85.452
+Fatehpur	515	25.265	85.567
+Fatehpur	605	25.386	85.649
+Fatehpur	687	27.533	80.112
+Fatehpur	687	27.584	80.123
+Fatehpur	687	27.716	80.100
+Fatehpur	687	27.585	80.201
+Fatehpur	687	27.293	80.149
+Fatehpur	687	27.116	80.043
+Fatehpur	687	27.002	80.091
+Fatehpur	323	27.806	80.417
+Fatehpur	328	29.465	77.377
+Fatehpur	687	27.567	80.016
+Fatehpur	138	25.590	85.637
+Fatehpur	30	27.000	81.339
+Fatehpur	760	25.397	86.674
+Fatehpur	771	24.114	87.004
+Fatehpur	774	23.433	84.567
+Fatehpur	398	22.940	84.130
+Fatehpur	452	24.256	85.950
+Fatehpur	452	24.512	86.223
+Fatehpur	452	24.070	86.074
+Fatehpur	525	24.817	86.443
+Fatehpur	525	24.815	86.461
+Fatehpur	525	24.812	86.359
+Fatehpur	525	24.416	86.409
+Fatehpur	452	24.111	86.471
+Fatehpur	401	24.037	86.373
+Fatehpur	452	24.073	86.271
+Fatehpur	477	28.999	77.357
+Fatehpur	649	30.671	76.418
+Fatehpur	508	27.415	80.721
+Fatehpur	508	27.329	80.741
+Fatehpur	716	26.521	79.451
+Fatehpur Abu	483	28.771	78.519
+Fatehpur Anandipur	403	27.096	78.433
+Fatehpur Atta	589	28.319	77.513
+Fatehpur Bahera	671	27.635	78.375
+Fatehpur Baini	716	26.621	79.455
+Fatehpur Bakautia	672	26.820	79.861
+Fatehpur Bala	138	25.834	85.693
+Fatehpur Bela	652	25.565	81.317
+Fatehpur Bhangwan	369	31.061	75.179
+Fatehpur Bhatauli	499	25.815	83.173
+Fatehpur Bhau	647	28.611	78.463
+Fatehpur Biloch	775	28.257	77.372
+Fatehpur Bishnoi	512	28.897	78.664
+Fatehpur Bulandi	576	29.147	78.523
+Fatehpur Bundauna	608	25.519	81.783
+Fatehpur Buzurg	470	28.008	79.928
+Fatehpur Buzurg	717	25.658	85.434
+Fatehpur Chamar	597	29.739	78.064
+Fatehpur Chandarai	403	26.993	78.699
+Fatehpur Chandila	775	28.417	77.305
+Fatehpur Chanwar	587	26.090	83.657
+Fatehpur Chaugawan	687	27.069	80.036
+Fatehpur Dal	647	28.468	78.863
+Fatehpur Deo	647	28.649	78.440
+Fatehpur Dhibra	605	25.524	85.067
+Fatehpur Dih	280	27.369	82.452
+Fatehpur Durahra	587	26.145	83.599
+Fatehpur Durga Parshad	342	28.529	79.414
+Fatehpur Gaind	687	27.682	79.993
+Fatehpur Gaisra	470	27.935	79.719
+Fatehpur Gani	464	27.196	79.294
+Fatehpur Garhi	565	30.527	76.660
+Fatehpur Ghat	689	27.450	79.568
+Fatehpur Ghazi	687	27.688	80.031
+Fatehpur Hansapur	701	29.202	77.957
+Fatehpur Itwa	26	25.618	83.635
+Fatehpur Jadon	638	28.321	77.728
+Fatehpur Jamrawan	30	26.646	81.204
+Fatehpur Jattan	565	30.421	76.496
+Fatehpur Jhuggian	500	31.001	75.143
+Fatehpur Jutawali	586	29.925	74.532
+Fatehpur Ka Pura	336	24.280	76.882
+Fatehpur Kaikha	403	27.002	78.594
+Fatehpur Kakardila	554	26.392	82.585
+Fatehpur Kalan	121	27.706	76.131
+Fatehpur Kalan	576	29.279	78.188
+Fatehpur Kalan	617	27.912	78.713
+Fatehpur Kalan	725	25.215	83.294
+Fatehpur Kalan	296	31.211	76.124
+Fatehpur Kalan	30	26.888	81.644
+Fatehpur Kamali	717	25.604	85.483
+Fatehpur Kamasin	630	26.524	82.278
+Fatehpur Karam	716	26.499	79.414
+Fatehpur Katena	403	27.189	78.554
+Fatehpur Khadar	483	28.773	78.211
+Fatehpur Khalsa	712	27.570	78.453
+Fatehpur Khas	403	27.302	78.586
+Fatehpur Khas	512	28.773	78.722
+Fatehpur Khurd	114	27.482	76.932
+Fatehpur Khurd	725	25.150	83.283
+Fatehpur Khurd	296	31.240	76.090
+Fatehpur Khurd	630	26.756	81.704
+Fatehpur Khurd	470	28.011	79.732
+Fatehpur ki Dhani	121	27.125	75.687
+Fatehpur ki Mandaiyan	647	28.077	78.588
+Fatehpur Kunri	117	28.141	78.848
+Fatehpur Ladabas	638	28.519	77.732
+Fatehpur Laknmi	716	26.630	79.415
+Fatehpur Lal	576	29.335	78.529
+Fatehpur Manikpur	554	26.306	82.803
+Fatehpur Maraon	587	26.133	83.703
+Fatehpur Mawaia	663	26.229	81.460
+Fatehpur Mazra Baragaon	403	27.140	78.645
+Fatehpur Milk	544	28.021	77.546
+Fatehpur Milki	717	25.787	85.419
+Fatehpur Mohanpur	617	27.771	78.926
+Fatehpur Muafi	712	27.722	78.619
+Fatehpur Muafi	608	25.486	82.146
+Fatehpur Muafi	508	27.659	80.771
+Fatehpur Mubarak	717	25.796	85.419
+Fatehpur Muhibpur	554	26.367	82.759
+Fatehpur Mumtazabad	630	26.614	82.274
+Fatehpur Nagla Hari	638	28.318	78.097
+Fatehpur Narain Singh	403	27.226	78.533
+Fatehpur Narayan	701	28.865	77.991
+Fatehpur Nasirpur	403	26.980	78.635
+Fatehpur Nattha	512	28.591	78.797
+Fatehpur Nurpur	554	26.531	82.831
+Fatehpur Pakri	554	26.416	82.531
+Fatehpur Pakri	717	25.833	85.362
+Fatehpur Parauli	689	27.487	79.269
+Fatehpur Parsakhi	652	25.619	81.438
+Fatehpur Pat	403	27.432	78.541
+Fatehpur Patrauli Pachchim	533	25.008	80.346
+Fatehpur Peliyon	449	30.189	77.831
+Fatehpur Prem	701	29.232	78.088
+Fatehpur Puthi	477	29.062	77.341
+Fatehpur Qutbhar	30	27.035	81.175
+Fatehpur Rai Sahib	689	27.243	79.612
+Fatehpur Rajputan	565	30.270	76.457
+Fatehpur Rajputan	222	31.641	75.002
+Fatehpur Ram	717	25.793	85.338
+Fatehpur Ramu	716	26.625	79.388
+Fatehpur Rasulabad	672	26.601	79.827
+Fatehpur Sakta	647	28.740	78.484
+Fatehpur Sanrha	767	25.191	84.613
+Fatehpur Sarai	647	28.560	78.656
+Fatehpur Shahbaz	717	25.570	85.344
+Fatehpur Shamshoi	647	28.383	78.723
+Fatehpur Sharifnagar	647	28.401	78.603
+Fatehpur Shiughulam	687	27.614	80.020
+Fatehpur Sikandar	26	25.587	83.565
+Fatehpur South	469	26.404	80.289
+Fatehpur Thakuran	342	28.317	79.360
+Fatehpur Thheri	633	30.753	76.538
+Fatehpur Tikari	729	25.816	81.130
+Fatehpur Tunbi	88	30.336	77.252
+Fatehpur Uttaman	647	28.511	78.611
+Fatehpur Zamima Munda	470	28.014	79.936
+Fatehpur Zunar	597	29.746	78.063
+Fatehpura	173	23.257	74.039
+Fatehpura	596	34.198	74.771
+Fatehpura	313	25.774	75.627
+Fatehpura	742	26.352	79.227
+Fatehpura	121	26.878	75.568
+Fatehpura	121	27.557	76.041
+Fatehpura	482	27.334	76.670
+Fatehpura	300	28.010	75.881
+Fatehpura	547	27.217	77.716
+Fatehpura	547	26.925	78.042
+Fatehpura	547	26.845	78.708
+Fatehpura	482	27.949	76.349
+Fatehpura	352	23.823	78.597
+Fatehpura	300	28.290	75.786
+Fatehpura	273	25.318	73.342
+Fatehpura	273	25.641	73.316
+Fatehpura	573	25.281	73.999
+Fatehpura	573	24.994	73.979
+Fatehpura	446	26.410	74.404
+Fatehpura	309	25.779	74.414
+Fatehpura	309	25.397	74.278
+Fatehpura	121	27.172	75.813
+Fatehpuram	182	17.896	79.261
+Fatehpuram	75	18.847	78.302
+Fatehpuri	443	29.646	75.843
+Fatehpuri	610	28.526	76.584
+Fatehpuri Pipa	520	28.183	76.682
+Fatehpuri Pipa	520	28.330	76.434
+Fatehpuria	446	26.099	74.300
+Fatehpurkheri	546	29.298	77.395
+Fatehpurmendoki	347	23.560	76.110
+Fatehpurtoli	563	23.253	85.545
+Fatehpurwa	294	27.348	81.731
+Fatehpurwa	508	27.230	81.027
+Fatehpurwa	294	27.520	81.385
+Fatehshahpur	719	25.832	81.526
+Fatehshapuram	182	17.757	79.222
+Fatehsinghpura	116	26.392	76.310
+Fatehtoli	396	26.607	84.846
+Fatehtoli	563	23.333	85.508
+Fatehulla Chak	537	26.042	84.049
+Fatehullaganj	117	28.096	78.896
+Fatehullaganj	342	28.134	79.471
+Fatehullah Chak	717	25.885	85.316
+Fatehullah Shahwala	500	31.036	75.114
+Fatehullahganj	512	29.188	78.864
+Fatehullahganj	647	28.702	78.649
+Fatehullahpur	576	29.583	78.233
+Fatehullahpur	701	28.940	77.715
+Fatehullahpur	671	27.373	78.132
+Fatehullahpur	689	27.253	79.611
+Fatehullahpur	26	25.675	83.890
+Fatehullahpur	26	25.664	83.919
+Fatehullahpur	483	29.028	78.167
+Fatehullahpur	30	26.815	81.333
+Fatehullahpur	554	26.402	82.544
+Fatehullahpur	633	30.748	76.670
+Fatehullahpur	449	30.221	77.611
+Fatehullahpur	361	24.479	87.841
+Fatehullahpur Jalai	576	29.349	78.547
+Fatehullanpur	26	25.574	83.481
+Fatehwal	222	31.546	75.208
+Fatehwala	567	31.106	74.826
+Fatehwala	553	29.046	79.021
+Fatehwali	301	34.076	74.237
+Fatehwali	487	31.894	74.935
+Fatelipur	671	27.793	78.446
+Fatenagar	571	27.156	79.536
+Fatenganj	684	28.531	79.917
+Fatenohi	479	31.117	77.094
+Fatenpur Bunga	736	31.144	76.580
+Fatepur	604	19.550	85.254
+Fatepur	158	18.198	76.518
+Fatepur	50	16.241	77.282
+Fatepur	72	16.637	76.508
+Fatepur	134	24.111	72.466
+Fatepur	417	25.089	74.903
+Fatepur	212	23.907	73.022
+Fatepura	167	23.093	73.160
+Fatepura	125	23.212	73.112
+Fatepura	513	23.844	73.713
+Fatesara	300	28.036	75.380
+Fatgaon Badni	607	15.119	75.545
+Fathapur	508	27.438	81.111
+Fathimanagar	61	17.980	79.532
+Fathpur	303	20.433	85.633
+Fathu Chak	497	32.441	75.340
+Fatia Muwara	125	23.119	73.214
+Fatianpur	323	27.913	80.113
+Fatiha	177	27.330	77.746
+Fatimamakkan	390	11.731	79.184
+Fatimapur	62	17.166	78.278
+Fatimapur	26	25.754	83.251
+Fatipura	348	22.667	74.657
+Fatkadanga	659	24.485	87.777
+Fatma Chak	118	25.027	84.783
+Fatmachak	702	24.532	84.027
+Fatorpa	102	15.141	74.000
+Fatowal	296	31.579	75.766
+Fatrora	482	27.473	76.993
+Fatta Balo	564	29.789	75.148
+Fatta Bura	567	31.074	74.797
+Fatta Khera	616	29.938	74.573
+Fatta Khoja	260	31.338	74.770
+Fatta Maluka	710	29.772	75.300
+Fattabangar	552	29.158	79.520
+Fattakhappetta	6	14.442	79.971
+Fattakhera	573	25.965	74.295
+Fattanpur	32	25.486	82.602
+Fattehgarh	486	29.510	74.244
+Fattehpur	692	30.362	77.116
+Fattepur	80	16.557	76.292
+Fattesahaipur	719	25.932	81.628
+Fattewali Dhani	374	29.668	73.979
+Fattowal	296	31.965	75.629
+Fattu Barkat	487	31.816	75.551
+Fattu Barkat	487	31.812	75.565
+Fattu Bhila	222	31.725	75.105
+Fattu Chak	693	32.283	75.416
+Fattu Chak	566	31.495	75.337
+Fattu Dhinga	566	31.379	75.222
+Fattu ka Purwa	719	25.998	81.744
+Fattu ki Dhani	602	28.128	76.725
+Fattupatti	499	25.992	83.042
+Fattupur	32	25.611	82.206
+Fattupur	32	25.816	82.238
+Fattupur	719	25.886	82.290
+Fattupur	32	25.863	82.388
+Fattupur	32	25.915	82.431
+Fattupur	32	25.698	82.579
+Fattupur	32	25.509	82.646
+Fattupur	251	25.542	82.739
+Fattupur	584	25.436	82.356
+Fattupur	584	25.405	82.548
+Fattupur	584	25.414	82.591
+Fattupur Kalan	32	25.722	82.203
+Fattupur Kalan	487	31.977	75.111
+Fattupur Khurd	487	31.980	75.106
+Fattupura	775	28.383	77.399
+Fattuwa	597	29.746	78.166
+Fattuwal	566	31.238	75.123
+Fattuwal	566	31.170	75.230
+Fattuwala	3	30.589	74.159
+Fattuwala	567	30.895	74.597
+Fatua Chak	118	24.662	84.757
+Fatuapur	571	26.965	79.852
+Fatuha	608	25.428	82.042
+Fatuha	396	26.772	84.967
+Fatuhabad	719	25.749	81.597
+Fatuhabad	323	27.932	80.272
+Fatuhapur	619	27.677	81.797
+Fatuhi	499	25.850	82.851
+Fatuhi Kalan	32	25.525	82.495
+Fatuhi Khera	616	30.028	74.504
+Fatuhi Khurd	32	25.519	82.489
+Fatuhi Labana	374	30.037	73.872
+Fatuhiwala	616	30.021	74.695
+Fatuhpur	608	25.516	81.791
+Fatulaha	592	26.041	86.085
+Fatulahi	640	26.225	84.364
+Fatulla Sarai	647	28.580	78.563
+Fatupur	502	29.916	76.847
+Fatwapur	663	26.209	81.827
+Fatwaria	658	25.555	86.882
+Fauda Nagla	544	27.627	77.889
+Faudipur	584	25.288	82.498
+Faujabas	482	27.775	76.613
+Faujdarbank	503	24.078	86.842
+Faujdarkapa	756	22.337	81.578
+Faujipura	447	26.858	76.876
+Faujowal	369	31.017	75.695
+Faujpur	282	19.740	78.562
+Faujpura	384	24.695	78.305
+Faujpura	384	24.689	78.407
+Faujuka	544	27.976	77.626
+Fauladnagar	477	29.184	77.441
+Fauladpur	26	25.701	83.244
+Fauladpur	26	25.697	83.260
+Fauladpur	512	29.130	78.868
+Fauladpur	483	28.998	78.344
+Fauladpur	528	25.142	84.842
+Fauladpur Birondi	638	28.347	77.810
+Fauzdari	751	25.268	87.496
+Fayazgarh	449	30.267	77.644
+Fazailpur	589	28.448	77.627
+Fazailpur	32	25.715	82.528
+Fazal Alipur	576	29.274	78.425
+Fazal Chak	605	25.432	85.165
+Fazal Imam Khan Purwa	682	26.353	81.331
+Fazal Khera	312	26.473	80.907
+Fazal Khera	687	27.120	80.524
+Fazal Mazra	449	29.899	77.322
+Fazal Purwa	687	27.050	80.087
+Fazalabad	447	26.777	76.973
+Fazalabad	487	31.942	75.153
+Fazalaha	118	24.603	84.888
+Fazalapur	133	20.908	77.380
+Fazalganj	30	26.670	81.359
+Fazalgarh	728	28.805	77.645
+Fazalgarh Marhaiya	728	28.808	77.667
+Fazalnagar	403	27.158	78.632
+Fazalnagar	30	27.166	80.975
+Fazalnagar	230	18.557	78.894
+Fazalpur	692	30.242	76.797
+Fazalpur	576	29.537	78.087
+Fazalpur	477	29.061	77.383
+Fazalpur	215	24.210	77.475
+Fazalpur	215	24.047	77.612
+Fazalpur	544	27.970	78.288
+Fazalpur	464	27.048	79.097
+Fazalpur	576	29.637	78.268
+Fazalpur	576	29.591	78.276
+Fazalpur	642	29.331	78.855
+Fazalpur	642	29.340	78.851
+Fazalpur	642	29.342	78.862
+Fazalpur	647	28.532	78.670
+Fazalpur	630	26.538	81.683
+Fazalpur	755	28.163	77.353
+Fazalpur	638	28.140	78.068
+Fazalpur	138	25.878	85.697
+Fazalpur Dharupur	512	29.022	78.756
+Fazalpur Hari	576	29.441	78.644
+Fazalpur Ropa	576	29.548	78.440
+Fazalpura	353	25.540	75.685
+Fazalwala	369	31.038	75.355
+Fazihatpur	547	27.111	77.880
+Fazihatpur	292	27.223	82.865
+Fazihatpura	547	26.930	77.735
+Fazil Chak	587	25.912	83.603
+Fazil Nagla	117	27.922	79.231
+Fazilatpur	30	27.230	81.272
+Fazilnagar	561	26.687	84.051
+Fazilpur	457	29.845	77.081
+Fazilpur	631	28.408	76.827
+Fazilpur	88	30.389	77.255
+Fazilpur	597	29.849	77.815
+Fazilpur	576	29.309	78.719
+Fazilpur	547	27.287	78.101
+Fazilpur	712	27.499	78.267
+Fazilpur	464	27.146	78.840
+Fazilpur	470	27.871	79.651
+Fazilpur	617	27.977	78.625
+Fazilpur	701	29.237	78.041
+Fazilpur	576	29.301	78.413
+Fazilpur	598	26.332	81.829
+Fazilpur	598	26.410	81.896
+Fazilpur	483	28.902	78.441
+Fazilpur	512	28.837	78.717
+Fazilpur	663	26.500	81.665
+Fazilpur	598	26.293	82.174
+Fazilpur	325	26.937	83.246
+Fazilpur	260	31.477	75.169
+Fazilpur	483	28.921	78.199
+Fazilpur	30	27.329	81.409
+Fazilpur	640	26.136	84.318
+Fazilpur	553	29.016	79.042
+Fazilpur	784	29.085	79.142
+Fazilpur	640	26.091	84.199
+Fazilpur	342	28.836	79.466
+Fazilpur	553	28.856	79.264
+Fazilpur	342	28.551	79.571
+Fazilpur	409	24.939	84.081
+Fazilpur	107	24.932	85.447
+Fazilpur	531	25.512	86.072
+Fazilpur	411	25.150	87.014
+Fazilpur	411	25.123	87.163
+Fazilpur Bandha	470	27.951	79.708
+Fazilpur Darmanagarpur	470	27.860	79.647
+Fazilpur Deuriya	640	26.093	84.217
+Fazilpur Gopalpur	652	25.589	81.251
+Fazilpur Kalan	544	28.035	77.655
+Fazilpur Kukraiya	117	28.010	78.731
+Fazilpur Mahraula	642	28.956	79.390
+Fazilpur Mazra	457	29.566	77.037
+Fazilpur Uska	554	26.544	82.799
+Fazitpur	116	26.372	76.641
+Faziyatpur	177	27.561	77.784
+Fazla	592	26.181	86.029
+Fazlabad	652	25.443	81.523
+Fazlabad	566	31.424	75.213
+Fazlabad	566	31.405	75.227
+Fazlabad	605	25.550	85.139
+Fazlapur	608	25.537	82.042
+Fazlapur	133	21.240	77.618
+Fazlapur	133	21.100	77.808
+Fazleganj	689	27.512	79.371
+Fazlganj	26	25.690	83.728
+Fazliganj	539	25.102	86.669
+Fazlpur	120	34.453	74.650
+Fazlpur	369	31.414	75.446
+Fazlwadi	31	17.641	78.124
+Fazulha	32	25.789	82.749
+Fazulha	32	25.461	82.557
+Fazulwala	1	33.775	74.300
+Fedusar	344	26.333	73.033
+Fejsinghgaja	552	29.221	79.741
+Felan	301	34.082	73.906
+Fenagi	118	24.969	84.868
+Fensaha	662	25.704	86.594
+Feringapet	55	12.872	74.967
+Fernhill	115	11.395	76.687
+Ferozabad	586	29.480	74.857
+Ferozpur	537	25.990	84.070
+Ferrargunj	105	11.721	92.652
+Fersabari	420	26.376	89.781
+Feru Bigha	118	24.694	85.132
+Festapur	428	33.862	74.846
+Fetarumarkhas	172	20.410	77.173
+Fetipur	403	27.471	78.640
+Fetri	67	20.036	77.712
+Fhdrian	301	34.163	74.191
+Fiaznagar	30	27.216	80.973
+Fida Ali Bigha	691	25.167	85.768
+Fidai Chak	675	30.925	75.552
+Fidaipur	342	28.578	79.297
+Fidaipur Patkhauli	543	26.896	82.205
+Fidarpur	301	34.297	74.324
+Fidgunitoli	708	23.833	84.170
+Fighara	294	27.802	81.343
+Fikimahatotola	539	25.306	86.325
+Filnagar	470	28.008	79.673
+Fingeshari	297	20.925	82.133
+Firangi Bigha	691	25.160	85.790
+Firazpur	177	27.840	77.618
+Firoji	528	25.249	85.043
+Firopzpur	30	26.942	81.496
+Firoz	369	31.356	75.485
+Firoz Chak	26	25.643	83.699
+Firoz Dahar	545	27.910	77.026
+Firoz Patti	154	26.697	82.969
+Firoz Patti	648	26.583	83.105
+Firoz Sangowal	566	31.629	75.503
+Firoz Shah	567	30.879	74.789
+Firoza	693	32.235	75.410
+Firozabad	71	17.084	76.790
+Firozabad	757	28.707	77.827
+Firozabad	682	26.269	80.927
+Firozabad	30	26.598	81.239
+Firozabad	30	26.688	81.353
+Firozabad	483	28.717	78.392
+Firozabad	554	26.375	82.830
+Firozabad	449	30.096	77.510
+Firozabad	323	27.824	81.256
+Firozapur	672	26.395	79.692
+Firozpur	117	27.813	79.197
+Firozpur	571	26.993	79.701
+Firozpur	588	30.687	77.007
+Firozpur	588	30.554	77.054
+Firozpur	692	30.525	77.161
+Firozpur	482	27.314	76.661
+Firozpur	546	29.494	77.971
+Firozpur	477	28.838	77.306
+Firozpur	728	28.831	77.500
+Firozpur	638	28.379	77.716
+Firozpur	736	30.942	76.415
+Firozpur	633	30.817	76.740
+Firozpur	639	29.891	76.381
+Firozpur	638	28.167	77.759
+Firozpur	464	27.414	79.007
+Firozpur	470	27.952	79.774
+Firozpur	687	27.370	79.984
+Firozpur	671	27.781	78.472
+Firozpur	617	27.762	78.688
+Firozpur	672	26.361	79.602
+Firozpur	571	26.902	79.756
+Firozpur	608	25.545	82.092
+Firozpur	26	25.666	83.488
+Firozpur	750	25.269	83.552
+Firozpur	26	25.532	83.832
+Firozpur	729	25.980	80.602
+Firozpur	729	25.984	80.924
+Firozpur	32	25.751	82.482
+Firozpur	32	25.973	82.461
+Firozpur	32	25.725	82.600
+Firozpur	32	25.617	82.645
+Firozpur	608	25.452	82.188
+Firozpur	201	25.121	82.958
+Firozpur	32	25.728	82.264
+Firozpur	682	26.060	80.819
+Firozpur	576	29.311	78.418
+Firozpur	508	27.292	81.031
+Firozpur	30	27.255	81.095
+Firozpur	294	27.654	81.521
+Firozpur	537	25.809	83.863
+Firozpur	294	27.447	81.649
+Firozpur	543	27.167	81.913
+Firozpur	30	26.888	81.326
+Firozpur	512	29.040	78.927
+Firozpur	508	27.245	80.814
+Firozpur	294	27.219	81.549
+Firozpur	647	28.263	78.390
+Firozpur	647	28.616	78.606
+Firozpur	729	26.046	81.006
+Firozpur	647	28.532	78.867
+Firozpur	117	28.272	78.892
+Firozpur	543	27.098	82.037
+Firozpur	543	27.076	82.247
+Firozpur	280	27.496	82.274
+Firozpur	280	27.398	82.277
+Firozpur	280	27.173	82.310
+Firozpur	280	27.136	82.462
+Firozpur	630	26.762	82.031
+Firozpur	630	26.733	82.175
+Firozpur	598	26.308	82.016
+Firozpur	598	26.281	82.004
+Firozpur	554	26.496	82.473
+Firozpur	598	26.279	82.466
+Firozpur	499	25.763	83.199
+Firozpur	554	26.319	82.694
+Firozpur	598	26.165	82.539
+Firozpur	32	26.038	82.581
+Firozpur	499	26.349	82.907
+Firozpur	499	26.097	83.065
+Firozpur	587	26.046	83.603
+Firozpur	26	25.630	83.684
+Firozpur	26	25.623	83.679
+Firozpur	693	32.334	75.579
+Firozpur	608	25.487	81.942
+Firozpur	693	32.172	75.539
+Firozpur	296	32.021	75.650
+Firozpur	134	24.273	72.462
+Firozpur	296	31.671	75.589
+Firozpur	508	27.704	80.775
+Firozpur	508	27.576	80.761
+Firozpur	295	31.144	75.960
+Firozpur	30	27.094	81.051
+Firozpur	30	27.136	81.222
+Firozpur	649	30.683	76.361
+Firozpur	588	30.801	76.906
+Firozpur	701	29.241	77.999
+Firozpur	755	28.179	77.331
+Firozpur	30	27.232	81.313
+Firozpur	30	26.868	81.625
+Firozpur	640	26.089	84.289
+Firozpur	377	25.199	84.425
+Firozpur	553	29.054	79.102
+Firozpur	541	25.951	84.938
+Firozpur	342	28.819	79.473
+Firozpur	342	28.527	79.281
+Firozpur	117	28.112	79.366
+Firozpur	342	28.219	79.400
+Firozpur	642	28.877	79.606
+Firozpur	118	24.921	85.326
+Firozpur	508	27.468	80.669
+Firozpur	137	24.607	84.318
+Firozpur	470	27.747	80.019
+Firozpur	687	27.133	80.160
+Firozpur	323	27.917	80.279
+Firozpur	537	25.691	83.968
+Firozpur	537	25.736	84.004
+Firozpur	687	27.402	80.059
+Firozpur Aslil	395	25.953	85.486
+Firozpur Badlu	483	28.629	78.301
+Firozpur Bangar	786	28.831	76.982
+Firozpur Bharerhi	608	25.473	82.062
+Firozpur Dunra	470	27.862	79.666
+Firozpur Ekhlahri	117	27.993	79.132
+Firozpur Gamra	117	28.268	78.757
+Firozpur Kalan	687	27.585	79.929
+Firozpur Kathka	692	30.376	77.106
+Firozpur Khurd	687	27.670	79.903
+Firozpur Makhdumi	630	26.708	81.730
+Firozpur Mundu	576	29.301	78.130
+Firozpur Punahana	545	27.925	77.140
+Firozpur Puraran	630	26.798	81.740
+Firozpur Rainan	88	30.420	77.199
+Firozpur Silauni	712	27.762	78.585
+Firozpur Suhela	617	27.829	78.522
+Firozpur Taran	571	27.054	79.862
+Firozpura	16	24.211	76.398
+Firozpura	617	27.736	78.982
+Firozpura	447	26.319	77.220
+Firozpura	623	26.800	77.780
+Firozshah	487	31.852	75.295
+Firozwal Bada	500	30.980	75.268
+Firozwal Mangal Singh	500	30.980	75.273
+Firthakare	305	12.506	75.195
+Fisherpatnam	454	9.705	78.430
+Fitkasni	344	26.226	73.120
+Fitna	294	27.626	81.647
+Fitnal	373	33.061	75.091
+Flaripur	629	30.897	77.043
+Flata Khurd	352	24.214	78.714
+FM Cariappa Rd	43	12.967	77.599
+FM CariappaRd	43	12.973	77.609
+Fojbarli	22	24.521	74.184
+Forbesganj	543	27.127	81.934
+Forest Godown	296	31.991	75.560
+Foresterdoddi	627	12.543	77.361
+Foridpur Man	576	29.425	78.249
+Forpura	138	25.839	85.813
+Forsytheganj	38	32.240	76.315
+Fort	106	18.934	72.839
+Fort Kochi	176	9.965	76.241
+Fort Saint David	178	11.745	79.785
+Fortpura	610	28.609	76.539
+Fotaha	201	25.159	82.593
+Foulkespet	268	17.313	81.839
+Fras Nag	76	33.804	74.604
+Frasawar	76	33.906	74.686
+Fraserabad Misa	755	28.112	77.424
+Fraserpur	601	19.076	82.020
+Frasipur	428	33.867	74.839
+FrazerTown	43	12.997	77.615
+Frederickgarh	682	26.117	81.390
+Friends Colony	419	28.565	77.266
+Fudam	777	20.710	70.962
+Fukemeta	171	21.325	80.352
+Fulara	303	20.377	86.125
+Fularakot	555	29.442	79.848
+Fulbari	272	21.972	85.007
+Fulchurpet	171	21.434	80.197
+Fuldeur	517	25.096	81.521
+Fulguntha	382	21.844	85.886
+Fulihari	272	21.767	85.161
+Fulimisir Ahirtola	621	25.661	84.088
+Fulkam	751	21.999	85.760
+Fulma	614	26.007	87.676
+Fulwan	511	26.333	87.860
+Fulwari Bigha	107	24.639	85.408
+Funda	669	20.883	81.360
+Funda	284	19.886	83.053
+Funde	17	18.891	72.963
+Funkatala	529	23.985	88.719
+Furaj	278	31.655	76.958
+Furkating	741	26.469	94.017
+Furoi Khera	533	25.008	80.440
+Furrala	463	25.114	80.538
+Fursat Purwa	682	26.165	81.303
+Fursatganj	663	26.257	81.411
+Fursatpur	541	25.834	84.969
+Fursatpur	561	26.742	84.021
+Fursodih	452	24.312	86.365
+Furtal	324	24.528	80.648
+Furus	234	17.744	73.320
+Futana	171	20.989	80.406
+Futaundha	517	25.155	81.570
+Futkiganj	663	26.237	81.685
+Futkipur	663	26.199	81.725
+Futtehpoor	611	25.564	88.340
+Futtepur	324	24.522	80.489
+Fuwara	535	30.749	77.105
+Fyzabad	400	17.844	78.121

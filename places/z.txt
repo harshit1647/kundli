@@ -1,0 +1,568 @@
+Zunheboto	7	25.967	94.517
+Zerakpur	633	30.656	76.821
+Zahirabad	31	17.681	77.607
+Ziauddin Pur	792	28.709	77.277
+Zira	567	30.969	74.991
+Zaidpur	30	26.831	81.329
+Zamania	26	25.420	83.558
+Ziro	15	27.595	93.839
+Zafarabad	32	25.699	82.734
+Zawlnuam	12	24.135	92.332
+Zotirpada	17	18.585	73.097
+Zochachhuah	244	22.133	92.773
+Zab	0	34.578	74.438
+Zab Baihk	301	34.255	74.207
+Zabagul	76	33.964	74.606
+Zaban	35	33.710	74.985
+Zaban	551	33.498	75.142
+Zaban	548	33.666	75.809
+Zabar Dogri	83	31.586	78.451
+Zabar Purwa	508	27.608	81.175
+Zabardastpur	597	29.823	77.943
+Zabardon	0	34.526	74.488
+Zabarnagar	543	26.842	81.894
+Zabarpur	672	26.428	79.683
+Zabilpur	148	33.782	75.100
+Zabrapur	729	25.989	80.603
+Zabtaili	411	25.337	87.030
+Zabtanagar	576	29.336	78.739
+Zabtanganj	576	29.614	78.357
+Zabtapuram	63	18.784	78.974
+Zabtewala	443	29.663	75.700
+Zabti	154	26.990	82.598
+Zabti	325	26.805	83.357
+Zabti Pura	630	26.770	82.159
+Zachaldor	0	34.406	74.199
+Zadaba	408	18.948	83.363
+Zadibal	612	34.114	74.807
+Zadipur	608	25.623	82.000
+Zafar Purwa	598	26.222	81.970
+Zafarabad	403	27.069	78.512
+Zafarabad	201	25.072	83.075
+Zafarabad Ganauli	728	28.788	77.338
+Zafardih	393	24.354	84.537
+Zafarganj	342	28.787	79.513
+Zafargarh	589	28.159	77.692
+Zafargarh	182	17.768	79.484
+Zafarkhani	0	34.437	74.158
+Zafarpur	692	30.318	77.143
+Zafarpur	546	29.503	77.588
+Zafarpur	485	29.166	77.003
+Zafarpur	725	25.261	83.100
+Zafarpur	719	25.974	82.042
+Zafarpur	32	25.805	82.679
+Zafarpur	512	28.745	78.708
+Zafarpur	598	26.229	82.566
+Zafarpur	26	25.785	83.440
+Zafarpur	554	26.283	82.769
+Zafarpur	30	27.128	81.321
+Zafarpur	626	25.589	87.952
+Zafarpur	687	27.530	80.234
+Zafarpur	687	27.096	80.010
+Zafarpur Adal	499	25.898	83.318
+Zafarpur Mahal	598	26.124	82.398
+Zafarpur Murghzar	554	26.261	82.666
+Zafarpur Sakrauli	554	26.195	82.859
+Zafarpura	201	25.143	83.151
+Zafarwal	487	31.917	75.328
+Zafersahibbath	184	12.691	78.608
+Zaffarpur	512	28.854	78.955
+Zafrabad	251	25.281	82.931
+Zafrabad	729	25.837	81.251
+Zaframau	499	26.253	83.018
+Zafrapur	682	26.141	81.167
+Zafrapur	408	19.031	78.350
+Zaftijagirpendekallu	236	15.639	77.399
+Zagabug	76	33.985	74.698
+Zagalnakchan	2	34.759	76.946
+Zagasagar	63	18.782	78.617
+Zagat Khana	681	31.452	77.631
+Zagok	2	33.761	78.025
+Zagpur	76	33.971	74.564
+Zagsundar	0	34.333	74.294
+Zaharpur	626	25.635	87.941
+Zahidbagh	428	33.809	75.027
+Zahidpur	638	28.358	77.719
+Zahidpur	712	27.706	78.541
+Zahidpur	584	25.405	82.588
+Zahidpur	610	28.505	76.709
+Zahidpur	576	29.380	78.765
+Zahidpur	576	29.363	78.764
+Zahidpur	117	28.134	78.830
+Zahidpur	554	26.547	82.551
+Zahidpur	537	26.097	83.866
+Zahidpur	487	31.728	75.210
+Zahidpur	296	31.960	75.549
+Zahidpur	296	31.958	75.680
+Zahidpur	296	31.787	75.569
+Zahidpur	687	27.205	80.620
+Zahidpur	512	28.992	78.847
+Zahidpur	537	26.046	84.108
+Zahidpur	605	25.325	84.956
+Zahidpur Kalan	638	28.192	77.756
+Zahidpur Khurd	638	28.214	77.803
+Zahidpur Tapp Kosli	520	28.369	76.476
+Zahir Bigha	118	24.951	84.912
+Zahirpur	449	29.658	77.809
+Zahirpur	712	27.594	78.813
+Zahirpur	499	26.065	82.949
+Zahirpura	290	26.500	79.136
+Zahiruddinpur	499	25.933	82.982
+Zahiruddinpur	30	26.866	81.285
+Zahiruddinpur	630	26.606	82.210
+Zahur Nagra	470	28.082	79.757
+Zahur Purwa	323	27.861	80.111
+Zahura	296	31.621	75.614
+Zahurabad	26	25.752	83.723
+Zahurabad	325	26.549	83.287
+Zahurganj	342	28.793	79.635
+Zahuruddinpur	32	25.964	82.625
+Zahuruddinpur	554	26.266	82.740
+Zahuruddinpur	598	26.213	82.583
+Zahuruddinpur	32	26.090	82.600
+Zaidpura	449	29.695	77.404
+Zaidpurkhapa	144	21.630	79.847
+Zaigipur	76	33.889	74.809
+Zaigund	148	33.875	75.238
+Zaildar Da Khu	295	31.030	76.106
+Zaina Kadal	612	34.094	74.811
+Zainab Chak	26	25.738	83.717
+Zainab Chak	26	25.668	83.747
+Zainabad	28	23.286	71.767
+Zainabad	29	21.300	76.233
+Zainabad	520	28.288	76.382
+Zainabad	576	29.254	78.333
+Zainabad	715	26.927	81.059
+Zainabad	30	26.827	81.257
+Zainabad	630	26.791	81.633
+Zainakut	612	34.104	74.730
+Zainapur	554	26.309	82.691
+Zainapur	554	26.404	82.656
+Zainapur Maheshpur	689	27.476	79.691
+Zainpur	502	29.974	77.024
+Zainpur	502	30.196	76.851
+Zainpur	328	29.550	77.140
+Zainpur	449	29.889	77.320
+Zainpur	675	30.935	75.746
+Zainpur	776	30.447	75.952
+Zainpur	485	29.068	77.129
+Zainpur	638	28.464	77.818
+Zainpur	571	26.903	79.883
+Zainpur	26	25.601	83.204
+Zainpur	482	27.823	76.274
+Zainpur	729	26.002	80.750
+Zainpur	630	26.632	82.149
+Zainpur	32	26.127	82.560
+Zainpur	679	33.777	75.007
+Zainpur	554	26.397	83.068
+Zainpur	701	29.116	77.761
+Zainpur	716	26.524	79.349
+Zainpur Chaubia	290	26.891	79.139
+Zainpur Jhamandi	597	29.801	77.921
+Zainpur Khurd	597	29.796	77.990
+Zainpur Nagar	290	26.818	78.945
+Zainpur Qadirabad	342	28.291	79.337
+Zainpur Sadan	457	29.922	77.074
+Zainuddin	154	26.935	82.420
+Zainuddinnagar	470	27.822	79.951
+Zainuddinpur	554	26.531	82.842
+Zainuddinpur	508	27.460	80.872
+Zainuddinpur Chirchita	477	29.048	77.439
+Zairikhan	596	34.293	74.838
+Zaiwan	551	33.347	75.330
+Zajulakunta	24	16.918	81.316
+Zakar Chak	107	24.988	85.536
+Zakariapur	508	27.455	80.628
+Zakariapur	605	25.588	85.196
+Zakariya	137	24.793	84.735
+Zakhira	619	27.547	81.813
+Zakhung	27	27.903	88.416
+Zaki Purwa	687	27.654	80.202
+Zakir Nagra	470	28.065	79.784
+Zakkulavandlapalle	6	15.058	79.661
+Zakupur	117	28.025	78.812
+Zaladanki	6	14.884	79.913
+Zaladi	10	16.130	80.246
+Zalaguda	62	17.272	78.145
+Zalalapalem	10	16.089	79.726
+Zalampur	352	24.120	78.924
+Zalapur	120	34.227	74.585
+Zalapur	76	33.991	74.684
+Zaldur	148	33.632	75.191
+Zalia	171	21.362	80.430
+Zalim Ahir	537	25.979	83.815
+Zalim ka Adda	290	26.801	79.006
+Zalim ka Bas	121	27.216	75.593
+Zalim Khera	715	26.703	80.915
+Zalim Khera	312	26.434	80.801
+Zalim Khera	312	26.469	80.454
+Zalim Nagla	117	27.911	79.347
+Zalim Nagla	342	28.530	79.387
+Zalim Purwa	294	27.641	81.511
+Zalim Singh	543	27.079	81.791
+Zalim Singh Purwa	682	26.298	81.289
+Zalimberatoli	563	23.460	85.763
+Zalimganj	312	26.279	80.870
+Zalimganj	719	25.719	81.553
+Zalimnagar	323	27.862	81.195
+Zalimnagar	508	27.615	81.106
+Zalimnagar	294	27.986	81.280
+Zalimpur	290	26.992	79.176
+Zalimpur	403	27.381	78.330
+Zalimpur	464	27.013	79.111
+Zalimpur	508	27.615	81.119
+Zalimpur	508	27.494	81.224
+Zalimpur	663	26.313	81.762
+Zalimpur	715	27.086	80.955
+Zalimpur Maror	508	27.707	81.102
+Zalimpura	22	24.322	73.343
+Zalimpura	309	25.515	75.156
+Zalimpura	309	25.645	75.246
+Zalimpura	430	26.680	74.574
+Zalimpura	417	25.104	74.446
+Zalurah	0	34.410	74.374
+Zamanabad	483	28.896	78.225
+Zamanabad Khas	38	32.124	76.269
+Zamandu	551	33.397	75.246
+Zamapur	463	25.305	80.389
+Zamapur	576	29.226	78.626
+Zamapur	483	28.835	78.418
+Zambarub	548	34.053	75.318
+Zameni	729	25.762	80.623
+Zamima Itauria	684	28.485	79.947
+Zamin	719	25.861	82.187
+Zamin	587	26.201	83.693
+Zamin Ahrauli	554	26.381	83.041
+Zamin Bagherwa	499	25.732	82.992
+Zamin Bairawan	251	25.279	82.877
+Zamin Bari	499	26.080	83.019
+Zamin Basti	32	25.902	82.614
+Zamin Bedui	499	26.221	82.960
+Zamin Bhanti	537	26.030	84.023
+Zamin Biruki	587	26.000	83.651
+Zamin Bishun Pura	325	26.480	83.136
+Zamin Dhamaur	32	25.936	82.615
+Zamin Gangua	499	26.204	83.098
+Zamin Hathipur	587	25.898	83.546
+Zamin Husainabad	30	26.629	81.537
+Zamin Isharpar	499	26.093	83.036
+Zamin Jaideo	26	25.689	83.375
+Zamin Kaithi	325	26.454	83.218
+Zamin Katanwar	561	26.896	84.024
+Zamin Kathgar	499	26.046	83.094
+Zamin Kusmaha	587	26.210	83.521
+Zamin Lohrapur	325	26.366	83.457
+Zamin Manauli	587	26.172	83.669
+Zamin Mutalika	587	26.166	83.588
+Zamin Nischinta	25	25.300	88.632
+Zamin Pakri	32	25.793	82.712
+Zamin Palia	499	26.082	83.050
+Zamin Pharenda	499	26.144	83.164
+Zamin Pindri	499	26.236	83.242
+Zamin Rudhauli	32	25.936	82.659
+Zamin Sakat	499	25.670	83.123
+Zamin Santi	499	26.152	83.103
+Zamin Sarangpur	587	26.208	83.637
+Zamin Saraunda	587	25.873	83.380
+Zamin Sarwan	587	25.903	83.614
+Zamin Shaikhupur	499	26.155	83.217
+Zamin Sharullah	587	25.979	83.668
+Zamin Shivsagar	251	25.288	82.848
+Zamin Shukul	325	26.335	83.453
+Zamin Sir	499	25.752	82.975
+Zamin Sisend	537	26.100	83.829
+Zamin Tinhari	587	26.112	83.677
+Zamin Unchera	537	25.807	83.934
+Zamin Walidadpur	537	26.052	84.029
+Zamina	30	26.935	81.550
+Zamind	287	22.660	85.562
+Zamindar Dih	280	27.264	82.471
+Zamindar Pipariya	215	23.751	78.120
+Zamindar Purwa	543	27.191	81.786
+Zamindigri	539	25.355	86.401
+Zaminganj	30	26.691	81.425
+Zaminganj	553	29.051	79.060
+Zaminpakri	32	25.740	82.639
+Zamira	26	25.758	83.574
+Zamira	587	26.101	83.607
+Zamira	531	25.442	86.056
+Zamira	708	23.679	84.795
+Zamistapur	424	17.414	78.503
+Zamlan	551	33.269	75.037
+Zammandu	148	33.814	75.367
+Zammandu	551	33.398	75.255
+Zammipalem	6	14.493	80.033
+Zammulamadaka	200	15.909	79.882
+Zammulapalem	200	15.346	80.017
+Zammulapalem	220	15.959	80.433
+Zamora	273	25.579	73.794
+Zampalavaripalem	6	15.070	79.721
+Zampathar	679	33.777	74.746
+Zampathar	148	33.980	75.349
+Zamshung	8	34.521	76.133
+Zamtarwan	548	34.051	75.308
+Zamunma	551	33.285	75.305
+Zanabot	679	33.742	74.894
+Zanairag	428	34.062	75.035
+Zanak	27	27.902	88.274
+Zanburpur	312	26.445	80.861
+Zandbaba	0	34.386	74.329
+Zandwain	301	34.322	74.459
+Zangalakhandrika	6	14.621	79.837
+Zangalapalle	10	16.010	79.777
+Zangalapalle	229	15.007	78.506
+Zangalapalle	214	13.244	78.740
+Zangalapalle	200	15.352	79.729
+Zangalapalle	200	15.272	79.598
+Zangalapalle	6	15.049	79.796
+Zangalapalle Agraharam	227	17.579	82.710
+Zangalapalli	45	13.972	79.609
+Zangalapalli	45	13.865	79.792
+Zangam	301	34.145	74.566
+Zangamreddipalem	6	15.096	79.713
+Zangamvani Doruvu	6	14.471	80.135
+Zangareddigudem	24	17.123	81.295
+Zangibagh	76	34.007	74.852
+Zangil	0	34.546	74.273
+Zangipur	26	25.648	83.557
+Zangipur	26	25.613	83.457
+Zangipur	32	25.839	82.497
+Zangipur	32	26.092	82.619
+Zangirpur	770	28.752	77.181
+Zangla	8	33.659	76.990
+Zankhvav	139	21.451	73.319
+Zansir	34	33.478	75.570
+Zapami	9	25.535	94.247
+Zaphar Purwa	30	26.694	81.241
+Zar	34	33.282	76.125
+Zar	479	30.973	77.710
+Zarainpur	470	27.665	79.590
+Zaranpur	118	24.564	84.666
+Zarbdial	296	31.572	75.780
+Zardakpur	610	28.634	76.862
+Zardi	516	27.046	83.387
+Zaria na Danna	0	34.402	73.940
+Zariandar	667	33.448	74.986
+Zarif Chak	118	24.378	84.521
+Zarifa	457	29.719	76.958
+Zarifabad	457	29.692	76.868
+Zarifpur Chatar	576	29.297	78.351
+Zarifpur Garhia	117	28.007	78.763
+Zarigund	596	34.224	74.706
+Zarinpur Bhurraka	671	27.599	78.426
+Zaripur	0	34.569	74.235
+Zaripur	35	33.669	75.053
+Zaripura	671	27.485	78.170
+Zarirpur Bhurraka	671	27.594	78.424
+Zarrapur	676	22.770	77.710
+Zartaltola	171	21.065	80.326
+Zarugumilli	200	15.313	79.988
+Zasau	428	33.829	74.933
+Zatil	34	33.309	75.613
+Zatinpur	679	33.687	74.913
+Zaunsar	34	33.214	76.261
+Zauqabad	32	25.973	82.590
+Zawag	34	33.533	75.585
+Zawal	23	24.992	72.749
+Zawar	22	24.349	73.694
+Zawar	34	33.313	75.781
+Zawara	612	34.053	74.926
+Zawlpui	12	24.120	92.341
+Zawngin	21	23.903	93.018
+Zawngling	20	22.251	93.045
+Zayin	34	33.355	75.685
+Zazarpur	35	33.671	75.020
+Zazun	596	34.229	74.685
+Zein-ul-Abdin	487	31.778	75.237
+Zeipur	679	33.676	74.918
+Zeluk	740	27.251	88.783
+Zema	27	27.759	88.540
+Zemabawk	19	23.739	92.745
+Zemithang	532	27.709	91.727
+Zempur	76	33.940	74.604
+Zenjal	551	33.457	75.184
+Zenzanhu	551	33.261	75.276
+Zeorar	32	25.639	82.680
+Zerabandha	510	21.405	80.897
+Zerakpur	499	25.768	82.922
+Zerakpur	32	25.886	82.533
+Zeramahal	301	34.176	74.582
+Zerda	134	24.326	72.135
+Zerki	483	28.912	78.382
+Zewan	612	34.040	74.907
+Zeyadah Kot	4	22.445	88.334
+Zhaidabad Kherli	755	28.227	77.501
+Zhekiya	7	25.930	94.490
+Zhobumai	112	25.469	94.371
+Zhor	551	33.362	75.351
+Zhumkiri	18	25.881	94.863
+Ziarat	612	34.184	74.904
+Ziarat	76	34.075	74.706
+Ziauddin Chak	605	25.416	85.176
+Ziauddinpur	617	27.806	78.622
+Ziauddinpur	512	29.010	78.799
+Ziauddinpur	137	24.866	84.360
+Zidke	246	19.469	73.083
+Zigadi	329	22.358	75.998
+Zik	479	30.918	77.480
+Zikaria	30	26.937	81.308
+Zikarpur	544	28.011	77.601
+Zikhiani	278	31.749	76.769
+Zikripur	470	28.037	79.764
+Zikriwala	576	29.389	78.709
+Zikzak	737	25.388	89.906
+Zila	598	26.259	82.176
+Zila	682	26.068	81.499
+Zila	719	26.114	81.595
+Zila	719	26.063	81.615
+Zila Dharampal	719	26.121	81.576
+Zila Raja	663	26.064	81.844
+Ziladar Purwa	682	26.222	81.409
+Zilant	372	33.339	75.395
+Zilapirha	118	24.564	84.937
+Zilapur	368	21.786	79.580
+Ziletan-ka-Mazra	553	29.105	79.047
+Zilla	663	26.075	81.956
+Zillah Parishad	101	16.807	78.824
+Zillah Parishad	129	17.285	79.091
+Zillopur	576	29.321	78.425
+Zimastal	35	33.543	74.914
+Zimi Chak	537	25.978	83.994
+Zimindarkhan	0	34.539	74.255
+Zimindarkhan	0	34.621	74.405
+Zinatganj	663	26.523	81.443
+Zinchan	2	34.096	77.432
+Zinda Khera	682	26.337	80.944
+Zinda Khera	312	26.314	80.953
+Zinda Pir	505	33.256	74.105
+Zinda Pir	505	33.218	74.299
+Zindahpur	571	26.839	79.867
+Zindahwala	546	29.586	77.933
+Zindapur	689	27.249	79.482
+Zindapur	325	26.860	83.297
+Zindapur	767	25.121	84.688
+Zindapur	531	25.522	86.070
+Zindigi	471	24.359	87.994
+Zindpur	770	28.792	77.156
+Zindpur	671	27.653	78.319
+Zindpur	729	25.866	80.683
+Zindpur	30	27.167	80.938
+Zindpur	323	27.797	80.254
+Zindpura	470	28.199	79.845
+Zingral	2	34.026	77.918
+Zinipur	120	34.264	74.637
+Zinipur	76	33.970	74.838
+Zinpur	76	34.021	74.914
+Zira Bhari	543	26.960	82.362
+Zira Nau	567	30.994	74.976
+Ziraat Rameshwar	608	25.398	82.077
+Zirabasti	537	25.788	84.146
+Zirad	17	18.756	72.889
+Zirad	17	18.755	72.890
+Zirad	551	33.395	75.278
+Zirah	644	25.059	81.124
+Zirakan	679	33.753	74.782
+Zirakpur	32	25.779	82.445
+Zirakpur	32	25.541	82.604
+Zirakpur	499	26.015	83.165
+Zirani	396	26.643	84.585
+Zirapur	16	24.022	76.377
+Zirat	329	22.297	75.562
+Zirepur	672	26.374	79.786
+Zirga	140	18.592	77.339
+Zirgund	428	33.832	74.865
+Ziriatola	144	22.067	80.109
+Zirimanz	120	34.368	74.529
+Zirpara	148	33.792	75.112
+Zirput	67	20.146	77.848
+Zisbal	428	34.037	75.111
+Zithan	301	34.307	74.261
+Zlauddinpur	608	25.508	81.765
+Zobawk	13	23.558	92.830
+Zobawk	14	22.862	92.826
+Zodar	148	33.703	75.118
+Zogiar	76	33.990	74.524
+Zoharganj	26	25.542	83.206
+Zohra	606	25.088	87.002
+Zohra Chak	605	25.410	85.139
+Zohrapur Jadopur	342	28.388	79.691
+Zoi	372	33.115	76.100
+Zokhawthar	253	23.366	93.384
+Zolu	76	33.977	74.819
+Zonadab	148	33.953	75.340
+Zong	2	32.685	78.863
+Zongsa	2	35.011	77.359
+Zonnalagadda	10	16.240	80.084
+Zonnatali Agraharam	220	15.947	80.102
+Zonnavada	6	14.481	79.890
+Zor	551	33.362	75.320
+Zorawar	547	27.228	78.002
+Zorawar Chhapra	704	26.446	84.130
+Zorawar Khera	682	26.516	81.145
+Zorawar Khera	682	26.528	81.186
+Zorawar Nagar	544	27.850	78.130
+Zorawar Purwa	672	26.274	79.979
+Zorawardih	107	24.847	85.870
+Zorawarganj	312	26.532	80.823
+Zorawarganj	663	26.546	81.434
+Zorawarganj	682	26.455	81.178
+Zorawarganj	663	26.420	81.406
+Zorawarganj	663	26.452	81.539
+Zorawarganj	658	25.965	87.053
+Zorawarnagar	280	27.346	82.477
+Zorawarpur	463	25.553	81.010
+Zorawarpur	280	27.430	82.107
+Zorawarpur	280	27.393	82.136
+Zorawarpur	154	26.863	82.783
+Zorawarpur	663	26.382	81.639
+Zorawarpur	409	25.090	84.311
+Zorawarpur	704	26.442	84.133
+Zorawarpur	409	24.974	84.173
+Zorawarpur	515	25.179	85.486
+Zorawarpur Mafi	280	27.416	82.203
+Zorawarpura	446	26.081	74.729
+Zorawarpura	446	26.008	74.549
+Zorawarpura	309	25.407	74.423
+Zormen	188	15.573	74.104
+Zotlang	12	23.829	92.484
+Zowur	679	33.738	74.814
+Zozar	8	33.588	77.010
+Zuastan	428	34.074	75.075
+Zuchhip	11	23.477	93.153
+Zudur	428	33.906	74.865
+Zugu Kharyan	76	33.921	74.588
+Zuhom Kandipur	76	33.926	74.746
+Zukurah	612	34.159	74.829
+Zulakallu	10	16.444	79.787
+Zulapalli	62	16.857	78.358
+Zulfgarh	675	30.954	76.190
+Zulfipur	30	26.778	81.296
+Zulfipur	528	25.237	85.144
+Zulhami	9	25.825	94.391
+Zulidok	8	34.055	76.328
+Zulmat	502	30.053	76.548
+Zulmgarh	594	30.281	75.874
+Zulum	310	21.124	81.617
+Zumaladinne	236	15.816	77.202
+Zumerpur	294	27.129	81.504
+Zumredpur	779	28.556	77.243
+Zunardan	260	31.257	74.895
+Zunardar Patti	499	26.219	82.870
+Zungalpur	35	33.646	75.062
+Zunipura	301	34.367	74.408
+Zunkariguda	268	18.268	82.960
+Zunnamar	612	34.121	74.801
+Zunthpura	573	25.289	73.999
+Zunzurupenta	195	13.902	78.372
+Zupudi	319	16.123	80.488
+Zurahom	0	34.552	74.159
+Zurigund	76	34.003	74.736
+Zurji ka Khera	22	24.636	74.022
+Zurmur	144	22.173	80.061
+Zuti	8	34.649	76.422
+Zuvvaguntapalem	6	14.851	80.038
+Zuvvaladinne	6	14.808	80.070
+Zuvvalaguntapalli	6	14.691	79.774
+Zuvvalapalem	45	13.895	79.903
+Zuvvaleru	200	15.638	79.614
+Zuvvigunta	200	15.438	79.723

@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kundli</title>
+<meta name="claude:search" content="A Vedic birth chart (kundli / janam patri) maker. Enter a date, time and place of birth to get the Lagna chart, Navamsa, Moon chart, planet positions with nakshatra and pada, panchang details, Vimshottari dasha periods and Manglik check, plus plain-language reading pages for personality, career, money, love and marriage, health, the current dasha and lucky colour, day and gemstone. The whole interface switches between English, Hindi, Marathi, Kannada, Tamil, Telugu, Bengali, Gujarati, Malayalam, Punjabi and Odia.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Oriya:wght@400;600&family=Noto+Sans+Tamil:wght@400;600&family=Noto+Sans+Telugu:wght@400;600&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Malayalam:wght@400;600&display=swap">
+<style>
+/* VOICE: devotional but exact — a pandit's ledger set by a careful printer.
+   IDEA: the hand-ruled janam patri: sindoor-red header strip, turmeric ruling, ink tables.
+   PICTURE: the kundli diamond itself, drawn large, live from the calculation.
+   COLOUR and TYPE: sindoor #a3132b dominant, turmeric #e9a420 support, ink on white; Mukta + Noto Indic scripts.
+   LAYOUT: form column left, chart and ledgers right; stacks to form, chart, tables below 900px. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150b0d);--card:light-dark(#fff,#1e1114);--ink:light-dark(#2a1215,#f6eadf);--mut:light-dark(#76585a,#c3a79f);--line:light-dark(#eedcc8,#3b2528);--soft:light-dark(#fff5e3,#2a1916);--red:#a3132b;--red2:light-dark(#a3132b,#ff7b8d);--tur:#e9a420}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Mukta,'Noto Sans Bengali','Noto Sans Gujarati','Noto Sans Gurmukhi','Noto Sans Oriya','Noto Sans Tamil','Noto Sans Telugu','Noto Sans Kannada','Noto Sans Malayalam',system-ui,sans-serif;overflow-x:clip}
+.top{background:var(--red);color:#fff;padding:14px max(4vw,16px);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;border-bottom:6px solid var(--tur)}
+.top h1{margin:0;font-size:clamp(30px,4vw,44px);line-height:1.05;font-weight:700}
+.top p{margin:2px 0 0;opacity:.9;font-size:15px}
+.top label{display:flex;gap:8px;align-items:center;font-size:15px}
+.top select{background:#fff;color:#2a1215;border:0}
+.wrap{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 56px;display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}}
+form{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:12px}
+@media(min-width:901px){form{position:sticky;top:16px}}
+form h2{margin:0;font-size:20px}
+.f{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+.pw{position:relative}
+.sug{position:absolute;z-index:5;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgb(0 0 0/.18);max-height:320px;overflow:auto}
+.sug li{padding:8px 10px;border-radius:7px;cursor:pointer;color:var(--ink);font-size:15px;line-height:1.3}
+.sug li small{display:block;color:var(--mut);font-size:13px}
+.sug li[aria-selected=true],.sug li:hover{background:var(--soft)}
+.sug .st{cursor:default;color:var(--mut);font-size:13px}
+.credit{font-size:12px;color:var(--mut);margin:0}.credit a{color:inherit}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+input,select,button{font:inherit;font-size:16px;color:var(--ink)}
+input,select{min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--card);width:100%}
+input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+.seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--card)}
+.seg label{flex:1;text-align:center;cursor:pointer;min-height:44px;display:grid;place-items:center;font-size:15px;color:var(--ink)}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label:has(input:checked){background:var(--red);color:#fff}
+.seg label:has(input:focus-visible){outline:3px solid var(--tur);outline-offset:-3px}
+.btn{min-height:46px;border:0;border-radius:10px;background:var(--red);color:#fff;font-weight:600;cursor:pointer;padding:0 18px}
+.btn.alt{background:transparent;color:var(--red2);border:1px solid var(--line)}
+.hint{font-size:13px;color:var(--mut);margin:0}
+.err{color:var(--red2);font-weight:600;font-size:14px;margin:0;min-height:1em}
+.sample{font-size:13px;background:var(--tur);color:#2a1215;border-radius:6px;padding:2px 8px;justify-self:start}
+h2.sec{font-size:22px;margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--tur)}
+.who{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-bottom:14px}
+.who b{font-size:clamp(24px,3vw,34px);line-height:1.1}
+.who span{color:var(--mut)}
+.charts{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:start}
+.charts .side{display:grid;gap:18px}
+@media(max-width:640px){.charts{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-weight:600;font-size:15px;margin:2px 4px 6px}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.kv div{padding:10px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.kv small{display:block;color:var(--mut);font-size:13px}
+.kv strong{font-size:17px;font-weight:600}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{text-align:start;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mut);font-weight:600;background:var(--soft)}
+td.n,th.n{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.r{color:var(--red2);font-weight:700}
+details{border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:var(--card)}
+summary{cursor:pointer;padding:10px 12px;display:flex;flex-wrap:wrap;gap:4px 14px;min-height:44px;align-items:center}
+summary b{min-width:7em}
+details.now{border-color:var(--tur);box-shadow:inset 4px 0 0 var(--tur)}
+tr.now td{background:var(--soft);font-weight:600}
+.tag{font-size:12px;background:var(--tur);color:#2a1215;border-radius:5px;padding:0 6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}}
+.saved{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.saved li{display:flex;gap:6px;align-items:center}
+.saved button{min-height:40px;border:1px solid var(--line);background:var(--card);border-radius:8px;cursor:pointer;padding:0 10px}
+.saved .o{flex:1;text-align:start}
+.note{font-size:14px;color:var(--mut);margin-top:18px}
+.tabs{display:flex;gap:6px;padding-bottom:10px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+.tabs a{flex:none;min-height:44px;display:grid;place-items:center;padding:0 14px;border-radius:22px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;background:var(--card)}
+.tabs a.on{background:var(--red);border-color:var(--red);color:#fff}
+.tabs a:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+.reading{display:grid;gap:14px}
+.rd{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.rd h3{margin:0 0 6px;font-size:18px;color:var(--red2)}
+.rd p{margin:6px 0;max-width:70ch}
+.big{font-size:26px;font-weight:700;line-height:1.2}
+.mut{color:var(--mut)}.mut a{color:var(--red2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:3px 12px;font-size:15px}
+.pl{margin:4px 0;padding-inline-start:18px}.pl li{margin:4px 0}
+.meter{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:15px}
+.meter span{color:var(--mut);margin-inline-end:4px}.meter i{width:46px;height:10px;border-radius:5px;background:var(--line)}
+.meter b{margin-inline-start:6px}
+.meter.m0 i{background:#2f8f4e}.meter.m1 i:nth-of-type(-n+2){background:var(--tur)}.meter.m2 i:first-of-type{background:var(--red2)}
+.warn{font-size:14px;background:var(--soft);border-inline-start:4px solid var(--tur);padding:8px 12px;border-radius:6px;margin:0}
+.fb{font-size:14px;color:var(--mut);margin:0 0 6px}
+.empty{padding:40px 0;color:var(--mut)}
+.c-line{stroke:var(--ink);stroke-width:1.6;fill:none}
+.c-bg{fill:var(--soft)}
+.c-num{fill:var(--mut);font-size:12px}
+.c-p{fill:var(--ink);font-size:15px;font-weight:600}
+.c-l{fill:var(--red2);font-size:15px;font-weight:700}
+.c-t{fill:var(--mut);font-size:15px;font-weight:600}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div><h1 data-t="app">Kundli</h1><p data-t="tag">Vedic birth chart · Lahiri ayanamsa</p></div>
+  <label><span data-t="lang">Language</span>
+    <select id="lang">
+      <option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option>
+      <option value="kn">ಕನ್ನಡ</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option>
+      <option value="bn">বাংলা</option><option value="gu">ગુજરાતી</option><option value="ml">മലയാളം</option>
+      <option value="pa">ਪੰਜਾਬੀ</option><option value="or">ଓଡ଼ିଆ</option>
+    </select></label>
+</header>
+<main class="wrap">
+  <form id="f" autocomplete="off" novalidate>
+    <h2 data-t="birth">Birth details</h2>
+    <span class="sample" id="sampleTag" data-t="sample">Sample details — replace with yours</span>
+    <label class="f"><span data-t="name">Name</span><input id="nm" maxlength="60"></label>
+    <div class="seg" role="radiogroup">
+      <label><input type="radio" name="g" value="m" checked><span data-t="male">Male</span></label>
+      <label><input type="radio" name="g" value="f"><span data-t="female">Female</span></label>
+    </div>
+    <div class="row2">
+      <label class="f"><span data-t="dob">Date of birth</span><input id="dt" type="date" min="1800-01-01" max="2100-12-31"></label>
+      <label class="f"><span data-t="tob">Time of birth</span><input id="tm" type="time" step="1"></label>
+    </div>
+    <div class="f pw"><label for="pl" data-t="place">Place of birth</label><input id="pl" data-tp="placeHint" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sug"><ul class="sug" id="sug" role="listbox" hidden></ul></div>
+    <div class="row2">
+      <label class="f"><span data-t="lat">Latitude</span><input id="la" inputmode="decimal" placeholder="28.6139"></label>
+      <label class="f"><span data-t="lon">Longitude</span><input id="lo" inputmode="decimal" placeholder="77.2090"></label>
+    </div>
+    <label class="f"><span data-t="tz">UTC offset (hours)</span><input id="tz" inputmode="decimal" placeholder="auto"></label>
+    <p class="hint" id="tzHint"></p>
+    <div class="row2">
+      <label class="f"><span data-t="style">Chart style</span><select id="sty"><option value="n" data-t="north">North Indian</option><option value="s" data-t="south">South Indian</option></select></label>
+      <label class="f"><span data-t="node">Rahu/Ketu</span><select id="nd"><option value="mean" data-t="mean">Mean</option><option value="true" data-t="truen">True</option></select></label>
+    </div>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn" type="submit" data-t="gen">Make kundli</button>
+    <div class="row2"><button class="btn alt" type="button" id="sv" data-t="save">Save</button><button class="btn alt" type="button" id="cp" data-t="copy">Copy summary</button></div>
+    <h2 data-t="saved" style="font-size:16px;margin-top:6px">Saved kundlis</h2>
+    <ul class="saved" id="savedList"></ul>
+    <p class="credit">Places: <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (CC BY 4.0)</p>
+  </form>
+  <div class="res"><nav class="tabs scroll" id="tabs" aria-label="Pages"></nav>
+  <section id="out" aria-live="polite"><p class="empty" data-t="loading">Loading…</p></section></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
+<script src="reading.js"></script>
+<script>
+{
+/* ---------- Language data ---------- */
+const LANGS=['en','hi','mr','kn','ta','te','bn','gu','ml','pa','or'];
+const LOC={en:'en-IN',hi:'hi-IN',mr:'mr-IN',kn:'kn-IN',ta:'ta-IN',te:'te-IN',bn:'bn-IN',gu:'gu-IN',ml:'ml-IN',pa:'pa-IN',or:'or-IN'};
+const KEYS='app tag lang birth sample name male female dob tob place placeHint lat lon tz node mean truen style north south gen save saved del copy copied basic asc moonSign sunSign nak pada tithi yoga karana vara sunrise sunset ayan planets planet sign deg house lord retro d1 d9 moonChart dasha md ad from to now avak varna vashya yoni gana nadi signLord nakLord manglik fromLagna fromMoon yes no shukla krishna err noCity note loading auto runs'.split(' ');
+const UI={
+en:['Kundli','Vedic birth chart · Lahiri ayanamsa','Language','Birth details','Sample details — replace with yours','Name','Male','Female','Date of birth','Time of birth','Place of birth','Type a city','Latitude','Longitude','UTC offset (hours)','Rahu/Ketu','Mean','True','Chart style','North Indian','South Indian','Make kundli','Save','Saved kundlis','Delete','Copy summary','Copied','Summary','Lagna (Ascendant)','Rashi (Moon sign)','Sun sign','Nakshatra','Pada','Tithi','Yoga','Karana','Weekday','Sunrise','Sunset','Ayanamsa','Planet positions','Planet','Sign','Degree','House','Lord','Retrograde','Lagna chart (D1)','Navamsa (D9)','Moon chart','Vimshottari dasha','Mahadasha','Antardasha','From','To','running','Avakhada details','Varna','Vashya','Yoni','Gana','Nadi','Sign lord','Nakshatra lord','Manglik dosha','from Lagna','from Moon','Yes','No','Shukla','Krishna','Please enter date, time and place.','City not in list — enter latitude, longitude and UTC offset.','Positions are calculated astronomically with the Lahiri ayanamsa. The result is only as exact as the birth time: 4 minutes of error moves the Lagna by about 1°.','Loading…','Auto','running now'],
+hi:['कुंडली','वैदिक जन्म कुंडली · लाहिड़ी अयनांश','भाषा','जन्म विवरण','नमूना विवरण — अपना विवरण भरें','नाम','पुरुष','स्त्री','जन्म तिथि','जन्म समय','जन्म स्थान','शहर लिखें','अक्षांश','देशांतर','UTC अंतर (घंटे)','राहु/केतु','मध्यम','स्पष्ट','चार्ट शैली','उत्तर भारतीय','दक्षिण भारतीय','कुंडली बनाएं','सहेजें','सहेजी गई कुंडलियाँ','हटाएं','सारांश कॉपी करें','कॉपी हो गया','सारांश','लग्न','राशि','सूर्य राशि','नक्षत्र','चरण','तिथि','योग','करण','वार','सूर्योदय','सूर्यास्त','अयनांश','ग्रह स्थिति','ग्रह','राशि','अंश','भाव','स्वामी','वक्री','लग्न कुंडली (D1)','नवांश (D9)','चंद्र कुंडली','विंशोत्तरी दशा','महादशा','अंतर्दशा','से','तक','चालू','अवकहड़ा चक्र','वर्ण','वश्य','योनि','गण','नाड़ी','राशि स्वामी','नक्षत्र स्वामी','मांगलिक दोष','लग्न से','चंद्र से','हाँ','नहीं','शुक्ल','कृष्ण','कृपया तिथि, समय और स्थान भरें।','शहर सूची में नहीं है — अक्षांश, देशांतर और UTC अंतर भरें।','ग्रह स्थिति खगोलीय गणना और लाहिड़ी अयनांश से निकाली गई है। परिणाम जन्म समय जितना ही सटीक है: 4 मिनट की गलती से लग्न लगभग 1° खिसक जाता है।','लोड हो रहा है…','स्वतः','अभी चालू'],
+mr:['कुंडली','वैदिक जन्मकुंडली · लाहिरी अयनांश','भाषा','जन्म तपशील','नमुना तपशील — तुमचे तपशील भरा','नाव','पुरुष','स्त्री','जन्मतारीख','जन्मवेळ','जन्मस्थान','शहराचे नाव लिहा','अक्षांश','रेखांश','UTC फरक (तास)','राहू/केतू','मध्यम','स्पष्ट','कुंडली शैली','उत्तर भारतीय','दक्षिण भारतीय','कुंडली तयार करा','जतन करा','जतन केलेल्या कुंडल्या','हटवा','सारांश कॉपी करा','कॉपी झाले','सारांश','लग्न','राशी','सूर्य राशी','नक्षत्र','चरण','तिथी','योग','करण','वार','सूर्योदय','सूर्यास्त','अयनांश','ग्रहस्थिती','ग्रह','राशी','अंश','भाव','स्वामी','वक्री','लग्न कुंडली (D1)','नवमांश (D9)','चंद्र कुंडली','विंशोत्तरी दशा','महादशा','अंतर्दशा','पासून','पर्यंत','चालू','अवकहडा चक्र','वर्ण','वश्य','योनी','गण','नाडी','राशी स्वामी','नक्षत्र स्वामी','मंगळ दोष','लग्नापासून','चंद्रापासून','होय','नाही','शुक्ल','कृष्ण','कृपया तारीख, वेळ आणि ठिकाण भरा.','शहर यादीत नाही — अक्षांश, रेखांश आणि UTC फरक भरा.','ग्रहस्थिती खगोलीय गणित आणि लाहिरी अयनांशाने काढली आहे. निकाल जन्मवेळेइतकाच अचूक असतो: 4 मिनिटांच्या चुकीने लग्न सुमारे 1° सरकते.','लोड होत आहे…','स्वयं','सध्या चालू'],
+kn:['ಕುಂಡಲಿ','ವೈದಿಕ ಜನ್ಮ ಕುಂಡಲಿ · ಲಾಹಿರಿ ಅಯನಾಂಶ','ಭಾಷೆ','ಜನ್ಮ ವಿವರ','ಮಾದರಿ ವಿವರ — ನಿಮ್ಮ ವಿವರ ತುಂಬಿರಿ','ಹೆಸರು','ಪುರುಷ','ಸ್ತ್ರೀ','ಜನ್ಮ ದಿನಾಂಕ','ಜನ್ಮ ಸಮಯ','ಜನ್ಮ ಸ್ಥಳ','ನಗರದ ಹೆಸರು ಬರೆಯಿರಿ','ಅಕ್ಷಾಂಶ','ರೇಖಾಂಶ','UTC ವ್ಯತ್ಯಾಸ (ಗಂಟೆ)','ರಾಹು/ಕೇತು','ಮಧ್ಯಮ','ಸ್ಪಷ್ಟ','ಕುಂಡಲಿ ಶೈಲಿ','ಉತ್ತರ ಭಾರತೀಯ','ದಕ್ಷಿಣ ಭಾರತೀಯ','ಕುಂಡಲಿ ರಚಿಸಿ','ಉಳಿಸಿ','ಉಳಿಸಿದ ಕುಂಡಲಿಗಳು','ಅಳಿಸಿ','ಸಾರಾಂಶ ನಕಲಿಸಿ','ನಕಲಿಸಲಾಗಿದೆ','ಸಾರಾಂಶ','ಲಗ್ನ','ರಾಶಿ','ಸೂರ್ಯ ರಾಶಿ','ನಕ್ಷತ್ರ','ಪಾದ','ತಿಥಿ','ಯೋಗ','ಕರಣ','ವಾರ','ಸೂರ್ಯೋದಯ','ಸೂರ್ಯಾಸ್ತ','ಅಯನಾಂಶ','ಗ್ರಹ ಸ್ಥಿತಿ','ಗ್ರಹ','ರಾಶಿ','ಅಂಶ','ಭಾವ','ಅಧಿಪತಿ','ವಕ್ರಿ','ಲಗ್ನ ಕುಂಡಲಿ (D1)','ನವಾಂಶ (D9)','ಚಂದ್ರ ಕುಂಡಲಿ','ವಿಂಶೋತ್ತರಿ ದಶೆ','ಮಹಾದಶೆ','ಅಂತರ್ದಶೆ','ಇಂದ','ವರೆಗೆ','ನಡೆಯುತ್ತಿದೆ','ಅವಕಹಡ ಚಕ್ರ','ವರ್ಣ','ವಶ್ಯ','ಯೋನಿ','ಗಣ','ನಾಡಿ','ರಾಶಿ ಅಧಿಪತಿ','ನಕ್ಷತ್ರ ಅಧಿಪತಿ','ಕುಜ ದೋಷ','ಲಗ್ನದಿಂದ','ಚಂದ್ರನಿಂದ','ಹೌದು','ಇಲ್ಲ','ಶುಕ್ಲ','ಕೃಷ್ಣ','ದಯವಿಟ್ಟು ದಿನಾಂಕ, ಸಮಯ ಮತ್ತು ಸ್ಥಳ ನಮೂದಿಸಿ.','ನಗರ ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ — ಅಕ್ಷಾಂಶ, ರೇಖಾಂಶ ಮತ್ತು UTC ವ್ಯತ್ಯಾಸ ನಮೂದಿಸಿ.','ಗ್ರಹ ಸ್ಥಿತಿಗಳನ್ನು ಖಗೋಳ ಗಣಿತ ಮತ್ತು ಲಾಹಿರಿ ಅಯನಾಂಶದಿಂದ ಲೆಕ್ಕಹಾಕಲಾಗಿದೆ. ಫಲಿತಾಂಶ ಜನ್ಮ ಸಮಯದಷ್ಟೇ ನಿಖರ: 4 ನಿಮಿಷದ ತಪ್ಪಿನಿಂದ ಲಗ್ನ ಸುಮಾರು 1° ಸರಿಯುತ್ತದೆ.','ಲೋಡ್ ಆಗುತ್ತಿದೆ…','ಸ್ವಯಂ','ಈಗ ನಡೆಯುತ್ತಿದೆ'],
+ta:['ஜாதகம்','வேத ஜாதகம் · லாஹிரி அயனாம்சம்','மொழி','பிறப்பு விவரம்','மாதிரி விவரம் — உங்கள் விவரத்தை உள்ளிடவும்','பெயர்','ஆண்','பெண்','பிறந்த தேதி','பிறந்த நேரம்','பிறந்த இடம்','நகரத்தின் பெயர்','அட்சரேகை','தீர்க்கரேகை','UTC வேறுபாடு (மணி)','ராகு/கேது','சராசரி','உண்மை','கட்ட முறை','வட இந்திய','தென் இந்திய','ஜாதகம் கணி','சேமி','சேமித்த ஜாதகங்கள்','நீக்கு','சுருக்கத்தை நகலெடு','நகலெடுக்கப்பட்டது','சுருக்கம்','லக்னம்','ராசி','சூரிய ராசி','நட்சத்திரம்','பாதம்','திதி','யோகம்','கரணம்','கிழமை','சூரிய உதயம்','சூரிய அஸ்தமனம்','அயனாம்சம்','கிரக நிலை','கிரகம்','ராசி','பாகை','பாவம்','அதிபதி','வக்கிரம்','ராசி கட்டம் (D1)','நவாம்சம் (D9)','சந்திர கட்டம்','விம்சோத்தரி தசை','மகா தசை','புக்தி','முதல்','வரை','நடப்பு','அவகஹடா விவரம்','வர்ணம்','வசியம்','யோனி','கணம்','நாடி','ராசி அதிபதி','நட்சத்திர அதிபதி','செவ்வாய் தோஷம்','லக்னத்திலிருந்து','சந்திரனிலிருந்து','ஆம்','இல்லை','வளர்பிறை','தேய்பிறை','தேதி, நேரம், இடம் ஆகியவற்றை உள்ளிடவும்.','நகரம் பட்டியலில் இல்லை — அட்சரேகை, தீர்க்கரேகை, UTC வேறுபாட்டை உள்ளிடவும்.','கிரக நிலைகள் வானியல் கணிதம் மற்றும் லாஹிரி அயனாம்சத்தால் கணக்கிடப்பட்டவை. பிறந்த நேரம் எவ்வளவு சரியோ அவ்வளவே முடிவும் சரி: 4 நிமிட பிழை லக்னத்தை சுமார் 1° நகர்த்தும்.','ஏற்றுகிறது…','தானியங்கி','இப்போது நடப்பு'],
+te:['జాతకం','వైదిక జన్మ కుండలి · లాహిరి అయనాంశ','భాష','జన్మ వివరాలు','నమూనా వివరాలు — మీ వివరాలు నమోదు చేయండి','పేరు','పురుషుడు','స్త్రీ','పుట్టిన తేదీ','పుట్టిన సమయం','పుట్టిన ప్రదేశం','నగరం పేరు రాయండి','అక్షాంశం','రేఖాంశం','UTC తేడా (గంటలు)','రాహు/కేతు','సగటు','స్పష్ట','చక్ర శైలి','ఉత్తర భారత','దక్షిణ భారత','జాతకం తయారు చేయండి','సేవ్ చేయండి','సేవ్ చేసిన జాతకాలు','తొలగించు','సారాంశం కాపీ చేయండి','కాపీ అయింది','సారాంశం','లగ్నం','రాశి','సూర్య రాశి','నక్షత్రం','పాదం','తిథి','యోగం','కరణం','వారం','సూర్యోదయం','సూర్యాస్తమయం','అయనాంశ','గ్రహ స్థితి','గ్రహం','రాశి','అంశ','భావం','అధిపతి','వక్రం','రాశి చక్రం (D1)','నవాంశ (D9)','చంద్ర చక్రం','వింశోత్తరి దశ','మహాదశ','అంతర్దశ','నుండి','వరకు','నడుస్తోంది','అవకహడ చక్రం','వర్ణం','వశ్యం','యోని','గణం','నాడి','రాశి అధిపతి','నక్షత్ర అధిపతి','కుజ దోషం','లగ్నం నుండి','చంద్రుని నుండి','అవును','కాదు','శుక్ల','కృష్ణ','దయచేసి తేదీ, సమయం మరియు ప్రదేశం నమోదు చేయండి.','నగరం జాబితాలో లేదు — అక్షాంశం, రేఖాంశం మరియు UTC తేడా నమోదు చేయండి.','గ్రహ స్థితులు ఖగోళ గణితం మరియు లాహిరి అయనాంశతో లెక్కించబడ్డాయి. ఫలితం పుట్టిన సమయం అంత ఖచ్చితమే: 4 నిమిషాల తేడాతో లగ్నం సుమారు 1° జరుగుతుంది.','లోడ్ అవుతోంది…','స్వయంచాలక','ప్రస్తుతం నడుస్తోంది'],
+bn:['কুণ্ডলী','বৈদিক জন্মকুণ্ডলী · লাহিড়ী অয়নাংশ','ভাষা','জন্মের বিবরণ','নমুনা বিবরণ — আপনার বিবরণ দিন','নাম','পুরুষ','মহিলা','জন্ম তারিখ','জন্ম সময়','জন্মস্থান','শহরের নাম লিখুন','অক্ষাংশ','দ্রাঘিমাংশ','UTC পার্থক্য (ঘণ্টা)','রাহু/কেতু','গড়','স্পষ্ট','ছকের ধরন','উত্তর ভারতীয়','দক্ষিণ ভারতীয়','কুণ্ডলী তৈরি করুন','সংরক্ষণ করুন','সংরক্ষিত কুণ্ডলী','মুছুন','সারাংশ কপি করুন','কপি হয়েছে','সারাংশ','লগ্ন','রাশি','সূর্য রাশি','নক্ষত্র','পাদ','তিথি','যোগ','করণ','বার','সূর্যোদয়','সূর্যাস্ত','অয়নাংশ','গ্রহের অবস্থান','গ্রহ','রাশি','অংশ','ভাব','অধিপতি','বক্রী','লগ্ন ছক (D1)','নবাংশ (D9)','চন্দ্র ছক','বিংশোত্তরী দশা','মহাদশা','অন্তর্দশা','থেকে','পর্যন্ত','চলছে','অবকহড়া চক্র','বর্ণ','বশ্য','যোনি','গণ','নাড়ী','রাশির অধিপতি','নক্ষত্রের অধিপতি','মাঙ্গলিক দোষ','লগ্ন থেকে','চন্দ্র থেকে','হ্যাঁ','না','শুক্ল','কৃষ্ণ','অনুগ্রহ করে তারিখ, সময় ও স্থান দিন।','শহরটি তালিকায় নেই — অক্ষাংশ, দ্রাঘিমাংশ ও UTC পার্থক্য দিন।','গ্রহের অবস্থান জ্যোতির্বিজ্ঞানের গণনা ও লাহিড়ী অয়নাংশ দিয়ে নির্ণীত। ফল জন্ম সময়ের মতোই নির্ভুল: ৪ মিনিটের ভুলে লগ্ন প্রায় ১° সরে যায়।','লোড হচ্ছে…','স্বয়ংক্রিয়','এখন চলছে'],
+gu:['કુંડળી','વૈદિક જન્મ કુંડળી · લાહિરી અયનાંશ','ભાષા','જન્મ વિગત','નમૂના વિગત — તમારી વિગત ભરો','નામ','પુરુષ','સ્ત્રી','જન્મ તારીખ','જન્મ સમય','જન્મ સ્થળ','શહેરનું નામ લખો','અક્ષાંશ','રેખાંશ','UTC તફાવત (કલાક)','રાહુ/કેતુ','મધ્યમ','સ્પષ્ટ','કુંડળી શૈલી','ઉત્તર ભારતીય','દક્ષિણ ભારતીય','કુંડળી બનાવો','સાચવો','સાચવેલી કુંડળીઓ','કાઢી નાખો','સારાંશ કૉપિ કરો','કૉપિ થયું','સારાંશ','લગ્ન','રાશિ','સૂર્ય રાશિ','નક્ષત્ર','ચરણ','તિથિ','યોગ','કરણ','વાર','સૂર્યોદય','સૂર્યાસ્ત','અયનાંશ','ગ્રહ સ્થિતિ','ગ્રહ','રાશિ','અંશ','ભાવ','સ્વામી','વક્રી','લગ્ન કુંડળી (D1)','નવમાંશ (D9)','ચંદ્ર કુંડળી','વિંશોત્તરી દશા','મહાદશા','અંતર્દશા','થી','સુધી','ચાલુ','અવકહડા ચક્ર','વર્ણ','વશ્ય','યોનિ','ગણ','નાડી','રાશિ સ્વામી','નક્ષત્ર સ્વામી','માંગલિક દોષ','લગ્નથી','ચંદ્રથી','હા','ના','શુક્લ','કૃષ્ણ','કૃપા કરી તારીખ, સમય અને સ્થળ ભરો.','શહેર યાદીમાં નથી — અક્ષાંશ, રેખાંશ અને UTC તફાવત ભરો.','ગ્રહ સ્થિતિ ખગોળીય ગણિત અને લાહિરી અયનાંશથી ગણાઈ છે. પરિણામ જન્મ સમય જેટલું જ ચોક્કસ છે: 4 મિનિટની ભૂલથી લગ્ન આશરે 1° ખસે છે.','લોડ થાય છે…','આપોઆપ','હાલ ચાલુ'],
+ml:['ജാതകം','വൈദിക ജാതകം · ലാഹിരി അയനാംശം','ഭാഷ','ജനന വിവരങ്ങൾ','മാതൃകാ വിവരങ്ങൾ — നിങ്ങളുടേത് നൽകുക','പേര്','പുരുഷൻ','സ്ത്രീ','ജനന തീയതി','ജനന സമയം','ജനന സ്ഥലം','നഗരത്തിന്റെ പേര് എഴുതുക','അക്ഷാംശം','രേഖാംശം','UTC വ്യത്യാസം (മണിക്കൂർ)','രാഹു/കേതു','ശരാശരി','യഥാർത്ഥ','ചക്ര ശൈലി','ഉത്തരേന്ത്യൻ','ദക്ഷിണേന്ത്യൻ','ജാതകം തയ്യാറാക്കുക','സേവ് ചെയ്യുക','സേവ് ചെയ്ത ജാതകങ്ങൾ','നീക്കം ചെയ്യുക','സംഗ്രഹം പകർത്തുക','പകർത്തി','സംഗ്രഹം','ലഗ്നം','കൂറ്','സൂര്യ രാശി','നക്ഷത്രം','പാദം','തിഥി','യോഗം','കരണം','ആഴ്ച','സൂര്യോദയം','സൂര്യാസ്തമയം','അയനാംശം','ഗ്രഹനില','ഗ്രഹം','രാശി','അംശം','ഭാവം','അധിപൻ','വക്രം','രാശി ചക്രം (D1)','നവാംശം (D9)','ചന്ദ്ര ചക്രം','വിംശോത്തരി ദശ','മഹാദശ','അപഹാരം','മുതൽ','വരെ','നടക്കുന്നു','അവകഹഡ ചക്രം','വർണ്ണം','വശ്യം','യോനി','ഗണം','നാഡി','രാശ്യാധിപൻ','നക്ഷത്രാധിപൻ','ചൊവ്വാ ദോഷം','ലഗ്നത്തിൽ നിന്ന്','ചന്ദ്രനിൽ നിന്ന്','അതെ','ഇല്ല','ശുക്ല','കൃഷ്ണ','തീയതി, സമയം, സ്ഥലം എന്നിവ നൽകുക.','നഗരം പട്ടികയിലില്ല — അക്ഷാംശം, രേഖാംശം, UTC വ്യത്യാസം നൽകുക.','ഗ്രഹസ്ഥാനങ്ങൾ ജ്യോതിശാസ്ത്ര ഗണിതവും ലാഹിരി അയനാംശവും ഉപയോഗിച്ച് കണക്കാക്കിയതാണ്. ഫലം ജനന സമയത്തോളം മാത്രം കൃത്യമാണ്: 4 മിനിറ്റ് പിശക് ലഗ്നത്തെ ഏകദേശം 1° നീക്കും.','ലോഡ് ചെയ്യുന്നു…','സ്വയം','ഇപ്പോൾ നടക്കുന്നു'],
+pa:['ਕੁੰਡਲੀ','ਵੈਦਿਕ ਜਨਮ ਕੁੰਡਲੀ · ਲਾਹਿੜੀ ਅਯਨਾਂਸ਼','ਭਾਸ਼ਾ','ਜਨਮ ਵੇਰਵਾ','ਨਮੂਨਾ ਵੇਰਵਾ — ਆਪਣਾ ਵੇਰਵਾ ਭਰੋ','ਨਾਮ','ਪੁਰਸ਼','ਇਸਤਰੀ','ਜਨਮ ਮਿਤੀ','ਜਨਮ ਸਮਾਂ','ਜਨਮ ਸਥਾਨ','ਸ਼ਹਿਰ ਦਾ ਨਾਮ ਲਿਖੋ','ਅਕਸ਼ਾਂਸ਼','ਦੇਸ਼ਾਂਤਰ','UTC ਫ਼ਰਕ (ਘੰਟੇ)','ਰਾਹੂ/ਕੇਤੂ','ਔਸਤ','ਸਪਸ਼ਟ','ਚਾਰਟ ਸ਼ੈਲੀ','ਉੱਤਰ ਭਾਰਤੀ','ਦੱਖਣ ਭਾਰਤੀ','ਕੁੰਡਲੀ ਬਣਾਓ','ਸੰਭਾਲੋ','ਸੰਭਾਲੀਆਂ ਕੁੰਡਲੀਆਂ','ਮਿਟਾਓ','ਸਾਰ ਕਾਪੀ ਕਰੋ','ਕਾਪੀ ਹੋ ਗਿਆ','ਸਾਰ','ਲਗਨ','ਰਾਸ਼ੀ','ਸੂਰਜ ਰਾਸ਼ੀ','ਨਕਸ਼ੱਤਰ','ਚਰਨ','ਤਿਥੀ','ਯੋਗ','ਕਰਣ','ਵਾਰ','ਸੂਰਜ ਚੜ੍ਹਨਾ','ਸੂਰਜ ਡੁੱਬਣਾ','ਅਯਨਾਂਸ਼','ਗ੍ਰਹਿ ਸਥਿਤੀ','ਗ੍ਰਹਿ','ਰਾਸ਼ੀ','ਅੰਸ਼','ਭਾਵ','ਸੁਆਮੀ','ਵੱਕਰੀ','ਲਗਨ ਕੁੰਡਲੀ (D1)','ਨਵਾਂਸ਼ (D9)','ਚੰਦਰ ਕੁੰਡਲੀ','ਵਿੰਸ਼ੋਤਰੀ ਦਸ਼ਾ','ਮਹਾਦਸ਼ਾ','ਅੰਤਰਦਸ਼ਾ','ਤੋਂ','ਤੱਕ','ਚੱਲ ਰਹੀ','ਅਵਕਹੜਾ ਚੱਕਰ','ਵਰਣ','ਵਸ਼ਯ','ਯੋਨੀ','ਗਣ','ਨਾੜੀ','ਰਾਸ਼ੀ ਸੁਆਮੀ','ਨਕਸ਼ੱਤਰ ਸੁਆਮੀ','ਮਾਂਗਲਿਕ ਦੋਸ਼','ਲਗਨ ਤੋਂ','ਚੰਦਰ ਤੋਂ','ਹਾਂ','ਨਹੀਂ','ਸ਼ੁਕਲ','ਕ੍ਰਿਸ਼ਨ','ਕਿਰਪਾ ਕਰਕੇ ਮਿਤੀ, ਸਮਾਂ ਅਤੇ ਸਥਾਨ ਭਰੋ।','ਸ਼ਹਿਰ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ — ਅਕਸ਼ਾਂਸ਼, ਦੇਸ਼ਾਂਤਰ ਅਤੇ UTC ਫ਼ਰਕ ਭਰੋ।','ਗ੍ਰਹਿ ਸਥਿਤੀ ਖਗੋਲੀ ਗਣਿਤ ਅਤੇ ਲਾਹਿੜੀ ਅਯਨਾਂਸ਼ ਨਾਲ ਕੱਢੀ ਗਈ ਹੈ। ਨਤੀਜਾ ਜਨਮ ਸਮੇਂ ਜਿੰਨਾ ਹੀ ਸਹੀ ਹੈ: 4 ਮਿੰਟ ਦੀ ਗਲਤੀ ਨਾਲ ਲਗਨ ਲਗਭਗ 1° ਖਿਸਕ ਜਾਂਦਾ ਹੈ।','ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…','ਆਪਣੇ ਆਪ','ਹੁਣ ਚੱਲ ਰਹੀ'],
+or:['କୁଣ୍ଡଳୀ','ବୈଦିକ ଜନ୍ମ କୁଣ୍ଡଳୀ · ଲାହିଡ଼ୀ ଅୟନାଂଶ','ଭାଷା','ଜନ୍ମ ବିବରଣୀ','ନମୁନା ବିବରଣୀ — ଆପଣଙ୍କ ବିବରଣୀ ଦିଅନ୍ତୁ','ନାମ','ପୁରୁଷ','ମହିଳା','ଜନ୍ମ ତାରିଖ','ଜନ୍ମ ସମୟ','ଜନ୍ମ ସ୍ଥାନ','ସହରର ନାମ ଲେଖନ୍ତୁ','ଅକ୍ଷାଂଶ','ଦ୍ରାଘିମା','UTC ପାର୍ଥକ୍ୟ (ଘଣ୍ଟା)','ରାହୁ/କେତୁ','ମଧ୍ୟମ','ସ୍ପଷ୍ଟ','ଚକ୍ର ଶୈଳୀ','ଉତ୍ତର ଭାରତୀୟ','ଦକ୍ଷିଣ ଭାରତୀୟ','କୁଣ୍ଡଳୀ ତିଆରି କରନ୍ତୁ','ସଞ୍ଚୟ କରନ୍ତୁ','ସଞ୍ଚିତ କୁଣ୍ଡଳୀ','ହଟାନ୍ତୁ','ସାରାଂଶ କପି କରନ୍ତୁ','କପି ହେଲା','ସାରାଂଶ','ଲଗ୍ନ','ରାଶି','ସୂର୍ଯ୍ୟ ରାଶି','ନକ୍ଷତ୍ର','ପାଦ','ତିଥି','ଯୋଗ','କରଣ','ବାର','ସୂର୍ଯ୍ୟୋଦୟ','ସୂର୍ଯ୍ୟାସ୍ତ','ଅୟନାଂଶ','ଗ୍ରହ ସ୍ଥିତି','ଗ୍ରହ','ରାଶି','ଅଂଶ','ଭାବ','ସ୍ୱାମୀ','ବକ୍ରୀ','ଲଗ୍ନ କୁଣ୍ଡଳୀ (D1)','ନବାଂଶ (D9)','ଚନ୍ଦ୍ର କୁଣ୍ଡଳୀ','ବିଂଶୋତ୍ତରୀ ଦଶା','ମହାଦଶା','ଅନ୍ତର୍ଦଶା','ରୁ','ପର୍ଯ୍ୟନ୍ତ','ଚାଲୁ','ଅବକହଡ଼ା ଚକ୍ର','ବର୍ଣ୍ଣ','ବଶ୍ୟ','ଯୋନି','ଗଣ','ନାଡ଼ୀ','ରାଶି ସ୍ୱାମୀ','ନକ୍ଷତ୍ର ସ୍ୱାମୀ','ମାଙ୍ଗଳିକ ଦୋଷ','ଲଗ୍ନରୁ','ଚନ୍ଦ୍ରରୁ','ହଁ','ନା','ଶୁକ୍ଳ','କୃଷ୍ଣ','ଦୟାକରି ତାରିଖ, ସମୟ ଓ ସ୍ଥାନ ଦିଅନ୍ତୁ।','ସହର ତାଲିକାରେ ନାହିଁ — ଅକ୍ଷାଂଶ, ଦ୍ରାଘିମା ଓ UTC ପାର୍ଥକ୍ୟ ଦିଅନ୍ତୁ।','ଗ୍ରହ ସ୍ଥିତି ଜ୍ୟୋତିର୍ବିଜ୍ଞାନ ଗଣନା ଓ ଲାହିଡ଼ୀ ଅୟନାଂଶରେ ନିର୍ଣ୍ଣୟ କରାଯାଇଛି। ଫଳ ଜନ୍ମ ସମୟ ଯେତିକି ଠିକ୍ ସେତିକି ଠିକ୍: 4 ମିନିଟ ଭୁଲରେ ଲଗ୍ନ ପ୍ରାୟ 1° ଘୁଞ୍ଚିଯାଏ।','ଲୋଡ୍ ହେଉଛି…','ସ୍ୱୟଂ','ବର୍ତ୍ତମାନ ଚାଲୁ']
+};
+
+/* Sanskrit terms: Devanagari master, transliterated to other scripts */
+const SK={
+ sign:'मेष वृषभ मिथुन कर्क सिंह कन्या तुला वृश्चिक धनु मकर कुंभ मीन',
+ planet:'सूर्य चंद्र मंगल बुध गुरु शुक्र शनि राहु केतु',
+ ab:'सू चं मं बु गु शु श रा के ल',
+ nak:'अश्विनी भरणी कृत्तिका रोहिणी मृगशिरा आर्द्रा पुनर्वसु पुष्य आश्लेषा मघा पूर्वाफाल्गुनी उत्तराफाल्गुनी हस्त चित्रा स्वाति विशाखा अनुराधा ज्येष्ठा मूल पूर्वाषाढा उत्तराषाढा श्रवण धनिष्ठा शतभिषा पूर्वाभाद्रपद उत्तराभाद्रपद रेवती',
+ tithi:'प्रतिपदा द्वितीया तृतीया चतुर्थी पंचमी षष्ठी सप्तमी अष्टमी नवमी दशमी एकादशी द्वादशी त्रयोदशी चतुर्दशी पूर्णिमा अमावस्या',
+ yoga:'विष्कंभ प्रीति आयुष्मान सौभाग्य शोभन अतिगंड सुकर्मा धृति शूल गंड वृद्धि ध्रुव व्याघात हर्षण वज्र सिद्धि व्यतीपात वरीयान परिघ शिव सिद्ध साध्य शुभ शुक्ल ब्रह्म इंद्र वैधृति',
+ kar:'बव बालव कौलव तैतिल गर वणिज विष्टि शकुनि चतुष्पद नाग किंस्तुघ्न',
+ vara:'रविवार सोमवार मंगलवार बुधवार गुरुवार शुक्रवार शनिवार',
+ varna:'ब्राह्मण क्षत्रिय वैश्य शूद्र',
+ vashya:'चतुष्पद मानव जलचर वनचर कीट',
+ yoni:'अश्व गज मेष सर्प श्वान मार्जार मूषक गौ महिष व्याघ्र मृग वानर नकुल सिंह',
+ gana:'देव मनुष्य राक्षस',
+ nadi:'आदि मध्य अंत्य'
+};
+const EN={
+ sign:'Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces',
+ planet:'Sun Moon Mars Mercury Jupiter Venus Saturn Rahu Ketu',
+ ab:'Su Mo Ma Me Ju Ve Sa Ra Ke Asc',
+ nak:'Ashwini Bharani Krittika Rohini Mrigashira Ardra Punarvasu Pushya Ashlesha Magha Purva_Phalguni Uttara_Phalguni Hasta Chitra Swati Vishakha Anuradha Jyeshtha Mula Purva_Ashadha Uttara_Ashadha Shravana Dhanishta Shatabhisha Purva_Bhadrapada Uttara_Bhadrapada Revati',
+ tithi:'Pratipada Dwitiya Tritiya Chaturthi Panchami Shashthi Saptami Ashtami Navami Dashami Ekadashi Dwadashi Trayodashi Chaturdashi Purnima Amavasya',
+ yoga:'Vishkambha Priti Ayushman Saubhagya Shobhana Atiganda Sukarma Dhriti Shula Ganda Vriddhi Dhruva Vyaghata Harshana Vajra Siddhi Vyatipata Variyan Parigha Shiva Siddha Sadhya Shubha Shukla Brahma Indra Vaidhriti',
+ kar:'Bava Balava Kaulava Taitila Gara Vanija Vishti Shakuni Chatushpada Naga Kimstughna',
+ vara:'Sunday Monday Tuesday Wednesday Thursday Friday Saturday',
+ varna:'Brahmin Kshatriya Vaishya Shudra',
+ vashya:'Chatushpada Manava Jalachara Vanachara Keeta',
+ yoni:'Horse Elephant Sheep Serpent Dog Cat Rat Cow Buffalo Tiger Deer Monkey Mongoose Lion',
+ gana:'Deva Manushya Rakshasa',
+ nadi:'Adi Madhya Antya'
+};
+const OVR={
+ mr:{planet:'सूर्य चंद्र मंगळ बुध गुरू शुक्र शनी राहू केतू',vara:'रविवार सोमवार मंगळवार बुधवार गुरुवार शुक्रवार शनिवार'},
+ kn:{vara:'ಭಾನುವಾರ ಸೋಮವಾರ ಮಂಗಳವಾರ ಬುಧವಾರ ಗುರುವಾರ ಶುಕ್ರವಾರ ಶನಿವಾರ'},
+ te:{vara:'ఆదివారం సోమవారం మంగళవారం బుధవారం గురువారం శుక్రవారం శనివారం'},
+ bn:{vara:'রবিবার সোমবার মঙ্গলবার বুধবার বৃহস্পতিবার শুক্রবার শনিবার',ab:'সূ চ ম বু বৃ শু শ রা কে ল'},
+ gu:{vara:'રવિવાર સોમવાર મંગળવાર બુધવાર ગુરુવાર શુક્રવાર શનિવાર'},
+ pa:{vara:'ਐਤਵਾਰ ਸੋਮਵਾਰ ਮੰਗਲਵਾਰ ਬੁੱਧਵਾਰ ਵੀਰਵਾਰ ਸ਼ੁੱਕਰਵਾਰ ਸ਼ਨੀਵਾਰ',ab:'ਸੂ ਚੰ ਮੰ ਬੁ ਗੁ ਸ਼ੁ ਸ਼ ਰਾ ਕੇ ਲ'},
+ or:{vara:'ରବିବାର ସୋମବାର ମଙ୍ଗଳବାର ବୁଧବାର ଗୁରୁବାର ଶୁକ୍ରବାର ଶନିବାର',ab:'ସୂ ଚ ମ ବୁ ଗୁ ଶୁ ଶ ରା କେ ଲ'},
+ ta:{sign:'மேஷம் ரிஷபம் மிதுனம் கடகம் சிம்மம் கன்னி துலாம் விருச்சிகம் தனுசு மகரம் கும்பம் மீனம்',
+  planet:'சூரியன் சந்திரன் செவ்வாய் புதன் குரு சுக்கிரன் சனி ராகு கேது',ab:'சூ சந் செவ் பு கு சுக் ச ரா கே ல',
+  nak:'அஸ்வினி பரணி கார்த்திகை ரோகிணி மிருகசீரிஷம் திருவாதிரை புனர்பூசம் பூசம் ஆயில்யம் மகம் பூரம் உத்திரம் அஸ்தம் சித்திரை சுவாதி விசாகம் அனுஷம் கேட்டை மூலம் பூராடம் உத்திராடம் திருவோணம் அவிட்டம் சதயம் பூரட்டாதி உத்திரட்டாதி ரேவதி',
+  tithi:'பிரதமை துவிதியை திருதியை சதுர்த்தி பஞ்சமி சஷ்டி சப்தமி அஷ்டமி நவமி தசமி ஏகாதசி துவாதசி திரயோதசி சதுர்த்தசி பௌர்ணமி அமாவாசை',
+  vara:'ஞாயிறு திங்கள் செவ்வாய் புதன் வியாழன் வெள்ளி சனி'},
+ ml:{sign:'മേടം ഇടവം മിഥുനം കർക്കടകം ചിങ്ങം കന്നി തുലാം വൃശ്ചികം ധനു മകരം കുംഭം മീനം',
+  planet:'സൂര്യൻ ചന്ദ്രൻ ചൊവ്വ ബുധൻ വ്യാഴം ശുക്രൻ ശനി രാഹു കേതു',ab:'സൂ ച കു ബു വ്യാ ശു ശ രാ കേ ല',
+  nak:'അശ്വതി ഭരണി കാർത്തിക രോഹിണി മകയിരം തിരുവാതിര പുണർതം പൂയം ആയില്യം മകം പൂരം ഉത്രം അത്തം ചിത്തിര ചോതി വിശാഖം അനിഴം തൃക്കേട്ട മൂലം പൂരാടം ഉത്രാടം തിരുവോണം അവിട്ടം ചതയം പൂരുരുട്ടാതി ഉത്രട്ടാതി രേവതി',
+  vara:'ഞായർ തിങ്കൾ ചൊവ്വ ബുധൻ വ്യാഴം വെള്ളി ശനി'}
+};
+const OFF={bn:0x80,pa:0x100,gu:0x180,or:0x200,ta:0x280,te:0x300,kn:0x380,ml:0x400};
+const TA={'ख':'க','ग':'க','घ':'க','छ':'ச','झ':'ஜ','ठ':'ட','ड':'ட','ढ':'ட','थ':'த','द':'த','ध':'த','फ':'ப','ब':'ப','भ':'ப','ः':'','ऋ':'ரு','ृ':'்ரு'};
+const NAS=[[0x915,0x918,'ङ'],[0x91A,0x91D,'ञ'],[0x91F,0x922,'ण'],[0x924,0x928,'न'],[0x92A,0x92E,'म']];
+function tr(s,l){
+  if(!OFF[l])return s;
+  const c=[...s];let o='';
+  for(let i=0;i<c.length;i++){
+    const ch=c[i],nx=c[i+1]||'',cp=ch.codePointAt(0);
+    if(cp<0x900||cp>0x97F){o+=ch;continue}
+    if(ch==='ं'&&['bn','or','ml','ta'].includes(l)){const n=nx?nx.codePointAt(0):0,g=NAS.find(r=>n>=r[0]&&n<=r[1]);if(g){o+=tr(g[2]+'्',l);continue}if(l==='ta'){o+='ம்';continue}}
+    if(l==='ta'&&ch in TA){o+=TA[ch];continue}
+    if(l==='pa'){if(ch==='ष'){o+='ਸ਼';continue}if(ch==='ऋ'){o+='ਰਿ';continue}if(ch==='ृ'){o+='੍ਰਿ';continue}if(ch==='्'&&nx!=='र')continue;if(ch==='ं'){o+='ੰ';continue}}
+    if(l==='bn'&&ch==='व'){o+='ব';continue}
+    if(l==='or'&&ch==='व'){o+='ବ';continue}
+    if(l==='or'&&ch==='य'&&i>0&&c[i-1]!==' '){o+='ୟ';continue}
+    o+=String.fromCodePoint(cp+OFF[l]);
+  }
+  return o;
+}
+let lang='en';
+const T=k=>{const a=UI[lang]||UI.en;return a[KEYS.indexOf(k)]??UI.en[KEYS.indexOf(k)]};
+const memo={};
+function L(key,lg=lang){const id=lg+key;if(memo[id])return memo[id];
+  let r;if(lg==='en')r=EN[key].split(' ').map(x=>x.replace(/_/g,' '));
+  else if(OVR[lg]&&OVR[lg][key])r=OVR[lg][key].split(' ');
+  else r=SK[key].split(' ').map(x=>tr(x,lg));
+  return memo[id]=r}
+
+/* ---------- Cities: name, region, lat, lon, IANA zone ---------- */
+const IN='Asia/Kolkata';
+const CITY_IN=`Delhi|28.6139|77.2090;New Delhi|28.6139|77.2090;Mumbai|19.0760|72.8777;Kolkata|22.5726|88.3639;Chennai|13.0827|80.2707;Bengaluru|12.9716|77.5946;Hyderabad|17.3850|78.4867;Ahmedabad|23.0225|72.5714;Pune|18.5204|73.8567;Surat|21.1702|72.8311;Jaipur|26.9124|75.7873;Lucknow|26.8467|80.9462;Kanpur|26.4499|80.3319;Nagpur|21.1458|79.0882;Indore|22.7196|75.8577;Thane|19.2183|72.9781;Navi Mumbai|19.0330|73.0297;Bhopal|23.2599|77.4126;Visakhapatnam|17.6868|83.2185;Patna|25.5941|85.1376;Vadodara|22.3072|73.1812;Ghaziabad|28.6692|77.4538;Noida|28.5355|77.3910;Gurugram|28.4595|77.0266;Faridabad|28.4089|77.3178;Ludhiana|30.9010|75.8573;Agra|27.1767|78.0081;Nashik|19.9975|73.7898;Meerut|28.9845|77.7064;Rajkot|22.3039|70.8022;Varanasi|25.3176|82.9739;Srinagar|34.0837|74.7973;Chhatrapati Sambhajinagar (Aurangabad)|19.8762|75.3433;Dhanbad|23.7957|86.4304;Amritsar|31.6340|74.8723;Prayagraj|25.4358|81.8463;Ranchi|23.3441|85.3096;Howrah|22.5958|88.2636;Coimbatore|11.0168|76.9558;Jabalpur|23.1815|79.9864;Gwalior|26.2183|78.1828;Vijayawada|16.5062|80.6480;Jodhpur|26.2389|73.0243;Madurai|9.9252|78.1198;Raipur|21.2514|81.6296;Kota|25.2138|75.8648;Guwahati|26.1445|91.7362;Chandigarh|30.7333|76.7794;Mohali|30.7046|76.7179;Solapur|17.6599|75.9064;Bareilly|28.3670|79.4304;Moradabad|28.8386|78.7733;Mysuru|12.2958|76.6394;Aligarh|27.8974|78.0880;Jalandhar|31.3260|75.5762;Tiruchirappalli|10.7905|78.7047;Bhubaneswar|20.2961|85.8245;Cuttack|20.4625|85.8830;Puri|19.8135|85.8312;Salem|11.6643|78.1460;Thiruvananthapuram|8.5241|76.9366;Kochi|9.9312|76.2673;Kozhikode|11.2588|75.7804;Thrissur|10.5276|76.2144;Kollam|8.8932|76.6141;Kannur|11.8745|75.3704;Gorakhpur|26.7606|83.3732;Dehradun|30.3165|78.0322;Haridwar|29.9457|78.1642;Rishikesh|30.0869|78.2676;Nainital|29.3803|79.4636;Shimla|31.1048|77.1734;Jammu|32.7266|74.8570;Leh|34.1526|77.5771;Mangaluru|12.9141|74.8560;Udupi|13.3409|74.7421;Hubballi|15.3647|75.1240;Belagavi|15.8497|74.4977;Davanagere|14.4644|75.9218;Ballari|15.1394|76.9214;Kalaburagi|17.3297|76.8343;Shivamogga|13.9299|75.5681;Kolhapur|16.7050|74.2433;Sangli|16.8524|74.5815;Satara|17.6805|74.0183;Ahmednagar|19.0948|74.7480;Jalgaon|21.0077|75.5626;Amravati|20.9374|77.7796;Akola|20.7002|77.0082;Nanded|19.1383|77.3210;Latur|18.4088|76.5604;Ratnagiri|16.9902|73.3120;Udaipur|24.5854|73.7125;Ajmer|26.4499|74.6399;Bikaner|28.0229|73.3119;Siliguri|26.7271|88.3953;Durgapur|23.5204|87.3119;Asansol|23.6739|86.9524;Jamshedpur|22.8046|86.2029;Bhilai|21.1938|81.3509;Bilaspur|22.0797|82.1409;Ujjain|23.1765|75.7885;Sagar|23.8388|78.7378;Rewa|24.5373|81.3042;Gaya|24.7914|85.0002;Bhagalpur|25.2425|86.9842;Muzaffarpur|26.1209|85.3647;Darbhanga|26.1542|85.8918;Purnia|25.7771|87.4753;Imphal|24.8170|93.9368;Shillong|25.5788|91.8933;Agartala|23.8315|91.2868;Aizawl|23.7271|92.7176;Kohima|25.6751|94.1086;Itanagar|27.0844|93.6053;Gangtok|27.3389|88.6065;Silchar|24.8333|92.7789;Dibrugarh|27.4728|94.9120;Jorhat|26.7509|94.2037;Panaji|15.4909|73.8278;Puducherry|11.9416|79.8083;Tirupati|13.6288|79.4192;Nellore|14.4426|79.9865;Guntur|16.3067|80.4365;Warangal|17.9689|79.5941;Kurnool|15.8281|78.0373;Rajahmundry|17.0005|81.8040;Kakinada|16.9891|82.2475;Tirunelveli|8.7139|77.7567;Vellore|12.9165|79.1325;Thanjavur|10.7870|79.1378;Erode|11.3410|77.7172;Bhavnagar|21.7645|72.1519;Jamnagar|22.4707|70.0577;Junagadh|21.5222|70.4579;Gandhinagar|23.2156|72.6369;Anand|22.5645|72.9289;Bhuj|23.2420|69.6669;Patiala|30.3398|76.3869;Bathinda|30.2110|74.9455;Ambala|30.3782|76.7767;Panipat|29.3909|76.9635;Karnal|29.6857|76.9905;Rohtak|28.8955|76.6066;Hisar|29.1492|75.7217;Mathura|27.4924|77.6737;Ayodhya|26.7922|82.1998;Jhansi|25.4484|78.5685;Saharanpur|29.9680|77.5552;Port Blair|11.6234|92.7265`;
+const CITY_W=`Kathmandu, Nepal|27.7172|85.3240|Asia/Kathmandu;Thimphu, Bhutan|27.4728|89.6390|Asia/Thimphu;Dhaka, Bangladesh|23.8103|90.4125|Asia/Dhaka;Colombo, Sri Lanka|6.9271|79.8612|Asia/Colombo;Karachi, Pakistan|24.8607|67.0011|Asia/Karachi;Lahore, Pakistan|31.5204|74.3587|Asia/Karachi;Dubai, UAE|25.2048|55.2708|Asia/Dubai;Abu Dhabi, UAE|24.4539|54.3773|Asia/Dubai;Doha, Qatar|25.2854|51.5310|Asia/Qatar;Riyadh, Saudi Arabia|24.7136|46.6753|Asia/Riyadh;Muscat, Oman|23.5880|58.3829|Asia/Muscat;Kuwait City, Kuwait|29.3759|47.9774|Asia/Kuwait;Singapore|1.3521|103.8198|Asia/Singapore;Kuala Lumpur, Malaysia|3.1390|101.6869|Asia/Kuala_Lumpur;Bangkok, Thailand|13.7563|100.5018|Asia/Bangkok;Hong Kong|22.3193|114.1694|Asia/Hong_Kong;Tokyo, Japan|35.6762|139.6503|Asia/Tokyo;Sydney, Australia|-33.8688|151.2093|Australia/Sydney;Melbourne, Australia|-37.8136|144.9631|Australia/Melbourne;Auckland, New Zealand|-36.8485|174.7633|Pacific/Auckland;London, UK|51.5074|-0.1278|Europe/London;Paris, France|48.8566|2.3522|Europe/Paris;Berlin, Germany|52.5200|13.4050|Europe/Berlin;Amsterdam, Netherlands|52.3676|4.9041|Europe/Amsterdam;New York, USA|40.7128|-74.0060|America/New_York;Jersey City, USA|40.7178|-74.0431|America/New_York;Chicago, USA|41.8781|-87.6298|America/Chicago;Houston, USA|29.7604|-95.3698|America/Chicago;Dallas, USA|32.7767|-96.7970|America/Chicago;San Francisco, USA|37.7749|-122.4194|America/Los_Angeles;San Jose, USA|37.3382|-121.8863|America/Los_Angeles;Los Angeles, USA|34.0522|-118.2437|America/Los_Angeles;Seattle, USA|47.6062|-122.3321|America/Los_Angeles;Toronto, Canada|43.6532|-79.3832|America/Toronto;Vancouver, Canada|49.2827|-123.1207|America/Vancouver;Nairobi, Kenya|-1.2921|36.8219|Africa/Nairobi;Johannesburg, South Africa|-26.2041|28.0473|Africa/Johannesburg;Durban, South Africa|-29.8587|31.0218|Africa/Johannesburg;Port Louis, Mauritius|-20.1609|57.5012|Indian/Mauritius;Suva, Fiji|-18.1248|178.4501|Pacific/Fiji`;
+const CITIES=[...CITY_IN.split(';').map(s=>{const[n,a,b]=s.split('|');return{label:n+', India',lat:+a,lon:+b,tz:IN}}),
+  ...CITY_W.split(';').map(s=>{const[n,a,b,z]=s.split('|');return{label:n,lat:+a,lon:+b,tz:z}})];
+
+function findCity(v){const q=String(v||'').trim().toLowerCase().replace(/\s+/g,' ');if(!q)return null;
+  const nm=c=>c.label.split(',')[0].toLowerCase();
+  return CITIES.find(c=>c.label.toLowerCase()===q)||CITIES.find(c=>nm(c)===q)||CITIES.find(c=>nm(c)===q.split(',')[0].trim())||(()=>{const m=CITIES.filter(c=>nm(c).startsWith(q));return m.length===1?m[0]:null})()}
+
+/* ---------- Place search: curated list + every GeoNames place in India (per-letter files) ---------- */
+let REG=null;const CHUNK={},LOADING={};let selPlace=null;
+const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
+function loadChunk(k){if(CHUNK[k])return Promise.resolve(CHUNK[k]);if(LOADING[k])return LOADING[k];
+  LOADING[k]=(REG?Promise.resolve():fetch('places/regions.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{REG=t.trim().split('|')}))
+   .then(()=>fetch('places/'+k+'.txt')).then(r=>{if(!r.ok)throw 0;return r.text()})
+   .then(t=>{const a=[];for(const l of t.split('\n')){if(!l)continue;const f=l.split('\t');a.push({n:f[0],q:fold(f[0]),r:+f[1],lat:+f[2],lon:+f[3]})}return CHUNK[k]=a})
+   .catch(()=>{delete LOADING[k];return null});return LOADING[k]}
+function searchPlaces(v){const q=fold(v.split(',')[0]);if(q.length<2)return Promise.resolve({list:[],wait:false});
+  const cur=CITIES.filter(c=>fold(c.label).startsWith(q)).map(c=>({label:c.label,sub:'',lat:c.lat,lon:c.lon,tz:c.tz}));
+  const k=/[a-z]/.test(q[0])?q[0]:'0';
+  return loadChunk(k).then(a=>{if(!a)return{list:cur.slice(0,30),fail:true};
+    const st=[],ct=[];for(const p of a){if(p.q.startsWith(q)){st.push(p);if(st.length>=40)break}}
+    if(st.length<15&&q.length>=3)for(const p of a){if(!p.q.startsWith(q)&&p.q.includes(q)){ct.push(p);if(ct.length>=15)break}}
+    const seen=new Set(cur.map(c=>fold(c.label.split(',')[0])));
+    const gp=[...st,...ct].map(p=>({label:p.n+', '+REG[p.r],sub:REG[p.r],name:p.n,lat:p.lat,lon:p.lon,tz:IN}))
+      .filter(p=>!(seen.has(fold(p.name))&&cur.some(c=>Math.abs(c.lat-p.lat)<0.15&&Math.abs(c.lon-p.lon)<0.15)));
+    return{list:[...cur,...gp].slice(0,50)}})}
+function getPlace(){const v=$('pl').value.trim();if(selPlace&&selPlace.label===v)return selPlace;return findCity(v)}
+
+/* ---------- Astronomy ---------- */
+const A=window.Astronomy, R=Math.PI/180, nrm=x=>((x%360)+360)%360;
+function nut(Tc){ // nutation (deg) and true obliquity (deg), Meeus ch.22 low-precision
+  const Om=(125.04452-1934.136261*Tc)*R,Ls=(280.4665+36000.7698*Tc)*R,Lm=(218.3165+481267.8813*Tc)*R;
+  const dpsi=(-17.20*Math.sin(Om)-1.32*Math.sin(2*Ls)-0.23*Math.sin(2*Lm)+0.21*Math.sin(2*Om))/3600;
+  const deps=(9.20*Math.cos(Om)+0.57*Math.cos(2*Ls)+0.10*Math.cos(2*Lm)-0.09*Math.cos(2*Om))/3600;
+  const eps0=23.43929111-(46.8150*Tc+0.00059*Tc*Tc-0.001813*Tc**3)/3600;
+  return{dpsi,eps:eps0+deps}}
+function lahiri(Tc){ // mean Lahiri (Chitrapaksha) ayanamsa, IAU 2006 general precession, epoch 1956-03-21 (as in Swiss Ephemeris)
+  const pA=t=>5028.796195*t+1.1054348*t*t+0.00007964*t**3, T0=(2435553.5-2451545)/36525;
+  return 23.245524743+(pA(Tc)-pA(T0))/3600}
+function frame(t){const Tc=t.tt/36525,n=nut(Tc);return{rot:A.Rotation_EQJ_EQD(t),eps:n.eps*R,sub:lahiri(Tc)+n.dpsi,Tc}}
+function eclOfDate(fr,v){const q=A.RotateVector(fr.rot,v);return[q.x,q.y*Math.cos(fr.eps)+q.z*Math.sin(fr.eps),-q.y*Math.sin(fr.eps)+q.z*Math.cos(fr.eps)]}
+function sidLon(body,t){const fr=frame(t),e=eclOfDate(fr,A.GeoVector(body,t,true));return nrm(Math.atan2(e[1],e[0])/R-fr.sub)}
+const BODIES=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn'];
+function compute(utcMs,lat,lon,nodeMode){
+  const t=A.MakeTime(new Date(utcMs)),fr=frame(t);
+  const P=BODIES.map(b=>{const l=sidLon(b,t);let sp=0;if(b!=='Sun'&&b!=='Moon'){const d=0.25,a=sidLon(b,t.AddDays(-d)),c=sidLon(b,t.AddDays(d));sp=(((c-a)+540)%360-180)/(2*d)}return{lon:l,retro:sp<0}});
+  let rahu;
+  if(nodeMode==='true'){ // osculating node from Moon's geocentric state vector
+    const h=0.01,p0=A.GeoMoon(t.AddDays(-h)),p1=A.GeoMoon(t.AddDays(h)),p=A.GeoMoon(t);
+    const v=[(p1.x-p0.x)/(2*h),(p1.y-p0.y)/(2*h),(p1.z-p0.z)/(2*h)],r=[p.x,p.y,p.z];
+    const hv=new A.Vector(r[1]*v[2]-r[2]*v[1],r[2]*v[0]-r[0]*v[2],r[0]*v[1]-r[1]*v[0],t),e=eclOfDate(fr,hv);
+    rahu=nrm(Math.atan2(e[0],-e[1])/R-fr.sub);
+  }else{const Tc=fr.Tc;rahu=nrm(125.0445479-1934.1362891*Tc+0.0020754*Tc*Tc+Tc**3/467441-Tc**4/60616000-lahiri(Tc))}
+  P.push({lon:rahu,retro:false},{lon:nrm(rahu+180),retro:false});
+  // reorder to Su Mo Ma Me Ju Ve Sa Ra Ke
+  const order=[0,1,2,3,4,5,6,7,8];
+  const gast=A.SiderealTime(t),ramc=nrm(gast*15+lon)*R,e=fr.eps,ph=lat*R;
+  const ascT=nrm(Math.atan2(Math.cos(ramc),-(Math.sin(ramc)*Math.cos(e)+Math.tan(ph)*Math.sin(e)))/R);
+  return{planets:order.map(i=>P[i]),asc:nrm(ascT-fr.sub),ayan:lahiri(fr.Tc),t}}
+window.__kundli={compute,sidLon,lahiri};
+
+/* ---------- Time zones ---------- */
+function tzOff(tz,ms){const p=new Intl.DateTimeFormat('en-US',{timeZone:tz,hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',era:'short'}).formatToParts(new Date(ms));
+  const g=k=>+(p.find(x=>x.type===k)||{value:0}).value;let y=g('year');if((p.find(x=>x.type==='era')||{}).value==='BC')y=1-y;
+  const d=new Date(0);d.setUTCFullYear(y,g('month')-1,g('day'));d.setUTCHours(g('hour')%24,g('minute'),g('second'),0);return(d.getTime()-ms)/60000}
+function wallMs(y,mo,d,h,mi,s){const x=new Date(0);x.setUTCFullYear(y,mo-1,d);x.setUTCHours(h,mi,s||0,0);return x.getTime()}
+function toUtc(wall,tz,manual){if(manual!=null)return{ms:wall-manual*60000,off:manual};let u=wall-tzOff(tz,wall)*60000;const off=tzOff(tz,u);return{ms:wall-off*60000,off}}
+
+/* ---------- Jyotish tables ---------- */
+const NS=360/27, SIGNLORD=[2,5,3,1,0,3,5,2,4,6,6,4], DORD=[8,5,0,1,2,7,4,6,3], DYR=[7,20,6,10,7,18,16,19,17];
+const GANA=[0,1,2,1,0,1,0,0,2,2,1,1,0,2,0,2,0,2,2,1,1,0,2,2,1,1,0];
+const YONI=[0,1,2,3,3,4,5,2,5,6,6,7,8,9,8,9,10,10,4,11,12,11,13,0,13,7,1];
+const NADI=[0,1,2,2,1,0,0,1,2,2,1,0,0,1,2,2,1,0,0,1,2,2,1,0,0,1,2];
+const VARNA=[1,2,3,0,1,2,3,0,1,2,3,0];
+const YEAR=365.25*864e5;
+function vashya(s,deg){return[0,0,1,2,3,1,1,4,deg<15?1:0,deg<15?0:2,1,2][s]}
+function dms(x){let d=Math.floor(x),mf=(x-d)*60,m=Math.floor(mf),s=Math.round((mf-m)*60);if(s===60){s=0;m++}if(m===60){m=0;d++}return`${d}°${String(m).padStart(2,'0')}′${String(s).padStart(2,'0')}″`}
+function analyse(inp){
+  const c=compute(inp.utc,inp.lat,inp.lon,inp.node);
+  const pl=c.planets, ascS=Math.floor(c.asc/30), moon=pl[1].lon, sun=pl[0].lon;
+  const nk=Math.floor(moon/NS), frac=(moon-nk*NS)/NS;
+  const diff=nrm(moon-sun), ti=Math.floor(diff/12), yo=Math.floor(nrm(moon+sun)/NS), k=Math.floor(diff/6);
+  const kar=k===0?10:k>=57?k-50:(k-1)%7;
+  // dasha
+  const L0=nk%9, start=inp.utc-frac*DYR[L0]*YEAR, md=[];let s=start;
+  for(let i=0;i<9;i++){const li=(L0+i)%9,y=DYR[li],e=s+y*YEAR,ad=[];let a=s;
+    for(let j=0;j<9;j++){const lj=(li+j)%9,ae=a+y*DYR[lj]/120*YEAR;ad.push({p:DORD[lj],s:a,e:ae});a=ae}
+    md.push({p:DORD[li],s,e,ad});s=e}
+  // sunrise / weekday (Vedic day starts at sunrise)
+  const obs=new A.Observer(inp.lat,inp.lon,0);
+  const day0=inp.utc-(inp.wall-Math.floor(inp.wall/864e5)*864e5);
+  let rise=null,set=null;try{const t0=A.MakeTime(new Date(day0));rise=A.SearchRiseSet('Sun',obs,+1,t0,1);set=A.SearchRiseSet('Sun',obs,-1,t0,1)}catch(_){}
+  let wd=new Date(Math.floor(inp.wall/864e5)*864e5).getUTCDay();
+  if(rise&&inp.utc<rise.date.getTime())wd=(wd+6)%7;
+  const mars=Math.floor(pl[2].lon/30), mh=(mars-ascS+12)%12+1, mm=(mars-Math.floor(moon/30)+12)%12+1, MG=[1,2,4,7,8,12];
+  return{...c,ascS,nk,pada:Math.floor((moon%NS)/(NS/4))+1,ti,yo,kar,md,rise,set,wd,
+    mang:{l:MG.includes(mh),lh:mh,m:MG.includes(mm),mh:mm},moonS:Math.floor(moon/30)}}
+
+/* ---------- Charts ---------- */
+const NI_C=[[200,100],[100,38],[38,100],[100,200],[38,300],[100,362],[200,300],[300,362],[362,300],[300,200],[362,100],[300,38]];
+const NI_N=[[200,180],[100,84],[84,104],[180,204],[84,304],[100,324],[200,226],[300,324],[316,304],[220,204],[316,104],[300,84]];
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function chartSVG(ascSign,items,style,title){ // items: [{t,sign,cls}]
+  const ab=L('ab');
+  if(style==='n'){
+    let g=`<rect class="c-bg" x="2" y="2" width="396" height="396"/><path class="c-line" d="M2 2H398V398H2Z M2 2L398 398 M398 2L2 398 M200 2L398 200 200 398 2 200Z"/>`;
+    for(let h=0;h<12;h++){const sg=(ascSign+h)%12,[x,y]=NI_C[h],[nx,ny]=NI_N[h];
+      g+=`<text class="c-num" x="${nx}" y="${ny}" text-anchor="middle">${sg+1}</text>`;
+      const its=items.filter(i=>i.sign===sg);if(h===0)its.unshift({t:ab[9],cls:'c-l'});
+      const per=[0,3,6,9].includes(h)?3:2, rows=Math.ceil(its.length/per);
+      its.forEach((it,i)=>{const r=Math.floor(i/per),cI=i%per,n=Math.min(per,its.length-r*per);
+        g+=`<text class="${it.cls||'c-p'}" x="${x+(cI-(n-1)/2)*(per===3?36:30)}" y="${y+(r-(rows-1)/2)*19+5}" text-anchor="middle">${esc(it.t)}</text>`})}
+    return`<svg viewBox="0 0 400 400" role="img" aria-label="${esc(title)}">${g}</svg>`}
+  const POS={11:[0,0],0:[0,1],1:[0,2],2:[0,3],3:[1,3],4:[2,3],5:[3,3],6:[3,2],7:[3,1],8:[3,0],9:[2,0],10:[1,0]};
+  let g=`<rect class="c-bg" x="2" y="2" width="396" height="396"/><path class="c-line" d="M2 2H398V398H2Z M101 2V398 M299 2V398 M2 101H398 M2 299H398"/><rect x="101.8" y="101.8" width="196.4" height="196.4" fill="var(--card)"/>`;
+  g+=`<text class="c-t" x="200" y="205" text-anchor="middle">${esc(title)}</text>`;
+  for(let sg=0;sg<12;sg++){const[r,c]=POS[sg],x=c*99+2,y=r*99+2;
+    g+=`<text class="c-num" x="${x+90}" y="${y+16}" text-anchor="end">${esc(L('sign')[sg])}</text>`;
+    const its=items.filter(i=>i.sign===sg);if(sg===ascSign){its.unshift({t:ab[9],cls:'c-l'});g+=`<path d="M${x} ${y+22}L${x+22} ${y}" stroke="var(--red2)" stroke-width="2"/>`}
+    its.forEach((it,i)=>{g+=`<text class="${it.cls||'c-p'}" x="${x+12+(i%2)*42}" y="${y+40+Math.floor(i/2)*20}">${esc(it.t)}</text>`})}
+  return`<svg viewBox="0 0 400 400" role="img" aria-label="${esc(title)}">${g}</svg>`}
+
+/* ---------- UI ---------- */
+const $=id=>document.getElementById(id), out=$('out');
+let cur=null, curInp=null;
+function fmtDate(ms){return new Intl.DateTimeFormat(LOC[lang],{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(ms+curInp.off*60000))}
+function fmtTime(ms){if(ms==null)return'—';const d=new Date(ms+curInp.off*60000);return`${String(d.getUTCHours()).padStart(2,'0')}:${String(d.getUTCMinutes()).padStart(2,'0')}`}
+function offStr(m){const s=m<0?'−':'+',a=Math.abs(m),h=Math.floor(a/60),mi=Math.round(a%60);return`UTC${s}${String(h).padStart(2,'0')}:${String(mi).padStart(2,'0')}`}
+function readInputs(){
+  const d=$('dt').value,tm=$('tm').value,la=parseFloat($('la').value),lo=parseFloat($('lo').value);
+  if(!d||!tm||!isFinite(la)||!isFinite(lo)||Math.abs(la)>=90||Math.abs(lo)>180)return{err:T('err')};
+  const[y,mo,da]=d.split('-').map(Number),[h,mi,s]=tm.split(':').map(Number);
+  const wall=wallMs(y,mo,da,h,mi,s||0);
+  const manTxt=$('tz').value.trim();let manual=null;
+  if(manTxt){const v=parseFloat(manTxt.replace('−','-'));if(!isFinite(v)||Math.abs(v)>14)return{err:T('noCity')};manual=v*60}
+  const city=getPlace();
+  if(manual==null&&!city)return{err:T('noCity')};
+  const u=toUtc(wall,city?city.tz:IN,manual);
+  return{name:$('nm').value.trim(),g:document.querySelector('input[name=g]:checked').value,date:d,time:tm,place:$('pl').value.trim(),lat:la,lon:lo,tzTxt:manTxt,wall,utc:u.ms,off:u.off,tz:city?city.tz:null,node:$('nd').value}}
+function updHint(){const city=getPlace();const d=$('dt').value,tm=$('tm').value||'12:00';
+  if(city&&d){const[y,mo,da]=d.split('-').map(Number),[h,mi]=tm.split(':').map(Number);const u=toUtc(wallMs(y,mo,da,h,mi,0),city.tz,null);$('tzHint').textContent=`${T('auto')}: ${offStr(u.off)} · ${city.tz}`}else $('tzHint').textContent=''}
+function run(e){if(e)e.preventDefault();const inp=readInputs();$('err').textContent=inp.err||'';if(inp.err)return;curInp=inp;cur=analyse(inp);render()}
+/* ---------- Pages and readings ---------- */
+const PAGES=['kundli','personality','career','money','love','health','dasha','lucky'];
+let page='kundli';
+const EXALT=[0,1,9,5,3,11,6], BENEF=[1,3,4,5];
+const fill2=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]??'');
+function drawTabs(){if(!window.READ_UI||!window.READ){page='kundli';$('tabs').hidden=true;return}const names=(READ_UI.tabs[lang]||READ_UI.tabs.en);
+  $('tabs').innerHTML=PAGES.map((p,i)=>`<a href="#${p}" class="${p===page?'on':''}"${p===page?' aria-current="page"':''}>${esc(names[i])}</a>`).join('')}
+function render(){drawTabs();
+  if(!cur){out.innerHTML=`<p class="empty">${esc(T('err'))}</p>`;return}
+  const head=`<div class="who"><b>${esc(curInp.name||'—')}</b><span>${esc(fmtDateLong())} · ${esc(curInp.time)} · ${esc(curInp.place||`${curInp.lat}, ${curInp.lon}`)} · ${offStr(curInp.off)}</span></div>`;
+  if(page==='kundli')renderKundli(head);else renderReading(head)}
+const RLOAD={};
+function loadReadLang(l){if(READ[l]||RLOAD[l]||!['mr','gu','pa','kn','ta','te','bn','ml','or'].includes(l))return;RLOAD[l]=1;
+  const s=document.createElement('script');s.src='read/'+l+'.js';s.onload=()=>{if(lang===l&&page!=='kundli')render()};s.onerror=()=>{RLOAD[l]=0};document.head.appendChild(s)}
+function renderReading(head){
+  loadReadLang(lang);
+  const c=cur, rl=READ[lang]?lang:(['mr','gu','pa'].includes(lang)?'hi':'en'), R2=READ[rl];
+  const P=L('planet',rl),S=L('sign',rl),N=L('nak',rl),SU=READ_UI.strength[lang]||READ_UI.strength.en;
+  const sg=i=>Math.floor(c.planets[i].lon/30), hOf=i=>(sg(i)-c.ascS+12)%12+1, signOf=h=>(c.ascS+h-1)%12, lordOf=h=>SIGNLORD[signOf(h)];
+  const inH=h=>c.planets.map((p,i)=>i).filter(i=>hOf(i)===h);
+  const hq=h=>[1,4,5,7,9,10].includes(h)?'good':[2,11].includes(h)?'gain':h===3?'effort':'hard';
+  const dig=i=>{if(i>6)return null;const s=sg(i);return EXALT[i]===s?'ex':(EXALT[i]+6)%12===s?'deb':SIGNLORD[s]===i?'own':null};
+  const score=h=>{const l=lordOf(h),q=hq(hOf(l));let v={good:1,gain:.5,effort:0,hard:-1}[q];const d=dig(l);if(d==='ex'||d==='own')v+=1;if(d==='deb')v-=1;
+    for(const i of inH(h))v+=BENEF.includes(i)?.5:-.5;return v};
+  const meter=v=>{const lv=v>=1.5?0:v>=0?1:2;return`<div class="meter m${lv}"><span>${esc(SU[3])}</span><i></i><i></i><i></i><b>${esc(SU[lv])}</b></div>`};
+  const digLine=i=>{const d=dig(i);return d?`<p>${esc(fill2(R2.dig[d],{p:P[i],s:S[sg(i)]}))}</p>`:''};
+  const lordBlock=(h,area,extra)=>{const l=lordOf(h),lh=hOf(l);return`<p>${esc(fill2(R2.t.lord,{n:h,area:R2.area[area],p:P[l],h:lh,t:R2.theme[lh-1]}))}</p>${extra?`<p>${esc(extra[lh-1])}</p>`:''}<p>${esc(R2.q[hq(lh)])}</p>${digLine(l)}`};
+  const planetsIn=(hs,arr)=>{const ps=hs.flatMap(h=>inH(h));return ps.length?`<ul class="pl">${ps.map(i=>`<li><b>${esc(P[i])}</b> · ${esc(arr[i])}</li>`).join('')}</ul>`:`<p class="mut">${esc(R2.t.empty)}</p>`};
+  const sec=(t,b)=>`<section class="rd"><h3>${esc(t)}</h3>${b}</section>`;
+  const tip=i=>sec(R2.h.tips,`<p>${esc(R2.pTip[i])}</p>`);
+  const title=(READ_UI.tabs[lang]||READ_UI.tabs.en)[PAGES.indexOf(page)];
+  let body='';
+  if(page==='personality'){const ll=lordOf(1);
+    body=meter(score(1))+sec(fill2(R2.t.lagna,{s:S[c.ascS]}),`<p>${esc(R2.lagna[c.ascS])}</p>${lordBlock(1,'personality')}`)
+     +sec(fill2(R2.t.moon,{s:S[c.moonS]}),`<p>${esc(R2.moon[c.moonS])}</p>`)
+     +sec(R2.h.nak,`<p>${esc(fill2(R2.t.nak,{n:N[c.nk],p:P[DORD[c.nk%9]]}))}</p>`)+tip(ll)}
+  else if(page==='career'){const l=lordOf(10);
+    body=meter(score(10))+sec(R2.h.summary,lordBlock(10,'career',R2.careerLord))
+     +sec(R2.h.fields,`<p class="chips">${R2.careerSign[signOf(10)].split(', ').map(x=>`<span>${esc(x)}</span>`).join('')}</p>`)
+     +sec(R2.h.planets,planetsIn([10],R2.pCareer))+tip(l)}
+  else if(page==='money'){const jh=hOf(4);
+    body=meter((score(2)+score(11))/2)+sec(R2.h.summary,`<p>${esc(R2.t.moneyIntro)}</p>${lordBlock(2,'money')}${lordBlock(11,'income')}<p>${esc(fill2(R2.t.jup,{h:jh,t:R2.theme[jh-1]}))} ${esc(R2.q[hq(jh)])}</p>`)
+     +sec(R2.h.planets,planetsIn([2,11],R2.pMoney))+tip(lordOf(2))}
+  else if(page==='love'){const vd=dig(5),vh=hOf(5);let v=score(7);if(vd==='ex'||vd==='own')v+=.5;if(vd==='deb')v-=.5;
+    body=meter(v)+sec(R2.h.partner,`<p>${esc(R2.partnerSign[signOf(7)])}</p>`)+sec(R2.h.summary,lordBlock(7,'love',R2.loveLord)+`<p>${esc(fill2(R2.t.venus,{s:S[sg(5)],h:vh}))}</p>${digLine(5)}`)
+     +sec(R2.h.planets,planetsIn([7],R2.pLove))+sec(R2.h.manglik,`<p class="${c.mang.l?'r':''}">${esc(c.mang.l?fill2(R2.t.mangY,{h:c.mang.lh}):R2.t.mangN)}</p>`)+tip(5)}
+  else if(page==='health'){
+    body=meter(score(1)-inH(6).filter(i=>BENEF.includes(i)).length*.5)+sec(R2.h.body,`<p>${esc(R2.body[c.ascS])}</p>`)+sec(R2.h.summary,lordBlock(1,'health')+lordBlock(6,'disease'))
+     +sec(R2.h.planets,planetsIn([1,6],R2.pHealth))+tip(lordOf(1))+`<p class="warn">${esc(R2.healthNote)}</p>`}
+  else if(page==='dasha'){const now=Date.now(),md=c.md.find(m=>now>=m.s&&now<m.e),ad=md&&md.ad.find(a=>now>=a.s&&now<a.e);
+    if(md&&ad){const later=[...md.ad.filter(a=>a.s>=ad.e),...(c.md[c.md.indexOf(md)+1]||{ad:[]}).ad].slice(0,4);
+      body=sec(R2.h.now,`<p class="big">${esc(P[md.p])} / ${esc(P[ad.p])}</p><p>${esc(fill2(R2.t.dashaNow,{md:P[md.p],ad:P[ad.p],end:fmtDate(ad.e)}))}</p><p>${esc(R2.dasha[md.p])}</p><p>${esc(fill2(R2.t.ad,{th:R2.pTheme[ad.p]}))}</p>`)
+       +sec(R2.h.next,`<ul class="pl">${later.map(a=>`<li>${esc(fill2(R2.t.next,{p:P[a.p],d:fmtDate(a.s)}))}: ${esc(R2.pTheme[a.p])}</li>`).join('')}</ul><p class="mut"><a href="#kundli">${esc(R2.t.more)}</a></p>`)+tip(ad.p)}
+    else body=`<p class="mut">—</p>`}
+  else if(page==='lucky'){const l=lordOf(1),day=[0,1,2,3,4,5,6][l];
+    body=sec(R2.h.ruler,`<p class="big">${esc(P[l])}</p>`)+`<div class="kv">${[[R2.h.color,R2.colors[l]],[R2.h.day,L('vara',rl)[day]],[R2.h.number,[1,2,9,5,3,6,8][l]],[R2.h.gem,R2.gems[l]],[R2.h.mantra,R2.mantra[l]]].map(([k,v])=>`<div><small>${esc(k)}</small><strong>${esc(v)}</strong></div>`).join('')}</div><p class="warn">${esc(R2.gemNote)}</p>`}
+  const fb=rl!==lang?`<p class="fb">${esc(READ_UI.fallback[lang]||'')}</p>`:'';
+  out.innerHTML=`${head}<h2 class="sec">${esc(title)}</h2>${fb}<div class="reading" lang="${rl}">${body}</div><p class="note">${esc(R2.disc)}</p>`}
+function renderKundli(head){
+  const c=cur,inp=curInp,P=L('planet'),S=L('sign'),N=L('nak'),ab=L('ab'),sty=$('sty').value,now=Date.now();
+  const pItems=c.planets.map((p,i)=>({t:ab[i]+(p.retro?'ᴿ':''),sign:Math.floor(p.lon/30)}));
+  const navItems=c.planets.map((p,i)=>({t:ab[i],sign:Math.floor(p.lon*9/30)%12}));
+  const navAsc=Math.floor(c.asc*9/30)%12;
+  const tiName=L('tithi')[c.ti<15?c.ti:(c.ti===29?15:c.ti-15)];
+  const paksha=c.ti<15?T('shukla'):T('krishna');
+  const curMd=c.md.find(m=>now>=m.s&&now<m.e), curAd=curMd&&curMd.ad.find(a=>now>=a.s&&now<a.e);
+  const kv=[[T('asc'),`${S[c.ascS]} ${dms(c.asc%30)}`],[T('moonSign'),S[c.moonS]],[T('nak'),`${N[c.nk]} · ${T('pada')} ${c.pada}`],[T('sunSign'),S[Math.floor(c.planets[0].lon/30)]],
+    [T('tithi'),`${paksha} ${tiName}`],[T('yoga'),L('yoga')[c.yo]],[T('karana'),L('kar')[c.kar]],[T('vara'),L('vara')[c.wd]],
+    [T('sunrise')+' / '+T('sunset'),`${fmtTime(c.rise&&c.rise.date.getTime())} / ${fmtTime(c.set&&c.set.date.getTime())}`],[T('ayan'),dms(c.ayan)],
+    [T('md')+' / '+T('ad'),curAd?`${P[curMd.p]} / ${P[curAd.p]}`:'—']];
+  const rowsP=[`<tr><td><b class="r">${esc(T('asc'))}</b></td><td>${S[c.ascS]}</td><td class="n">${dms(c.asc%30)}</td><td>${N[Math.floor(c.asc/NS)]}-${Math.floor((c.asc%NS)/(NS/4))+1}</td><td>${P[DORD[Math.floor(c.asc/NS)%9]]}</td><td class="n">1</td></tr>`,
+    ...c.planets.map((p,i)=>{const sg=Math.floor(p.lon/30),n=Math.floor(p.lon/NS);return`<tr><td><b>${P[i]}</b>${p.retro?` <span class="r" title="${esc(T('retro'))}">(${esc(T('retro'))})</span>`:''}</td><td>${S[sg]}</td><td class="n">${dms(p.lon%30)}</td><td>${N[n]}-${Math.floor((p.lon%NS)/(NS/4))+1}</td><td>${P[DORD[n%9]]}</td><td class="n">${(sg-c.ascS+12)%12+1}</td></tr>`})].join('');
+  const dash=c.md.map(m=>{const isNow=m===curMd;return`<details class="${isNow?'now':''}"${isNow?' open':''}><summary><b>${P[m.p]}</b><span>${fmtDate(m.s)} – ${fmtDate(m.e)}</span>${isNow?`<span class="tag">${esc(T('runs'))}</span>`:''}</summary>
+    <div class="scroll"><table><thead><tr><th>${esc(T('ad'))}</th><th class="n">${esc(T('from'))}</th><th class="n">${esc(T('to'))}</th></tr></thead><tbody>${m.ad.map(a=>`<tr class="${a===curAd?'now':''}"><td>${P[m.p]} – ${P[a.p]}</td><td class="n">${fmtDate(a.s)}</td><td class="n">${fmtDate(a.e)}</td></tr>`).join('')}</tbody></table></div></details>`}).join('');
+  const ms=c.moonS,mdeg=c.planets[1].lon%30;
+  const avak=[[T('varna'),L('varna')[VARNA[ms]]],[T('vashya'),L('vashya')[vashya(ms,mdeg)]],[T('yoni'),L('yoni')[YONI[c.nk]]],[T('gana'),L('gana')[GANA[c.nk]]],[T('nadi'),L('nadi')[NADI[c.nk]]],[T('signLord'),P[SIGNLORD[ms]]],[T('nakLord'),P[DORD[c.nk%9]]]];
+  const mg=c.mang;
+  out.innerHTML=`${head}
+  <div class="charts"><figure><figcaption>${esc(T('d1'))}</figcaption>${chartSVG(c.ascS,pItems,sty,T('d1'))}</figure>
+   <div class="side"><figure><figcaption>${esc(T('d9'))}</figcaption>${chartSVG(navAsc,navItems,sty,T('d9'))}</figure>
+   <figure><figcaption>${esc(T('moonChart'))}</figcaption>${chartSVG(c.moonS,pItems,sty,T('moonChart'))}</figure></div></div>
+  <h2 class="sec">${esc(T('basic'))}</h2><div class="kv">${kv.map(([k,v])=>`<div><small>${esc(k)}</small><strong>${esc(v)}</strong></div>`).join('')}</div>
+  <h2 class="sec">${esc(T('planets'))}</h2><table class="stack"><thead><tr><th>${esc(T('planet'))}</th><th>${esc(T('sign'))}</th><th class="n">${esc(T('deg'))}</th><th>${esc(T('nak'))}-${esc(T('pada'))}</th><th>${esc(T('nakLord'))}</th><th class="n">${esc(T('house'))}</th></tr></thead><tbody>${rowsP}</tbody></table>
+  <h2 class="sec">${esc(T('dasha'))}</h2>${dash}
+  <div class="two"><div><h2 class="sec">${esc(T('avak'))}</h2><div class="kv">${avak.map(([k,v])=>`<div><small>${esc(k)}</small><strong>${esc(v)}</strong></div>`).join('')}</div></div>
+   <div><h2 class="sec">${esc(T('manglik'))}</h2><div class="kv"><div><small>${esc(T('fromLagna'))}</small><strong class="${mg.l?'r':''}">${esc(mg.l?T('yes'):T('no'))} · ${esc(T('house'))} ${mg.lh}</strong></div><div><small>${esc(T('fromMoon'))}</small><strong class="${mg.m?'r':''}">${esc(mg.m?T('yes'):T('no'))} · ${esc(T('house'))} ${mg.mh}</strong></div></div></div></div>
+  <p class="note">${esc(T('note'))} ᴿ = ${esc(T('retro'))}.</p>`;
+}
+function fmtDateLong(){const[y,m,d]=curInp.date.split('-').map(Number);const x=new Date(0);x.setUTCFullYear(y,m-1,d);return new Intl.DateTimeFormat(LOC[lang],{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(x)}
+function summaryText(){if(!cur)return'';const lines=[...out.querySelectorAll('.who, .kv div')].map(e=>e.innerText.replace(/\n/g,': '));return lines.join('\n')}
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T(e.dataset.t));
+  document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=T(e.dataset.tp));
+  $('tz').placeholder=T('auto');document.title=T('app');updHint();renderSaved();render();
+}
+function route(){const h=location.hash.slice(1);page=PAGES.includes(h)?h:'kundli';if(cur||A)render()}
+window.addEventListener('hashchange',()=>{route();$('tabs').scrollIntoView({block:'nearest'})});
+/* saved charts */
+const SK_SAVE='kundli.saved.v1';
+function getSaved(){try{return JSON.parse(localStorage.getItem(SK_SAVE)||'[]')}catch(_){return[]}}
+function putSaved(a){try{localStorage.setItem(SK_SAVE,JSON.stringify(a))}catch(_){}}
+function renderSaved(){const a=getSaved();$('savedList').innerHTML=a.map((s,i)=>`<li><button type="button" class="o" data-o="${i}">${esc(s.name||'—')} · ${esc(s.date)}</button><button type="button" data-d="${i}" aria-label="${esc(T('del'))}">✕</button></li>`).join('')}
+function fill(s){selPlace=s.place&&isFinite(+s.lat)?{label:s.place,lat:+s.lat,lon:+s.lon,tz:s.tz||(findCity(s.place)||{}).tz||IN}:null;$('nm').value=s.name||'';$('dt').value=s.date;$('tm').value=s.time;$('pl').value=s.place||'';$('la').value=s.lat;$('lo').value=s.lon;$('tz').value=s.tzTxt||'';$('nd').value=s.node||'mean';
+  document.querySelector(`input[name=g][value=${s.g==='f'?'f':'m'}]`).checked=true;$('sampleTag').hidden=true;updHint()}
+$('savedList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const a=getSaved();
+  if(b.dataset.o!=null){fill(a[+b.dataset.o]);run()}else{a.splice(+b.dataset.d,1);putSaved(a);renderSaved()}});
+$('sv').addEventListener('click',()=>{const inp=readInputs();$('err').textContent=inp.err||'';if(inp.err)return;
+  const a=getSaved().filter(s=>!(s.name===inp.name&&s.date===inp.date&&s.time===inp.time));a.unshift({name:inp.name,g:inp.g,date:inp.date,time:inp.time,place:inp.place,lat:inp.lat,lon:inp.lon,tz:inp.tz,tzTxt:inp.tzTxt,node:inp.node});putSaved(a.slice(0,50));renderSaved();run()});
+$('cp').addEventListener('click',async()=>{if(!cur)return;try{await navigator.clipboard.writeText(summaryText());const b=$('cp');b.textContent=T('copied');setTimeout(()=>b.textContent=T('copy'),1500)}catch(_){}});
+const sug=$('sug');let sugItems=[],sugSel=-1,sugTok=0;
+function showSug(html){sug.innerHTML=html;sug.hidden=!html;$('pl').setAttribute('aria-expanded',String(!!html))}
+function pickPlace(p){selPlace=p;$('pl').value=p.label;$('la').value=p.lat;$('lo').value=p.lon;showSug('');$('err').textContent='';updHint()}
+function drawSug(){showSug(sugItems.map((p,i)=>`<li role="option" id="sg${i}" data-i="${i}" aria-selected="${i===sugSel}">${esc(p.sub?p.name:p.label)}${p.sub?`<small>${esc(p.sub)}</small>`:''}</li>`).join(''));if(sugSel>=0)$('sg'+sugSel)?.scrollIntoView({block:'nearest'})}
+$('pl').addEventListener('input',()=>{const v=$('pl').value,tok=++sugTok;selPlace=null;
+  const c=findCity(v);if(c){$('la').value=c.lat;$('lo').value=c.lon}updHint();
+  if(fold(v).length<2){showSug('');return}
+  if(!CHUNK[/[a-z]/.test(fold(v)[0])?fold(v)[0]:'0'])showSug(`<li class="st">${esc(T('loading'))}</li>`);
+  searchPlaces(v).then(r=>{if(tok!==sugTok)return;sugItems=r.list;sugSel=-1;if(!sugItems.length){showSug(`<li class="st">${esc(T('noCity'))}</li>`);return}drawSug()})});
+$('pl').addEventListener('keydown',e=>{if(sug.hidden||!sugItems.length)return;
+  if(e.key==='ArrowDown'){sugSel=(sugSel+1)%sugItems.length;drawSug();e.preventDefault()}
+  else if(e.key==='ArrowUp'){sugSel=(sugSel-1+sugItems.length)%sugItems.length;drawSug();e.preventDefault()}
+  else if(e.key==='Enter'&&sugSel>=0){pickPlace(sugItems[sugSel]);e.preventDefault()}
+  else if(e.key==='Escape')showSug('')});
+sug.addEventListener('mousedown',e=>{const li=e.target.closest('li[data-i]');if(li){e.preventDefault();pickPlace(sugItems[+li.dataset.i])}});
+$('pl').addEventListener('blur',()=>setTimeout(()=>showSug(''),150));
+['dt','tm'].forEach(id=>$(id).addEventListener('change',updHint));
+['nm','dt','tm','pl','la','lo','tz'].forEach(id=>$(id).addEventListener('input',()=>{$('sampleTag').hidden=true}));
+$('sty').addEventListener('change',()=>cur&&render());
+$('nd').addEventListener('change',()=>cur&&run());
+$('f').addEventListener('submit',run);
+$('lang').addEventListener('change',()=>{lang=$('lang').value;try{localStorage.setItem('kundli.lang',lang)}catch(_){}applyLang()});
+try{const s=localStorage.getItem('kundli.lang');if(LANGS.includes(s))lang=s;else if(/^(hi|mr|kn|ta|te|bn|gu|ml|pa|or)/.test(navigator.language))lang=navigator.language.slice(0,2)}catch(_){}
+$('lang').value=lang;
+if(!A){out.innerHTML='<p class="empty">Could not load the astronomy library. Check your connection and reload.</p>'}
+else{fill({name:'Aarav Sharma',g:'m',date:'1990-08-15',time:'10:30',place:'New Delhi, India',lat:28.6139,lon:77.2090,tzTxt:'',node:'mean'});$('sampleTag').hidden=false;page=PAGES.includes(location.hash.slice(1))?location.hash.slice(1):'kundli';applyLang();run()}
+}
+</script>
+</body>
+</html>
